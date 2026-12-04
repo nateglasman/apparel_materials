@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Apparel Material Grader (dev)",
+  "version": "0.1.0",
+  "description": "Grades clothing on whether its fiber content is worth the price.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Grade this product",
+    "default_popup": "popup.html"
+  }
+}

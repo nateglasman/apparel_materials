@@ -1,0 +1,10 @@
+body { width: 340px; margin: 0; padding: 14px; font: 14px/1.4 system-ui, sans-serif; color: #1d1d1f; }
+.verdict { padding: 12px; border-radius: 10px; background: #f2f2f2; }
+.verdict.yes { background: #e3f4e8; }
+.verdict.no { background: #f2f2f2; }
+.verdict.error { background: #fdecea; }
+#title { font-size: 17px; font-weight: 600; }
+#detail { margin-top: 4px; color: #444; }
+details { margin-top: 10px; }
+pre { font-size: 11px; background: #fafafa; padding: 8px; border-radius: 6px; white-space: pre-wrap; }
+.note { margin: 10px 0 0; font-size: 12px; color: #777; }

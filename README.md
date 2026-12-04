@@ -10,8 +10,34 @@ A Chrome extension, in progress, that grades clothing on whether its **fiber con
 | Milestone | State |
 |---|---|
 | 0. Research | ✅ Done. See [`research/`](research/) |
-| 1. Extension skeleton | Next |
-| 2–6. Extraction, grading, UI, all categories, publish | Planned |
+| 1. Extension skeleton | ✅ Done. Click the icon: "product page" or "not a product page" |
+| 2–3. Extraction and grading | Next |
+| 4–6. Sweaters end to end, all categories, publish | Planned |
+
+## Try it
+
+You need [Node.js](https://nodejs.org) 20 or newer.
+
+```sh
+npm install
+npm run build        # bundles into dist/
+```
+
+Then in Chrome:
+1. Open `chrome://extensions` and turn on **Developer mode** (top right).
+2. Click **Load unpacked** and choose the `dist/` folder.
+3. Pin the extension (puzzle-piece icon → pin), open a product page and click the icon.
+
+After changing the code, run `npm run build` again and click the reload ↻ icon on the extension's card in `chrome://extensions`.
+
+| Command | What it does |
+|---|---|
+| `npm test` | Runs the tests against saved pages in `test/fixtures/` |
+| `npm run typecheck` | Type-checks the TypeScript |
+| `npm run watch` | Rebuilds on every save |
+| `npm run fixture -- <name> <url>` | Saves a page as a test fixture |
+
+The extension asks only for `activeTab` and `scripting`. It can read a page only after you click its icon there, and nothing leaves your browser.
 
 ## What's here
 
@@ -23,8 +49,15 @@ A Chrome extension, in progress, that grades clothing on whether its **fiber con
 | [`research/categories.md`](research/categories.md), [`fiber-matrix.md`](research/fiber-matrix.md), [`price-bands.md`](research/price-bands.md) | Categories, per-category fiber ratings, price tiers |
 | [`research/technical-walkthrough.md`](research/technical-walkthrough.md) | How the extension will pull price, materials and category, scenario by scenario |
 | [`research/data/`](research/data/) | Draft data files the extension will ship with |
+| [`src/`](src/) | Extension source: `detect/` (pure logic + tests), `content/` (runs in the page on click), `popup/` |
+| [`static/`](static/) | `manifest.json` and the popup's HTML and CSS |
+| [`test/fixtures/`](test/fixtures/) | Saved pages (gzipped, scripts and styles stripped) used by the tests |
 | [`spike/`](spike/) | Throwaway extraction prototype and its results on 84 live pages ([RESULTS.md](spike/RESULTS.md)) |
 
 ## Limits
 
 The grade covers **fiber content for the price**, as labelled. It doesn't see construction, fit, fabric weight or durability. Independent lab tests find that price doesn't predict durability either.
+
+## License
+
+[MIT](LICENSE)

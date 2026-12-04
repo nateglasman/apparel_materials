@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="verdict" class="verdict">
+      <div id="title">Checking…</div>
+      <div id="detail"></div>
+    </div>
+    <details id="signals-box" hidden>
+      <summary>What it saw</summary>
+      <pre id="signals"></pre>
+    </details>
+    <p class="note">Milestone 1: page detection only. No grades yet.</p>
+    <!-- MV3 forbids inline scripts in extension pages, so the code is a separate file. -->
+    <script src="popup.js"></script>
+  </body>
+</html>

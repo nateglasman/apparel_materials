@@ -2,7 +2,7 @@
 
 Dec 3, 2026 · Nate
 
-> Transcribed from "Apparel Material Grader PRD and Research Brief.pdf". The PDF is the source of truth.
+> Transcribed from "Apparel Material Grader PRD and Research Brief.pdf", then **updated after Phase 0** (2026-12-03) with the decisions Nate approved. Where this file and the PDF differ, this file wins. The [decision log](#decision-log-phase-0) at the end lists every change.
 
 ## How to use this document
 
@@ -18,9 +18,9 @@ Nate is building this to learn how Chrome extensions work. Keep the code small a
 
 ## Product summary
 
-A Chrome extension that grades an apparel product, A to F, on how good its materials are for the price, shown on the product page while you shop.
+A Chrome extension that grades an apparel product, A to F, on how good its materials are for the price. You click the toolbar icon on a product page to see the grade.
 
-Example: a $200 sweater listed as 60% cotton, 25% nylon, 15% polyester gets a low grade with the reason "$200 for 40% synthetic in a sweater." A $60 pair of running shorts in 100% polyester gets a fine grade, because polyester is the expected fiber there.
+Example: a $200 sweater listed as 60% cotton, 25% nylon, 15% polyester gets a low grade with the reason "$200 for 40% synthetic in a sweater." A $60 pair of running shorts in 100% polyester gets a **✓ Right fiber** verdict, because polyester is the expected fiber there at every price.
 
 The grade measures **material value for the price**. It does not claim to measure construction, fit, durability or brand ethics, and the UI should say so.
 
@@ -85,18 +85,21 @@ Prefer textile trade bodies, fiber producer associations, university textile and
 
 ## User experience
 
-The user does nothing: on an apparel product page, a small badge with the grade appears, and clicking it shows why.
+**Click to grade** (changed in Phase 0; the draft had the badge appear automatically). Nothing appears on any page until the user asks. See [research/technical-walkthrough.md §3](research/technical-walkthrough.md#3-when-it-runs-three-options).
 
-1. The user opens a product page. The extension checks whether it is an apparel product page. On any other page it stays silent.
-2. A badge appears in a corner of the page and on the toolbar icon, showing the letter grade.
-3. Clicking the badge opens a panel with:
-   - the grade and a one-line reason, such as "$200 for 40% synthetic in a sweater"
+1. On a product page, the user clicks the toolbar icon. The extension checks whether it is an apparel product page. If not, the popup says so briefly.
+2. The toolbar icon shows the grade (letter, ✓, ? or –) on the grade colour.
+3. A popup (about 380 × 500 px) drops down from the icon with:
+   - the grade on a five-step colour scale (Great value / Good value / Fair / Poor value / Overpriced), with the exact position marked
+   - a one-line reason, such as "$200 for 40% synthetic in a sweater"
    - the detected category, with a dropdown to correct it
    - the composition as parsed, each fiber tagged premium, standard, acceptable or red flag
    - the price and where it falls in the expected range for that category
    - a note that the grade covers material value only
 4. If composition is missing, the badge shows "?" and the panel says no materials were listed. A missing composition is a finding in itself at higher prices, and the panel can say so.
 5. If the user corrects the category, the grade recalculates immediately and the choice is remembered for that product URL.
+6. The popup offers **"Always grade on <site>"**. Turning it on asks Chrome for permission for that one site. On opted-in sites, the toolbar icon shows the grade automatically, without covering the page.
+7. An optional on-page chip (off by default, in the options page) shows the grade in a corner of product pages for users who want it.
 
 ## Functional requirements
 
@@ -136,14 +139,14 @@ The extension is a pipeline of five steps, and each step should be its own modul
 
 ### 5. Display
 
-- Badge injected into the page inside a shadow DOM so site styles cannot break it.
-- Toolbar icon badge text set to the letter grade.
-- Detail panel as described in the user experience section.
-- An options page with: sites to disable the extension on, and a debug toggle that shows the raw extracted data.
+- Toolbar icon badge text set to the grade, on the grade colour.
+- Popup as described in the user experience section. Layout and colours: [research/rubric.md → Display](research/rubric.md#display).
+- Optional on-page chip, inside a shadow DOM so site styles cannot break it. Off by default.
+- An options page with: sites to disable the extension on, sites to grade automatically, the on-page chip toggle, and a debug toggle that shows the raw extracted data.
 
 ## Data model
 
-All product knowledge lives in three JSON files bundled with the extension, so the rubric can change without touching code.
+All product knowledge lives in three JSON files bundled with the extension, so the rubric can change without touching code. **The researched versions are in [`research/data/`](research/data/)** and extend the shapes below (anchor prices, expected scores, bonuses with conditions, per-category exclusions). The examples below are the original draft.
 
 `fibers.json`: one entry per fiber.
 
@@ -211,7 +214,9 @@ The values above are illustrations of the shape, not researched numbers.
 | Underwear and socks | underwear, socks, loungewear | socks separate |
 | Swimwear | trunks, swimsuits | none |
 
-## Draft grading rubric (v0)
+## Draft grading rubric (v0), superseded
+
+> **Superseded by [research/rubric.md](research/rubric.md) (v1.1).** Kept here for history. The main changes: per-category expected scores interpolated on log price, a letter scale centred on "typical", premium points by fiber cost, title-claim penalties, a red-flag cap and mass-tier floor, and the ✓ Right fiber verdict.
 
 The grade compares a material score against what the price should buy. Every number here is a placeholder for the research to replace.
 
@@ -264,11 +269,11 @@ The grade compares a material score against what the price should buy. Every num
 
 Everything runs in the browser, with no server and no recurring cost.
 
-- **Manifest V3.** Content script for detection, extraction and the badge. Service worker for the toolbar badge and messaging. Popup or injected panel for details.
+- **Manifest V3.** A script injected on click for detection and extraction. A popup for details. A service worker only where needed (automatic grading on opted-in sites).
 - **Language and build.** TypeScript with a minimal bundler (Vite or esbuild). No UI framework unless the panel becomes complex.
 - **No backend, no API keys, no runtime LLM calls.** The data files ship inside the extension.
 - **Storage.** `chrome.storage.local` for category overrides, disabled sites and a small cache of results by URL.
-- **Permissions.** Request the least possible. Prefer `activeTab` plus content scripts on a host allowlist over access to every site. If broad host access is needed for auto-detection, explain why in the README and the store listing.
+- **Permissions.** `activeTab` and `scripting` by default, which show no install warning. Per-site optional host permissions only when the user turns on "Always grade on this site". Never ask for access to every site.
 - **Privacy.** No page content, URLs or browsing data leave the device. No analytics.
 - **Performance.** Detection should finish quickly and exit early on non-product pages. Do not slow down page load.
 - **Cost.** The only expected expense is the one-time Chrome Web Store developer registration fee (about $5; confirm the current amount).
@@ -282,23 +287,34 @@ Each milestone ends with something Nate can load in Chrome and try.
 | # | Milestone | Done when |
 |---|---|---|
 | 0 | Research | All six deliverables are written and Nate has approved the rubric |
-| 1 | Skeleton | Extension loads unpacked and logs "product page" or "not a product page" on any site |
+| 1 | Skeleton | Extension loads unpacked. Clicking the icon on any site shows and logs "product page" or "not a product page" |
 | 2 | Extraction | Price and composition are parsed correctly on at least 90% of 30 saved fixture pages from 5 retailers |
 | 3 | Grading | Grading function passes unit tests built from the 30 hand-scored products in `rubric.md` |
-| 4 | Sweaters end to end | Badge and panel work on live sweater pages at the 5 retailers |
+| 4 | Sweaters end to end | Toolbar grade and popup work on live sweater pages at the 5 retailers |
 | 5 | All categories | Categorization picks the right category on at least 85% of 100 fixture pages, with manual override working |
 | 6 | Polish and publish | Options page, README, screenshots, store listing submitted |
 
 Start with sweaters only through milestone 4. It is the category where material and price diverge most visibly, and it keeps the first working version small.
 
-Choose the 5 retailers to cover different site platforms: at least one Shopify store, one large custom-built retailer, and one department store or marketplace.
+Choose the 5 retailers to cover different site platforms: at least one Shopify store, one large custom-built retailer, and one department store or marketplace. **Chosen:** Faherty and Naadam (Shopify), Gap/Banana Republic and Quince (custom), Amazon (marketplace), with Target as backup.
 
-## Open questions for Nate
+## Open questions for Nate (answered in Phase 0)
 
-- [ ] Which 5 retailers should be the test set?
-- [ ] One combined letter grade, or separate material and price-fairness grades?
-- [ ] Grade on the current sale price or the original price?
-- [ ] Menswear and womenswear from the start, or one first?
-- [ ] USD only for v1, or convert other currencies with a bundled static rate table?
-- [ ] Should a missing composition on an expensive item count against the grade, or only show "?"
-- [ ] Extension name.
+- [x] Which 5 retailers? **Faherty, Naadam, Gap/Banana Republic, Quince, Amazon**, with Target as backup.
+- [x] One letter or two grades? **One combined grade** on a colour scale. The popup shows the material score and the price position.
+- [x] Sale or original price? **Current price.** The popup also shows the full-price grade.
+- [x] Menswear and womenswear? **Both from the start.** Nothing in the rubric is gendered.
+- [x] Currencies? **USD only for v1.** Other currencies show "?".
+- [x] Missing composition on an expensive item? **"?" only, no penalty.** At premium prices the popup says "No materials listed for a $X item".
+- [ ] Extension name. Shortlist: Worth the Weave (recommended), Blend Check, Worth Its Wool, Material Worth, Label Value. Decide by milestone 6.
+
+## Decision log (Phase 0)
+
+| Decision | Where it's documented |
+|---|---|
+| Rubric v1.1 approved | [research/rubric.md](research/rubric.md) |
+| 18 categories (17 graded): outerwear split into coat, insulated and technical shell (not graded); performance split into tops and bottoms; dress socks separate | [research/categories.md](research/categories.md) |
+| Five-colour display scale, plus ✓ Right fiber, ? and – states | [research/rubric.md → Display](research/rubric.md#display) |
+| Click to grade by default, per-site opt-in for automatic grades, on-page chip optional | [research/technical-walkthrough.md](research/technical-walkthrough.md) |
+| Not graded in v1: kids and baby, resale sites, leather and sequins, sheer hosiery, scrubs, non-pajama sets | [research/technical-walkthrough.md §6.4](research/technical-walkthrough.md#64-the-edge-garment-list) |
+| Rule-only extraction is viable: 54/54 compositions, 47/50 prices on rendered pages | [spike/RESULTS.md](spike/RESULTS.md) |
