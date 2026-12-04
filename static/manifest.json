@@ -1,11 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "Apparel Material Grader (dev)",
-  "version": "0.1.0",
-  "description": "Grades clothing on whether its fiber content is worth the price.",
+  "name": "Blend Check (dev)",
+  "description": "Is the fabric worth the price? Grades a product's fiber content against what that price usually buys.",
+  "version": "0.2.0",
+  "icons": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
   "permissions": ["activeTab", "scripting"],
   "action": {
-    "default_title": "Grade this product",
-    "default_popup": "popup.html"
+    "default_title": "Blend Check",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon-16.png", "32": "icons/icon-32.png" }
   }
 }

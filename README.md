@@ -1,6 +1,6 @@
-# apparel_materials
+# Blend Check
 
-A Chrome extension, in progress, that grades clothing on whether its **fiber content is worth the price**. It reads the materials and price on a product page and compares them with what that price usually buys for that kind of garment.
+*Is the fabric worth the price?* A Chrome extension, in progress, that grades clothing on whether its **fiber content is worth the price**. It reads the materials and price on a product page and compares them with what that price usually buys for that kind of garment.
 
 - **Rule-based.** No AI, no account, no tracking. Everything runs in your browser.
 - **Open rubric.** Every fiber rating and price band has a cited source, or is marked as a judgment call.
@@ -13,7 +13,7 @@ A Chrome extension, in progress, that grades clothing on whether its **fiber con
 | 1. Extension skeleton | ✅ Done. Click the icon: "product page" or "not a product page" |
 | 2. Extraction | ✅ Done. Price and composition correct on 30/30 saved pages from 5 retailers |
 | 3. Grading | ✅ Done. Matches all 30 hand-scored products in the rubric. Click the icon on a product page for a grade |
-| 4. Sweaters end to end | Next: change-category menu, on-page polish, more sweater pages |
+| 4. Sweaters end to end | In progress: name and popup design chosen ([design/](design/)). Next: change-category menu, more sweater pages |
 | 5–6. All categories, publish | Planned |
 
 ## Try it
@@ -38,6 +38,7 @@ After changing the code, run `npm run build` again and click the reload ↻ icon
 | `npm run typecheck` | Type-checks the TypeScript |
 | `npm run watch` | Rebuilds on every save |
 | `npm run fixture -- <name> <url>` | Saves a page as a test fixture |
+| `npm run fixture:html -- <name> <file> <url>` | Same, from a page copied out of your own browser, for sites that block automated browsers (instructions at the top of `scripts/fixture-from-html.mjs`) |
 
 The extension asks only for `activeTab` and `scripting`. It can read a page only after you click its icon there, and nothing leaves your browser.
 
@@ -55,6 +56,7 @@ The extension asks only for `activeTab` and `scripting`. It can read a page only
 | [`test/expected/`](test/expected/) | What the tests expect: extraction results for the 30 saved pages, and the rubric's 30 hand-scored grades |
 | [`static/`](static/) | `manifest.json` and the popup's HTML and CSS |
 | [`test/fixtures/`](test/fixtures/) | Saved pages (gzipped, scripts and styles stripped) used by the tests |
+| [`design/`](design/) | The chosen look, the icon source, and the design directions we didn't pick |
 | [`spike/`](spike/) | Throwaway extraction prototype and its results on 84 live pages ([RESULTS.md](spike/RESULTS.md)) |
 
 ## Limits

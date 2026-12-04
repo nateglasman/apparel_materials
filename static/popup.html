@@ -5,27 +5,31 @@
     <link rel="stylesheet" href="popup.css" />
   </head>
   <body>
-    <header>Material value for the price</header>
+    <main id="card" class="card">
+      <!-- The verdict: giant letter (or ✓ ? –), one word, one line. -->
+      <div class="hero">
+        <div id="letter" class="letter">·</div>
+        <div class="words">
+          <div id="word" class="word">Checking…</div>
+          <div id="line" class="line"></div>
+        </div>
+      </div>
 
-    <!-- Shown while working, and for pages we can't grade. -->
-    <div id="message" class="message">Checking…</div>
+      <!-- Where it sits between Great and Overpriced. Hidden for ✓ ? –. -->
+      <div id="scale" class="scale" hidden>
+        <div class="track"><i class="A"></i><i class="B"></i><i class="C"></i><i class="D"></i><i class="F"></i></div>
+        <div id="pin" class="pin"></div>
+        <div class="ends"><span>Great</span><span>Overpriced</span></div>
+      </div>
 
-    <section id="result" hidden>
-      <div id="scale" class="scale" role="img"></div>
-      <div id="chip" class="chip" hidden></div>
-      <p id="headline" class="headline"></p>
-      <ul id="reasons" class="reasons"></ul>
+      <div id="fibers" class="fibers"></div>
 
-      <dl id="facts" class="facts"></dl>
-      <p id="caveat" class="caveat"></p>
-    </section>
-
-    <details id="debug-box" hidden>
-      <summary>How it was worked out</summary>
-      <pre id="debug"></pre>
-    </details>
-
-    <footer>Grades fiber content for the price. Doesn't see construction or fit.</footer>
+      <div id="foot" class="foot" hidden>
+        <span id="price" class="price"></span>
+        <span id="sale"></span>
+      </div>
+      <div id="note" class="note" hidden></div>
+    </main>
     <!-- MV3 forbids inline scripts in extension pages, so the code is a separate file. -->
     <script src="popup.js"></script>
   </body>

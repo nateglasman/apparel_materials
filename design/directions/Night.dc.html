@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction 2: Night</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#aaa}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="width: 1552px; height: 560px; box-sizing: border-box; padding: 40px 48px; background: #2A2D31; font-family: Inter, system-ui, sans-serif; color: #F2F2F0; display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; align-items: baseline; gap: 20px">
+    <h1 style="margin: 0; font-size: 30px; font-weight: 800">2 · Night</h1>
+    <p style="margin: 0; font-size: 15px; color: #B9BCC0">Dark panel, a giant letter in the grade colour, one line with a pin for the exact score.</p>
+    <div style="margin-left: auto; display: flex; gap: 6px" aria-label="Palette">
+      <sc-for list="{{palette}}" as="c" hint-placeholder-count="6">
+        <div style="width: 28px; height: 28px; border-radius: 50%; background: {{c}}"></div>
+      </sc-for>
+    </div>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px">
+    <sc-for list="{{products}}" as="p" hint-placeholder-count="4">
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <div style="font-size: 13px; color: #B9BCC0">{{p.caption}}</div>
+        <div style="width: 340px; box-sizing: border-box; background: #15171A; border-radius: 18px; padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 18px">
+          <div style="display: flex; align-items: flex-end; gap: 14px">
+            <div style="font-size: 104px; font-weight: 800; line-height: .8; color: {{p.color}}">{{p.g}}</div>
+            <div style="display: flex; flex-direction: column; gap: 4px; padding-bottom: 2px">
+              <div style="font-size: 24px; font-weight: 700; color: {{p.color}}">{{p.word}}</div>
+              <div style="font-size: 15px; color: #D8DADC; line-height: 1.3">{{p.line}}</div>
+            </div>
+          </div>
+          <sc-if value="{{p.hasScale}}" hint-placeholder-val="{{true}}">
+            <div style="display: flex; flex-direction: column; gap: 6px" aria-hidden="true">
+              <div style="position: relative; height: 16px; display: flex; align-items: center">
+                <div style="display: flex; width: 100%; height: 4px; border-radius: 2px; overflow: hidden">
+                  <sc-for list="{{p.scale}}" as="s" hint-placeholder-count="5">
+                    <div style="flex: 1; background: {{s.bg}}; opacity: .75"></div>
+                  </sc-for>
+                </div>
+                <div style="position: absolute; left: {{p.pin}}; top: 0; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: {{p.color}}; box-shadow: 0 0 0 3px #15171A"></div>
+              </div>
+              <div style="display: flex; justify-content: space-between; font-size: 11px; color: #8E9297"><span>Great</span><span>Overpriced</span></div>
+            </div>
+          </sc-if>
+          <div style="display: flex; flex-direction: column; gap: 8px">
+            <sc-for list="{{p.fibers}}" as="f" hint-placeholder-count="3">
+              <div style="display: flex; align-items: center; gap: 10px; font-size: 15px">
+                <span style="width: 44px; text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; color: {{f.ink}}">{{f.pct}}</span>
+                <span style="flex: 1; color: {{f.ink}}">{{f.name}}</span>
+                <span style="width: 64px; height: 6px; border-radius: 3px; background: #2B2E33; overflow: hidden"><span style="display: block; height: 6px; width: {{f.w}}; background: {{f.bg}}"></span></span>
+              </div>
+            </sc-for>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: baseline; padding-top: 12px; border-top: 1px solid #2B2E33; font-size: 13px; color: #A3A7AC">
+            <span style="font-size: 18px; font-weight: 700; color: #F2F2F0">{{p.price}}</span>
+            <span>{{p.sale}}</span>
+          </div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1552,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const C = { A: '#4CC38A', B: '#A6CF6B', C: '#F0C64E', D: '#F29A4E', F: '#F0645A', '✓': '#4FC1D6' };
+    const R = { premium: '#4CC38A', standard: '#A6CF6B', acceptable: '#F0C64E', red: '#F0645A' };
+    const P = [
+      { caption: 'Naadam cashmere crew · on sale', g: 'A', pin: '6%', word: 'Great value', line: '100% cashmere for $75', fibers: [['cashmere', 100, 'premium']], price: '$75', sale: 'Full price $98: still A' },
+      { caption: 'Gap cable sweater · on sale', g: 'C', pin: '52%', word: 'Fair', line: 'About what $48 buys', fibers: [['cotton', 53, 'standard'], ['nylon', 24, 'acceptable'], ['acrylic', 23, 'red']], price: '$48', sale: 'Full price $70: D' },
+      { caption: 'Faherty zip cardigan', g: 'F', pin: '94%', word: 'Overpriced', line: '35% acrylic for $348', fibers: [['alpaca', 40, 'premium'], ['acrylic', 35, 'red'], ['wool', 25, 'standard']], price: '$348', sale: '' },
+      { caption: 'Running shorts · off the scale', g: '✓', pin: '0%', word: 'Right fiber', line: 'Polyester is right for running gear', fibers: [['polyester', 100, 'standard']], price: '$60', sale: '' },
+    ];
+    const products = P.map((p) => ({
+      ...p,
+      color: C[p.g],
+      hasScale: p.g !== '✓',
+      scale: 'ABCDF'.split('').map((l) => ({ bg: C[l] })),
+      fibers: p.fibers.map(([n, pct, r]) => ({ pct: pct + '%', name: n, w: pct + '%', bg: p.g === '✓' ? C['✓'] : R[r], ink: r === 'red' ? R.red : '#E6E7E8' })),
+    }));
+    return { products, palette: ['#4CC38A', '#A6CF6B', '#F0C64E', '#F29A4E', '#F0645A', '#4FC1D6'] };
+  }
+}
+</script>
+</body>
+</html>

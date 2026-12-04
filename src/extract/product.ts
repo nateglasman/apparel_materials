@@ -15,7 +15,7 @@ import {
   type Fill,
 } from './composition';
 import { breadcrumbNames, mainProduct, topLevelJsonLd, type JsonNode } from './jsonld';
-import { embeddedJsonText, pageText, stripTags } from './page-text';
+import { embeddedJsonText, pageText, stripTags, structuredCompositionText } from './page-text';
 import { extractPrice, type PriceResult, type ShopifyFeed } from './price';
 
 export interface ProductData {
@@ -88,6 +88,8 @@ export function extractProduct(doc: Document, url: string, feed?: (ShopifyFeed &
     if (ap?.value) sources.push(['json-ld additionalProperty', `${ap.name}: ${ap.value}`]);
   }
   if (feed?.description) sources.push(['shopify feed', stripTags(feed.description)]);
+  const structured = structuredCompositionText(doc);
+  if (structured) sources.push(['structured data', structured]);
   const embedded = embeddedJsonText(doc);
   if (embedded) sources.push(['embedded data', embedded]);
 

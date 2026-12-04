@@ -1,33 +1,272 @@
 {
-  "_about": "Expected extraction results for the 30 retailer fixtures (milestone 2). Transcribed from research/notes/products.json, then checked against each saved page. composition is the graded (main) part; null means none is listed. originalPrice is checked only when not null.",
-  "P04-amazon": { "price": null, "composition": { "cotton": 56, "polyester": 23, "acrylic": 18, "elastane": 3 }, "category": "sweater" },
-  "P05-amazon": { "price": 22.9, "composition": { "cotton": 100 }, "category": "sweater" },
-  "P06-gap": { "price": 48, "originalPrice": 69.95, "composition": { "cotton": 53, "nylon": 24, "acrylic": 23 }, "category": "sweater" },
-  "P07-gap": { "price": 80, "originalPrice": 89.95, "composition": { "cotton": 60, "nylon": 30, "wool": 10 }, "category": "sweater" },
-  "P08-gap": { "price": 47, "originalPrice": 59.95, "composition": { "cotton": 100 }, "category": "sweater" },
-  "P09-naadam": { "price": 75, "originalPrice": 98, "composition": { "cashmere": 100 }, "category": "sweater" },
-  "P10-naadam": { "price": 428, "composition": { "cashmere": 100 }, "category": "sweater" },
-  "P11-naadam": { "price": 89.1, "originalPrice": 198, "composition": { "wool": 90, "cashmere": 10 }, "category": "sweater" },
-  "P12-naadam": { "price": 148, "composition": { "merino": 55, "nylon": 25, "cotton": 20 }, "category": "sweater" },
-  "P16-faherty": { "price": 348, "composition": { "alpaca": 40, "acrylic": 35, "wool": 25 }, "category": "sweater" },
-  "P17-faherty": { "price": 248, "composition": { "cotton": 95, "cashmere": 5 }, "category": "sweater" },
-  "P18-faherty": { "price": 198, "composition": { "merino": 62, "nylon": 28, "polyester": 6, "alpaca": 4 }, "category": "sweater" },
-  "P22-quince": { "price": 119.9, "composition": { "cashmere": 100 }, "category": "sweater" },
-  "P23-quince": { "price": 1000, "composition": { "vicuna": 100 }, "category": "sweater" },
-  "P24-quince": { "price": 44.9, "composition": { "cotton": 65, "viscose": 32, "cashmere": 3 }, "category": "sweater" },
-  "P27-faherty": { "price": 178, "composition": { "cotton": 88, "lyocell": 12 }, "category": "shirt" },
-  "P28-faherty": { "price": 149, "originalPrice": 178, "composition": { "polyester": 64, "viscose": 34, "elastane": 2 }, "category": "shirt" },
-  "P33-gap": { "price": 47, "originalPrice": 79.95, "composition": { "cotton": 99, "elastane": 1 }, "category": "jeans" },
-  "P34-gap": { "price": 80, "originalPrice": 89.95, "composition": { "cotton": 100 }, "category": "trousers" },
-  "P37-bananarepublic": { "price": 448, "composition": { "wool": 31, "polyester": 30, "cotton": 16, "alpaca": 13, "nylon": 4, "viscose": 4, "other": 2 }, "category": "coat" },
-  "P38-bananarepublic": { "price": 240, "originalPrice": 348, "composition": { "wool": 51, "polyester": 40, "other": 9 }, "category": "coat" },
-  "P39-bananarepublic": { "price": 600, "composition": { "wool": 90, "cashmere": 10 }, "category": "coat" },
-  "P43-naadam": { "price": 528, "composition": { "wool": 90, "cashmere": 10 }, "category": "insulated" },
-  "P45-amazon": { "price": 90, "composition": { "nylon": 100 }, "category": "technical_shell" },
-  "P46-naadam": { "price": 125, "composition": { "modal": 86, "cashmere": 10, "elastane": 4 }, "category": "dress_skirt" },
-  "P47-quince": { "price": 82, "composition": { "triacetate": 83, "polyester": 17 }, "category": "dress_skirt" },
-  "P48-bananarepublic": { "price": 220, "composition": { "viscose": 92, "elastane": 8 }, "category": "tailoring" },
-  "P52-amazon": { "price": 19.95, "composition": { "merino": 51, "nylon": 45, "elastane": 4 }, "category": "socks" },
-  "P53-amazon": { "price": null, "composition": null, "namesOnly": ["merino", "elastane"], "category": "socks" },
-  "P54-faherty": { "price": 98, "composition": { "polyester": 72, "cotton": 20, "elastane": 8 }, "category": "swimwear" }
+  "_about": "Expected extraction results for the retailer fixtures (30 from milestone 2, plus pages added since) (milestone 2). Transcribed from research/notes/products.json, then checked against each saved page. composition is the graded (main) part; null means none is listed. originalPrice is checked only when not null.",
+  "P04-amazon": {
+    "price": null,
+    "composition": {
+      "cotton": 56,
+      "polyester": 23,
+      "acrylic": 18,
+      "elastane": 3
+    },
+    "category": "sweater"
+  },
+  "P05-amazon": {
+    "price": 22.9,
+    "composition": {
+      "cotton": 100
+    },
+    "category": "sweater"
+  },
+  "P06-gap": {
+    "price": 48,
+    "originalPrice": 69.95,
+    "composition": {
+      "cotton": 53,
+      "nylon": 24,
+      "acrylic": 23
+    },
+    "category": "sweater"
+  },
+  "P07-gap": {
+    "price": 80,
+    "originalPrice": 89.95,
+    "composition": {
+      "cotton": 60,
+      "nylon": 30,
+      "wool": 10
+    },
+    "category": "sweater"
+  },
+  "P08-gap": {
+    "price": 47,
+    "originalPrice": 59.95,
+    "composition": {
+      "cotton": 100
+    },
+    "category": "sweater"
+  },
+  "P09-naadam": {
+    "price": 75,
+    "originalPrice": 98,
+    "composition": {
+      "cashmere": 100
+    },
+    "category": "sweater"
+  },
+  "P10-naadam": {
+    "price": 428,
+    "composition": {
+      "cashmere": 100
+    },
+    "category": "sweater"
+  },
+  "P11-naadam": {
+    "price": 89.1,
+    "originalPrice": 198,
+    "composition": {
+      "wool": 90,
+      "cashmere": 10
+    },
+    "category": "sweater"
+  },
+  "P12-naadam": {
+    "price": 148,
+    "composition": {
+      "merino": 55,
+      "nylon": 25,
+      "cotton": 20
+    },
+    "category": "sweater"
+  },
+  "P16-faherty": {
+    "price": 348,
+    "composition": {
+      "alpaca": 40,
+      "acrylic": 35,
+      "wool": 25
+    },
+    "category": "sweater"
+  },
+  "P17-faherty": {
+    "price": 248,
+    "composition": {
+      "cotton": 95,
+      "cashmere": 5
+    },
+    "category": "sweater"
+  },
+  "P18-faherty": {
+    "price": 198,
+    "composition": {
+      "merino": 62,
+      "nylon": 28,
+      "polyester": 6,
+      "alpaca": 4
+    },
+    "category": "sweater"
+  },
+  "P22-quince": {
+    "price": 119.9,
+    "composition": {
+      "cashmere": 100
+    },
+    "category": "sweater"
+  },
+  "P23-quince": {
+    "price": 1000,
+    "composition": {
+      "vicuna": 100
+    },
+    "category": "sweater"
+  },
+  "P24-quince": {
+    "price": 44.9,
+    "composition": {
+      "cotton": 65,
+      "viscose": 32,
+      "cashmere": 3
+    },
+    "category": "sweater"
+  },
+  "P27-faherty": {
+    "price": 178,
+    "composition": {
+      "cotton": 88,
+      "lyocell": 12
+    },
+    "category": "shirt"
+  },
+  "P28-faherty": {
+    "price": 149,
+    "originalPrice": 178,
+    "composition": {
+      "polyester": 64,
+      "viscose": 34,
+      "elastane": 2
+    },
+    "category": "shirt"
+  },
+  "P33-gap": {
+    "price": 47,
+    "originalPrice": 79.95,
+    "composition": {
+      "cotton": 99,
+      "elastane": 1
+    },
+    "category": "jeans"
+  },
+  "P34-gap": {
+    "price": 80,
+    "originalPrice": 89.95,
+    "composition": {
+      "cotton": 100
+    },
+    "category": "trousers"
+  },
+  "P37-bananarepublic": {
+    "price": 448,
+    "composition": {
+      "wool": 31,
+      "polyester": 30,
+      "cotton": 16,
+      "alpaca": 13,
+      "nylon": 4,
+      "viscose": 4,
+      "other": 2
+    },
+    "category": "coat"
+  },
+  "P38-bananarepublic": {
+    "price": 240,
+    "originalPrice": 348,
+    "composition": {
+      "wool": 51,
+      "polyester": 40,
+      "other": 9
+    },
+    "category": "coat"
+  },
+  "P39-bananarepublic": {
+    "price": 600,
+    "composition": {
+      "wool": 90,
+      "cashmere": 10
+    },
+    "category": "coat"
+  },
+  "P43-naadam": {
+    "price": 528,
+    "composition": {
+      "wool": 90,
+      "cashmere": 10
+    },
+    "category": "insulated"
+  },
+  "P45-amazon": {
+    "price": 90,
+    "composition": {
+      "nylon": 100
+    },
+    "category": "technical_shell"
+  },
+  "P46-naadam": {
+    "price": 125,
+    "composition": {
+      "modal": 86,
+      "cashmere": 10,
+      "elastane": 4
+    },
+    "category": "dress_skirt"
+  },
+  "P47-quince": {
+    "price": 82,
+    "composition": {
+      "triacetate": 83,
+      "polyester": 17
+    },
+    "category": "dress_skirt"
+  },
+  "P48-bananarepublic": {
+    "price": 220,
+    "composition": {
+      "viscose": 92,
+      "elastane": 8
+    },
+    "category": "tailoring"
+  },
+  "P52-amazon": {
+    "price": 19.95,
+    "composition": {
+      "merino": 51,
+      "nylon": 45,
+      "elastane": 4
+    },
+    "category": "socks"
+  },
+  "P53-amazon": {
+    "price": null,
+    "composition": null,
+    "namesOnly": [
+      "merino",
+      "elastane"
+    ],
+    "category": "socks"
+  },
+  "P54-faherty": {
+    "price": 98,
+    "composition": {
+      "polyester": 72,
+      "cotton": 20,
+      "elastane": 8
+    },
+    "category": "swimwear"
+  },
+  "cos-knitted-jacket": {
+    "price": 229,
+    "originalPrice": 329,
+    "composition": {
+      "wool": 100
+    },
+    "category": "coat"
+  }
 }

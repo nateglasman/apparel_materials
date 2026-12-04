@@ -82,6 +82,9 @@ const NOUN: Record<string, string> = {
   performance_top: 'a performance top', performance_bottom: 'activewear',
 };
 
+// Where ✓ applies, how the one-liner names the garment.
+const RIGHT_FOR: Record<string, string> = { performance_bottom: 'activewear', performance_top: 'activewear', swimwear: 'swimwear' };
+
 const POINTS: Record<Exclude<Rating, 'premium'>, number> = { standard: 75, acceptable: 50, red_flag: 15 };
 const RED_FLAG_POINTS = 15;
 const ORDER = 'ABCDF';
@@ -257,7 +260,7 @@ export function grade(input: GradeInput): GradeResult {
   if (!cat) return notGraded('?', "Couldn't tell what kind of garment this is.");
   if (cat.gradeable === false) return notGraded('–', cat.notGradeableMessage ?? cat.notGradeableReason ?? 'This kind of garment is not graded.');
   if (input.currency && input.currency !== 'USD') return notGraded('?', 'Grades are only calibrated for US dollar prices.');
-  if (input.price == null || !(input.price > 0)) return notGraded('?', 'No price found. Try picking a size or colour.');
+  if (input.price == null || !(input.price > 0)) return notGraded('?', 'No price yet. Pick a size or colour.');
 
   const pack = input.packSize && input.packSize > 1 ? input.packSize : 1;
   const unitPrice = input.price / pack;
@@ -282,7 +285,7 @@ export function grade(input: GradeInput): GradeResult {
   if (cat.gradeMode === 'fill') {
     // Puffers are graded on what's inside.
     const f = input.fill;
-    if (!f) return notGraded('?', 'No fill listed. For a puffer, the fill is what matters.');
+    if (!f) return notGraded('?', 'The fill isn’t listed, and it’s what counts in a puffer.');
     let key: string;
     if (f.type === 'down') {
       if (f.downPct != null && f.downPct < 70) key = 'down_share_below_70pct';
@@ -412,10 +415,11 @@ export function grade(input: GradeInput): GradeResult {
   const rfShare = rf ? rf.fibers.reduce((a, f) => a + (fibers[f] ?? 0), 0) : 0;
   if (rf && rfShare >= rf.minPct) {
     grade = '✓';
-    summary = rf.message;
+    const top = Object.entries(fibers).sort((a, b) => b[1] - a[1])[0][0];
+    summary = `${top[0].toUpperCase()}${top.slice(1)} is right for ${RIGHT_FOR[input.category] ?? NOUN[input.category] ?? 'this'}`;
     lines.push(`right-fiber share ${rfShare}% ≥ ${rf.minPct}% → ✓`);
   } else {
-    summary = summarize(letter, reasons, input, unitPrice, fibers);
+    summary = summarize(letter, reasons, unitPrice, fibers);
   }
 
   let fullPrice: GradeResult['fullPrice'];
@@ -434,9 +438,11 @@ export function grade(input: GradeInput): GradeResult {
 
 const SYNTHETIC = new Set(['synthetic']);
 
-/** The one-liner under the grade. */
-function summarize(letter: Letter, reasons: Reason[], input: GradeInput, unitPrice: number, fibers: Record<string, number>): string {
-  const noun = NOUN[input.category] ?? 'this';
+/**
+ * The one line under the grade. Short on purpose: the shopper is already on
+ * the product page, so no garment noun. "35% acrylic for $348".
+ */
+function summarize(letter: Letter, reasons: Reason[], unitPrice: number, fibers: Record<string, number>): string {
   const price = money(unitPrice);
   const claim = reasons.find((r) => r.text.startsWith('Title says'));
   if (claim && ORDER.indexOf(letter) >= ORDER.indexOf('C')) return claim.text.replace(/ \(−\d+\)$/, '');
@@ -446,17 +452,17 @@ function summarize(letter: Letter, reasons: Reason[], input: GradeInput, unitPri
     const bad = Object.entries(fibers).filter(([f]) => f !== 'other' && reasons.some((r) => r.impact <= -1 && r.text.startsWith(`${fibers[f]}% ${f}`)));
     if (bad.length) {
       const pct = bad.reduce((a, [, v]) => a + v, 0);
-      const allSynthetic = bad.every(([f]) => SYNTHETIC.has(FIBERS[f]?.family));
-      // "40% synthetic" when they're all synthetic, otherwise each fiber with its share.
+      const allSynthetic = bad.length > 1 && bad.every(([f]) => SYNTHETIC.has(FIBERS[f]?.family));
+      // One fiber by name; several synthetics as "40% synthetic"; otherwise each with its share.
       const what = allSynthetic ? `${Math.round(pct)}% synthetic` : list(bad.map(([f, v]) => `${Math.round(v)}% ${f}`));
-      return `${price} for ${what} in ${noun}`;
+      return `${what} for ${price}`;
     }
-    if (token) return `${token.text.replace(': a token amount', '')} at ${price}`;
-    return `Materials are below what ${price} usually buys for ${noun}`;
+    if (token) return `${token.text.replace(': a token amount', '')} for ${price}`;
+    return `Cheaper materials than ${price} usually buys`;
   }
   if (letter === 'A' || letter === 'B') {
     const best = Object.entries(fibers).sort((a, b) => b[1] - a[1])[0];
-    return best ? `${Math.round(best[1])}% ${best[0]} at ${price}` : `Better materials than ${price} usually buys`;
+    return best ? `${Math.round(best[1])}% ${best[0]} for ${price}` : `Better materials than ${price} usually buys`;
   }
-  return `About what ${price} usually buys for ${noun}`;
+  return `About what ${price} buys`;
 }

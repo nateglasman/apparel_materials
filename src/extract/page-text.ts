@@ -60,3 +60,54 @@ export function embeddedJsonText(doc: Document): string {
 
 /** Strips HTML tags from a description string. */
 export const stripTags = (html: string) => html.replace(/<[^>]+>/g, ' ¦ ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
+
+/**
+ * Compositions stored as data rather than text, e.g. COS / H&M group:
+ *   "materialComposition":[{"type":"Shell","materials":[{"material":"Wool","percentage":100}]}]
+ * Next.js "app router" sites put this inside inline scripts as escaped
+ * strings (self.__next_f.push([1,"…"])), so every inline script is scanned,
+ * not just JSON ones. Returns plain text, "Shell: 100% Wool ¦ Lining: …",
+ * for parseCompositions to read like any other text.
+ */
+export function structuredCompositionText(doc: Document): string {
+  const out = new Set<string>();
+  for (const s of Array.from(doc.querySelectorAll('script:not([src])'))) {
+    const raw = s.textContent ?? '';
+    if (!/percent/i.test(raw) || !/materials?|fib(?:er|re)s?|composition/i.test(raw)) continue;
+    // Undo any level of string escaping: \" \\\" → "
+    const t = raw.replace(/\\+"/g, '"').replace(/\\u0025/g, '%');
+    for (const m of t.matchAll(/"(?:materials|fibers|fibres|composition|compositions)"\s*:\s*\[/gi)) {
+      const start = m.index! + m[0].length;
+      const body = t.slice(start, arrayEnd(t, start));
+      const pairs: string[] = [];
+      const NAME = '"(?:material|materialName|name|fiber|fibre|fiberName)"\\s*:\\s*"([^"]{2,40})"';
+      const PCT = '"(?:percentage|percent|pct|share|amount)"\\s*:\\s*"?(\\d{1,3}(?:\\.\\d+)?)\\s*%?"?';
+      const re = new RegExp(`\\{[^{}]*?(?:${NAME}[^{}]*?${PCT}|${PCT}[^{}]*?${NAME})`, 'g');
+      for (const p of body.matchAll(re)) {
+        const name = p[1] ?? p[4], pct = p[2] ?? p[3];
+        pairs.push(`${pct}% ${name}`);
+      }
+      if (!pairs.length) continue;
+      // Part label ("Shell", "Lining") from the enclosing object, just before the array.
+      const before = t.slice(Math.max(0, m.index! - 120), m.index!);
+      const label = before.slice(before.lastIndexOf('{')).match(/"(?:type|part|name|label|title)"\s*:\s*"([^"]{2,30})"/)?.[1];
+      out.add(`${label ? label + ': ' : ''}${pairs.join(', ')}`);
+    }
+  }
+  return [...out].join(' ¦ ');
+}
+
+/** Index of the "]" closing the JSON array that starts at `from` (just after its "["). */
+function arrayEnd(t: string, from: number): number {
+  let depth = 1, inString = false;
+  for (let i = from; i < t.length && i < from + 20000; i++) {
+    const c = t[i];
+    if (inString) {
+      if (c === '\\') i++;
+      else if (c === '"') inString = false;
+    } else if (c === '"') inString = true;
+    else if (c === '[' || c === '{') depth++;
+    else if (c === ']' || c === '}') if (--depth === 0) return i;
+  }
+  return Math.min(t.length, from + 20000);
+}

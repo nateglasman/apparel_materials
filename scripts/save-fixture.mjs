@@ -32,7 +32,8 @@ for (let i = 0; i < args.length; i += 2) {
     await page.waitForTimeout(2000);
     const html = await page.evaluate(() => {
       const doc = document.documentElement.cloneNode(true);
-      const keepScript = (s) => /ld\+json|application\/json/.test(s.type) || s.id === '__NEXT_DATA__';
+      // Also keep inline scripts holding structured compositions ("percentage" near "material"): see structuredCompositionText.
+      const keepScript = (s) => /ld\+json|application\/json/.test(s.type) || s.id === '__NEXT_DATA__' || (!s.src && /percent/i.test(s.textContent) && /material|fib(er|re)|composition/i.test(s.textContent));
       doc.querySelectorAll('script').forEach((s) => { if (!keepScript(s)) s.remove(); });
       doc.querySelectorAll('style, link[rel="stylesheet"], link[rel="preload"], svg, img, picture, video, iframe, noscript').forEach((n) => n.remove());
       doc.querySelectorAll('*').forEach((el) => { el.removeAttribute('style'); el.removeAttribute('srcset'); });

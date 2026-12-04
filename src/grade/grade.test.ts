@@ -52,11 +52,11 @@ describe('grade: edge cases', () => {
     const r = grade({ ...base, category: 'coat', title: 'Wool Topcoat in Camel', parts: [{ label: null, fibers: { wool: 80, polyester: 20 } }], price: 300 });
     expect(r.reasons.some((x) => x.text.startsWith('Title says camel'))).toBe(false);
   });
-  it('the PRD worked example: $200 sweater, 60/25/15 → F, "40% synthetic"', () => {
+  it('the PRD worked example: $200 sweater, 60/25/15 → F, "40% synthetic for $200"', () => {
     const r = grade({ ...base, price: 200, parts: [{ label: null, fibers: { cotton: 60, nylon: 25, polyester: 15 } }] });
     expect(r.material).toBe(58);
     expect(r.grade).toBe('F');
-    expect(r.summary).toBe('$200 for 40% synthetic in a sweater');
+    expect(r.summary).toBe('40% synthetic for $200');
   });
   it('running shorts in polyester get ✓ at any price', () => {
     for (const price of [25, 60, 120]) {

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction 1: Swatch</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#555}a:hover{color:#222}
+</style>
+</helmet>
+<div style="width: 1552px; height: 560px; box-sizing: border-box; padding: 40px 48px; background: #ECEAE4; font-family: Inter, system-ui, sans-serif; color: #1F2421; display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; align-items: baseline; gap: 20px">
+    <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px">1 · Swatch</h1>
+    <p style="margin: 0; font-size: 15px; color: #55584F">Big colour tile, muted earth palette, materials as one fabric bar.</p>
+    <div style="margin-left: auto; display: flex; gap: 6px" aria-label="Palette">
+      <sc-for list="{{palette}}" as="c" hint-placeholder-count="6">
+        <div style="width: 28px; height: 28px; border-radius: 8px; background: {{c}}"></div>
+      </sc-for>
+    </div>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px">
+    <sc-for list="{{products}}" as="p" hint-placeholder-count="4">
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <div style="font-size: 13px; color: #55584F">{{p.caption}}</div>
+        <div style="width: 340px; box-sizing: border-box; background: #FFFFFF; border-radius: 16px; padding: 18px 20px 20px; box-shadow: 0 8px 28px rgba(31,36,33,.12); display: flex; flex-direction: column; gap: 18px">
+          <div style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; color: #6B6E66">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect width="16" height="16" rx="4" fill="#2E6B4E"></rect><path d="M4 4h3v3H4zM9 9h3v3H9z" fill="#ECEAE4"></path></svg>
+            Worth the Weave
+          </div>
+          <div style="display: flex; align-items: center; gap: 16px">
+            <div style="width: 84px; height: 84px; flex: none; border-radius: 20px; background: {{p.color}}; color: {{p.ink}}; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-size: 50px; font-weight: 700">{{p.g}}</div>
+            <div style="display: flex; flex-direction: column; gap: 4px">
+              <div style="font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.05">{{p.word}}</div>
+              <div style="font-size: 16px; color: #3A3D36; line-height: 1.3">{{p.line}}</div>
+            </div>
+          </div>
+          <sc-if value="{{p.hasScale}}" hint-placeholder-val="{{true}}">
+            <div style="display: flex; gap: 4px; align-items: center" aria-hidden="true">
+              <sc-for list="{{p.scale}}" as="s" hint-placeholder-count="5">
+                <div style="flex: 1; height: {{s.h}}; border-radius: 4px; background: {{s.bg}}; opacity: {{s.op}}"></div>
+              </sc-for>
+            </div>
+          </sc-if>
+          <div style="display: flex; flex-direction: column; gap: 8px">
+            <div style="display: flex; height: 14px; border-radius: 7px; overflow: hidden; gap: 2px" aria-hidden="true">
+              <sc-for list="{{p.fibers}}" as="f" hint-placeholder-count="3">
+                <div style="width: {{f.w}}; background: {{f.bg}}"></div>
+              </sc-for>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px">
+              <sc-for list="{{p.fibers}}" as="f" hint-placeholder-count="3">
+                <span style="display: inline-flex; align-items: center; gap: 6px; font-weight: {{f.weight}}"><span style="width: 9px; height: 9px; border-radius: 50%; background: {{f.bg}}"></span>{{f.label}}</span>
+              </sc-for>
+            </div>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: baseline; padding-top: 12px; border-top: 1px solid #ECEAE4; font-size: 14px">
+            <span style="font-weight: 700; font-size: 18px">{{p.price}}</span>
+            <span style="color: #6B6E66">{{p.sale}}</span>
+          </div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1552,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const C = { A: '#2E6B4E', B: '#7FA35B', C: '#E0B23E', D: '#D07A3A', F: '#B23A2E', '✓': '#2E7D86' };
+    const R = { premium: '#2E6B4E', standard: '#A9BF94', acceptable: '#E0B23E', red: '#B23A2E' };
+    const P = [
+      { caption: 'Naadam cashmere crew · on sale', g: 'A', word: 'Great value', line: '100% cashmere for $75', fibers: [['cashmere', 100, 'premium']], price: '$75', sale: 'Full price $98: still A' },
+      { caption: 'Gap cable sweater · on sale', g: 'C', word: 'Fair', line: 'About what $48 buys', fibers: [['cotton', 53, 'standard'], ['nylon', 24, 'acceptable'], ['acrylic', 23, 'red']], price: '$48', sale: 'Full price $70: D' },
+      { caption: 'Faherty zip cardigan', g: 'F', word: 'Overpriced', line: '35% acrylic for $348', fibers: [['alpaca', 40, 'premium'], ['acrylic', 35, 'red'], ['wool', 25, 'standard']], price: '$348', sale: '' },
+      { caption: 'Running shorts · off the scale', g: '✓', word: 'Right fiber', line: 'Polyester is right for running gear', fibers: [['polyester', 100, 'standard']], price: '$60', sale: '' },
+    ];
+    const products = P.map((p) => ({
+      ...p,
+      color: C[p.g],
+      ink: p.g === 'C' || p.g === 'B' ? '#1F2421' : '#FFFFFF',
+      hasScale: p.g !== '✓',
+      scale: 'ABCDF'.split('').map((l) => ({ bg: C[l], h: l === p.g ? '12px' : '6px', op: l === p.g ? 1 : 0.28 })),
+      fibers: p.fibers.map(([n, pct, r]) => ({ w: pct + '%', bg: p.g === '✓' ? C['✓'] : R[r], label: pct + '% ' + n, weight: r === 'red' ? 700 : 400 })),
+    }));
+    return { products, palette: ['#2E6B4E', '#7FA35B', '#E0B23E', '#D07A3A', '#B23A2E', '#2E7D86'] };
+  }
+}
+</script>
+</body>
+</html>

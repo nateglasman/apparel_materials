@@ -8,9 +8,11 @@
  *
  * The popup is a normal web page (popup.html) that lives only while it's open.
  * It closes, and this script stops, as soon as the user clicks elsewhere.
- * Layout follows research/rubric.md, "Display".
+ *
+ * Design: "Night" (design/README.md). Few words, the verdict big. The
+ * step-by-step working is logged to the page's console by inject.ts instead.
  */
-import { letterFor, type GradeResult, type Letter } from '../grade/grade';
+import type { GradeResult } from '../grade/grade';
 import type { PageReport } from '../pipeline';
 
 const $ = (id: string) => document.getElementById(id)!;
@@ -20,121 +22,86 @@ const el = <K extends keyof HTMLElementTagNameMap>(tag: K, props: Partial<HTMLEl
   return e;
 };
 
-const LETTERS: Letter[] = ['A', 'B', 'C', 'D', 'F'];
-const SHORT: Record<Letter, string> = { A: 'Great', B: 'Good', C: 'Fair', D: 'Poor', F: 'Overpriced' };
-const COLOUR: Record<string, string> = { A: '#1B7F3B', B: '#7CB342', C: '#F2C200', D: '#EF7D1A', F: '#D7361F', '✓': '#178A8A', '?': '#8A8A8E', '–': '#8A8A8E' };
-const DARK_TEXT = new Set(['B', 'C']);
-const TIER: Record<string, string> = { mass: 'mass-market', mid: 'mid-range', premium: 'premium', luxury: 'luxury' };
+// Same values as popup.css. The badge can't read CSS variables.
+const COLOUR: Record<string, string> = {
+  A: '#4CC38A', B: '#A6CF6B', C: '#F0C64E', D: '#F29A4E', F: '#F0645A', '✓': '#4FC1D6', '?': '#8E9297', '–': '#8E9297',
+};
+const VAR: Record<string, string> = { A: '--A', B: '--B', C: '--C', D: '--D', F: '--F', '✓': '--ok', '?': '--none', '–': '--none' };
+const RATING_COLOUR: Record<string, string> = { premium: 'var(--A)', standard: 'var(--B)', acceptable: 'var(--C)', red_flag: 'var(--F)' };
+const LETTERS = 'ABCDF';
 const money = (x: number) => '$' + x.toLocaleString('en-US', { minimumFractionDigits: Number.isInteger(x) ? 0 : 2, maximumFractionDigits: 2 });
-
-function message(title: string, detail = '') {
-  $('message').replaceChildren(el('strong', { textContent: title }), detail);
-  $('message').hidden = false;
-  $('result').hidden = true;
-}
 
 /** The letter (or ✓ ?) on the toolbar icon for this tab, on the grade's colour. */
 async function badge(tabId: number, grade: string) {
   await chrome.action.setBadgeText({ tabId, text: grade === '–' ? '' : grade });
-  await chrome.action.setBadgeBackgroundColor({ tabId, color: COLOUR[grade] ?? '#8A8A8E' });
-  await chrome.action.setBadgeTextColor?.({ tabId, color: DARK_TEXT.has(grade) ? '#1d1d1f' : '#ffffff' });
+  await chrome.action.setBadgeBackgroundColor({ tabId, color: COLOUR[grade] ?? COLOUR['?'] });
+  // These colours are light, so dark text reads best on all of them.
+  await chrome.action.setBadgeTextColor?.({ tabId, color: '#15171A' });
 }
 
-function scale(g: GradeResult) {
-  const letter = g.grade as Letter;
-  const steps = LETTERS.map((l) =>
-    el('div', { className: `step ${l}${l === letter ? ' on' : ''}`, title: SHORT[l] }, l, ...(l === letter ? [] : [el('small', { textContent: SHORT[l] })])),
-  );
-  // Marker at the exact gap: each step spans 10 points (A ≥ +15 … F < −15).
-  // If a cap moved the letter, put it in the middle of the shown step instead.
-  let x: number;
-  if (g.gap != null && letterFor(g.gap) === letter) x = (25 - Math.max(-25, Math.min(25, g.gap))) / 50;
-  else x = (LETTERS.indexOf(letter) + 0.5) / 5;
-  x = Math.max(0.04, Math.min(0.96, x)); // keep it under the bar
-  const marker = el('div', { className: 'marker', textContent: '▲' });
-  marker.style.left = `${x * 100}%`;
-  $('scale').replaceChildren(...steps, marker);
-  $('scale').setAttribute('aria-label', `Grade ${letter}: ${g.word}`);
-  $('scale').hidden = false;
-  $('chip').hidden = true;
+function verdict(letter: string, word: string, line: string, grade = '?') {
+  document.documentElement.style.setProperty('--grade', `var(${VAR[grade] ?? '--none'})`);
+  $('letter').textContent = letter;
+  $('letter').hidden = !letter;
+  $('word').textContent = word;
+  $('line').textContent = line;
 }
 
-function chip(g: GradeResult) {
-  $('chip').className = `chip ${g.grade === '✓' ? 'ok' : 'none'}`;
-  $('chip').textContent = `${g.grade} ${g.word}`;
-  $('chip').hidden = false;
-  $('scale').hidden = true;
+/** Pin position: each step spans 10 points of gap (A ≥ +15 … F < −15). */
+function pinAt(g: GradeResult): number {
+  const step = LETTERS.indexOf(g.grade);
+  let x = g.gap != null ? (25 - Math.max(-25, Math.min(25, g.gap))) / 50 : (step + 0.5) / 5;
+  // A cap (e.g. "mostly cheap fibers: at best C") can move the letter off its gap: keep the pin in the shown step.
+  x = Math.max(step / 5 + 0.02, Math.min((step + 1) / 5 - 0.02, x));
+  return Math.max(0.03, Math.min(0.97, x));
 }
 
 function render(r: PageReport) {
   const g = r.grade!;
-  const onScale = LETTERS.includes(g.grade as Letter);
-  if (onScale) scale(g);
-  else chip(g);
+  const onScale = LETTERS.includes(g.grade);
+  const line = g.summary.replace(/\.$/, '');
+  verdict(g.grade, g.word, g.gradedPart?.estimated ? line.replace(/^(\d)/, '~$1') : line, g.grade);
 
-  $('headline').replaceChildren(el('b', { textContent: `${g.word}. ` }), g.summary.endsWith('.') ? g.summary : `${g.summary}.`);
+  $('scale').hidden = !onScale;
+  if (onScale) $('pin').style.left = `${pinAt(g) * 100}%`;
 
-  const reasons = g.reasons.filter((x) => Math.abs(x.impact) >= 1 || x.text.startsWith('Only ')).slice(0, 3);
-  $('reasons').replaceChildren(
-    ...reasons.map((x) => el('li', { className: x.impact > 0 ? 'up' : x.impact < 0 ? 'down' : 'flat', textContent: x.text })),
-  );
-
-  // Facts: category, materials, price.
-  const facts: [string, Node | string][] = [];
-  if (r.category?.category) facts.push(['Type', r.category.category.replace(/_/g, ' ')]);
+  // Materials: one row each, biggest first. Cheap fibers in the warning colour.
   const part = g.gradedPart;
-  if (part) {
-    // A fiber over its limit has two lines (within, excess): show the first rating, and say it's over.
-    const ratings = new Map<string, string>();
-    for (const l of g.fiberLines) {
-      if (!ratings.has(l.fiber)) ratings.set(l.fiber, l.rating);
-      else if (l.note?.startsWith('over')) ratings.set(l.fiber, `${ratings.get(l.fiber)}|${l.note}`);
-    }
-    const rows = Object.entries(part.fibers)
-      .sort((a, b) => b[1] - a[1])
-      .map(([f, pct]) => {
-        const rating = ratings.get(f);
-        return el('div', {}, `${part.estimated ? '~' : ''}${pct}% ${f}`, ...(rating
-          ? [el('span', { className: `dot ${rating.split('|')[0]}` }), el('span', { className: 'rating', textContent: rating.replace('_', ' ').replace('|', ', ') })]
-          : [el('span', { className: 'rating', textContent: '  (small amount, ignored)' })]));
-      });
-    facts.push([part.label ? part.label[0].toUpperCase() + part.label.slice(1) : 'Materials', el('div', {}, ...rows)]);
-  }
+  const rating = new Map<string, string>();
+  // A fiber partly over its limit keeps its main rating (24% nylon is "acceptable", not red).
+  for (const l of g.fiberLines) if (!rating.has(l.fiber)) rating.set(l.fiber, l.rating);
+  const rows = part
+    ? Object.entries(part.fibers)
+        .sort((a, b) => b[1] - a[1])
+        .map(([fiber, pct]) => {
+          const rt = rating.get(fiber);
+          const fill = g.grade === '✓' ? 'var(--ok)' : rt ? RATING_COLOUR[rt] : 'var(--none)';
+          const bar = el('span', { className: 'bar' }, el('i'));
+          (bar.firstChild as HTMLElement).style.cssText = `width:${pct}%;background:${fill}`;
+          return el('div', { className: `fiber${rt === 'red_flag' && g.grade !== '✓' ? ' bad' : rt ? '' : ' minor'}` },
+            el('b', { textContent: `${part.estimated ? '~' : ''}${Math.round(pct)}%` }), el('span', { textContent: fiber }), bar);
+        })
+    : [];
+  $('fibers').replaceChildren(...rows);
+
   const p = r.product?.price;
+  $('foot').hidden = p?.price == null;
   if (p?.price != null) {
-    const pack = p.packSize && p.packSize > 1 ? ` (${money(g.unitPrice ?? p.price / p.packSize)} each, ${p.packSize}-pack)` : '';
-    facts.push(['Price', `${money(p.price)}${pack}${g.tier ? ` · ${TIER[g.tier]}` : ''}`]);
-    if (g.fullPrice) facts.push(['Full price', `${money(g.fullPrice.price)} → ${g.fullPrice.grade} (${SHORT[g.fullPrice.grade]})`]);
+    const each = p.packSize && p.packSize > 1 ? ` · ${money(g.unitPrice ?? p.price / p.packSize)} each` : '';
+    $('price').textContent = money(p.price) + each;
+    const fp = g.fullPrice;
+    $('sale').textContent = fp ? `Full price ${money(Math.round(fp.price))}: ${fp.grade === g.grade ? `still ${fp.grade}` : fp.grade}` : '';
   }
-  $('facts').replaceChildren(...facts.flatMap(([k, v]) => [el('dt', { textContent: k }), el('dd', {}, v)]));
 
-  const caveats: string[] = [...g.caps];
-  if (part?.estimated) caveats.push('The page lists fibers without percentages, so the shares are estimated.');
-  else if (g.confidence !== 'high' && onScale) caveats.push('Some details were unclear: treat this as a rough guide.');
-  $('caveat').textContent = caveats.join(' ');
-
-  // Working, for debugging and for the curious.
-  const main = r.product?.main;
-  $('debug').textContent = [
-    `title: ${r.product?.title}`,
-    `category: ${r.category?.category} (${r.category?.confidence}, matched "${r.category?.matched}")`,
-    `price: ${p?.price} via ${p?.source}${p?.originalPrice ? `, original ${p.originalPrice}` : ''}${p?.notes.length ? ' — ' + p.notes.join('; ') : ''}`,
-    main ? `composition found in ${main.source}: "${main.snippet}"` : 'composition: none found',
-    ...g.lines,
-    `page: ${r.detection.reason} (${r.detection.confidence})`,
-  ].join('\n');
-  $('debug-box').hidden = false;
-
-  $('message').hidden = true;
-  $('result').hidden = false;
+  $('note').hidden = !part?.estimated;
+  $('note').textContent = part?.estimated ? 'Percentages not listed: estimated from the order.' : '';
 }
 
 async function main() {
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   if (!tab?.id || !tab.url || !/^https?:/.test(tab.url)) {
-    // Chrome blocks extensions from chrome:// pages, the Web Store, and other
-    // extensions' pages, so there is nothing to inspect there.
-    message("Can't check this page", 'Open a product page in a normal tab and click the icon again.');
+    // Chrome blocks extensions from chrome:// pages, the Web Store, and other extensions' pages.
+    verdict('', "Can't check this page", 'Open a product page and click again.');
     return;
   }
   try {
@@ -149,15 +116,15 @@ async function main() {
     const report = injection?.result as PageReport | undefined;
     if (!report) throw new Error('No result from the page');
     if (!report.grade) {
-      await badge(tab.id, '');
-      message('Not a product page', 'Open a single product (not a search or category page) and click again.');
+      await badge(tab.id, '–');
+      verdict('', 'Not a product page', 'Open a single product and click again.');
       return;
     }
     await badge(tab.id, report.grade.grade);
     render(report);
   } catch (err) {
     // Typical causes: a PDF or a browser error page, or a site that blocks script injection.
-    message("Couldn't read this page", String(err instanceof Error ? err.message : err));
+    verdict('', "Couldn't read this page", String(err instanceof Error ? err.message : err));
   }
 }
 

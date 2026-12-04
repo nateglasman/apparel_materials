@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Toolbar version: no tile, so it reads on light and dark Chrome themes. -->
+  <circle cx="22" cy="32" r="20" fill="#E0B23E"/>
+  <circle cx="42" cy="32" r="20" fill="#7FA35B" opacity=".85"/>
+</svg>
