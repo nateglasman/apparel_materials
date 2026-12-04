@@ -1,0 +1,2235 @@
+[
+ {
+  "idx": 0,
+  "site": "Target",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "got null want 30",
+   "comp": "cotton60,nylon30,wool10",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Men's Soft Knit Wool Blend Crewneck Sweater - Good"
+  },
+  "w": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "got null want 30",
+   "comp": "cotton60,nylon30,wool10",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Men's Soft Knit Wool Blend Crewneck Sweater - Good"
+  }
+ },
+ {
+  "idx": 1,
+  "site": "Target",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "got null want 40",
+   "comp": "cotton55,elastane3,nylon19,polyester23",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Men's Vintage Fair Isle Crewneck Sweater - Goodfel"
+  },
+  "w": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "got null want 40",
+   "comp": "cotton55,elastane3,nylon19,polyester23",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Men's Vintage Fair Isle Crewneck Sweater - Goodfel"
+  }
+ },
+ {
+  "idx": 2,
+  "site": "Target",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "got null want 35",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Women's Relaxed Cable Turtleneck Pullover Sweater "
+  },
+  "w": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "got null want 35",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Women's Relaxed Cable Turtleneck Pullover Sweater "
+  }
+ },
+ {
+  "idx": 3,
+  "site": "Amazon",
+  "known": true,
+  "r": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "n/a",
+   "comp": "acrylic18,cotton56,elastane3,polyester23",
+   "cOk": "ok",
+   "cat": null,
+   "title": "Product summary presents key product information K"
+  },
+  "w": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "n/a",
+   "comp": null,
+   "cOk": "MISSED want acrylic18,cotton56,elastane3,polyester23",
+   "cat": null,
+   "title": ""
+  }
+ },
+ {
+  "idx": 4,
+  "site": "Amazon",
+  "known": true,
+  "r": {
+   "pdp": false,
+   "price": 22.9,
+   "cmp": null,
+   "src": "dom",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": null,
+   "title": "Product summary presents key product information K"
+  },
+  "w": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "got null want 22.9",
+   "comp": null,
+   "cOk": "MISSED want cotton100",
+   "cat": null,
+   "title": ""
+  }
+ },
+ {
+  "idx": 5,
+  "site": "Gap",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 48,
+   "cmp": 69.95,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "acrylic23,cotton53,nylon24",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "CashSoft Crew Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 48,
+   "cmp": 69.95,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "WRONG cotton100 want acrylic23,cotton53,nylon24",
+   "cat": "sweater",
+   "title": "CashSoft Crew Sweater"
+  }
+ },
+ {
+  "idx": 6,
+  "site": "Gap",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 80,
+   "cmp": 89.95,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton60,nylon30,wool10",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Relaxed Stripe Crew Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 80,
+   "cmp": 89.95,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "WRONG cotton100 want cotton60,nylon30,wool10",
+   "cat": "sweater",
+   "title": "Relaxed Stripe Crew Sweater"
+  }
+ },
+ {
+  "idx": 7,
+  "site": "Gap",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 47,
+   "cmp": 59.95,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "100% Cotton Classic Polo Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 47,
+   "cmp": 59.95,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "100% Cotton Classic Polo Sweater"
+  }
+ },
+ {
+  "idx": 8,
+  "site": "Naadam",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 75,
+   "cmp": 98,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "The Original Cashmere Sweater Women's"
+  },
+  "w": {
+   "pdp": true,
+   "price": 75,
+   "cmp": 98,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "The Original Cashmere Sweater Women's"
+  }
+ },
+ {
+  "idx": 9,
+  "site": "Naadam",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 428,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Super Luxe Cashmere Turtleneck"
+  },
+  "w": {
+   "pdp": true,
+   "price": 428,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "MISSED want cashmere100",
+   "cat": "sweater",
+   "title": "Super Luxe Cashmere Turtleneck"
+  }
+ },
+ {
+  "idx": 10,
+  "site": "Naadam",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 89.1,
+   "cmp": 198,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere10,wool90",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Cashmino Honeycomb Crewneck Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 89.1,
+   "cmp": 198,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "MISSED want cashmere10,wool90",
+   "cat": "sweater",
+   "title": "Cashmino Honeycomb Crewneck Sweater"
+  }
+ },
+ {
+  "idx": 11,
+  "site": "Naadam",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 148,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton20,merino55,nylon25",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Wool Cotton Skier Crewneck Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 148,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton20,merino55,nylon25",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Wool Cotton Skier Crewneck Sweater"
+  }
+ },
+ {
+  "idx": 12,
+  "site": "Jenni Kayne",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 495,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere80,elastane2,nylon18",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Murphy Cardigan"
+  },
+  "w": {
+   "pdp": true,
+   "price": 495,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere80,elastane2,nylon18",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Murphy Cardigan"
+  }
+ },
+ {
+  "idx": 13,
+  "site": "Jenni Kayne",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 495,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere100",
+   "cOk": "ok",
+   "cat": null,
+   "title": "Cashmere Oversized Crewneck"
+  },
+  "w": {
+   "pdp": true,
+   "price": 495,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere100",
+   "cOk": "ok",
+   "cat": null,
+   "title": "Cashmere Oversized Crewneck"
+  }
+ },
+ {
+  "idx": 14,
+  "site": "Jenni Kayne",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 195,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere10,nylon25,viscose25,wool40",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Everyday Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 195,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere10,nylon25,viscose25,wool40",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Everyday Sweater"
+  }
+ },
+ {
+  "idx": 15,
+  "site": "Faherty",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 348,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "acrylic35,alpaca40,wool25",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Steven Paul Judd Zip Cardigan - Forest Thunderbird"
+  },
+  "w": {
+   "pdp": true,
+   "price": 348,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "acrylic35,alpaca40,wool25",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Steven Paul Judd Zip Cardigan - Forest Thunderbird"
+  }
+ },
+ {
+  "idx": 16,
+  "site": "Faherty",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 248,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere5,cotton95",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Vintage Marl Sweater (New York) - Navy Night Marl"
+  },
+  "w": {
+   "pdp": true,
+   "price": 248,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere5,cotton95",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Vintage Marl Sweater (New York) - Navy Night Marl"
+  }
+ },
+ {
+  "idx": 17,
+  "site": "Faherty",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 198,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "alpaca4,merino62,nylon28,polyester6",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Donegal Crew Sweater - Spruce Black Marl"
+  },
+  "w": {
+   "pdp": true,
+   "price": 198,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "alpaca4,merino62,nylon28,polyester6",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Donegal Crew Sweater - Spruce Black Marl"
+  }
+ },
+ {
+  "idx": 18,
+  "site": "Taylor Stitch",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 178,
+   "cmp": 178,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "The Mariner Crew Sweater in Slate Stripe"
+  },
+  "w": {
+   "pdp": true,
+   "price": 178,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "The Mariner Crew Sweater in Slate Stripe"
+  }
+ },
+ {
+  "idx": 19,
+  "site": "Taylor Stitch",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 208,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "wool100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "The Haven Sweater Hoodie in Heather Grey Wool"
+  },
+  "w": {
+   "pdp": true,
+   "price": 208,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "wool100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "The Haven Sweater Hoodie in Heather Grey Wool"
+  }
+ },
+ {
+  "idx": 20,
+  "site": "Mack Weldon",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 89.99,
+   "cmp": 218,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere10,merino90",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Tech Cashmere Crew Neck Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 89.99,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere10,merino90",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Tech Cashmere Crew Neck Sweater"
+  }
+ },
+ {
+  "idx": 21,
+  "site": "Quince",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 119.9,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere100",
+   "cOk": "ok",
+   "cat": null,
+   "title": "Mongolian Cashmere Oversized Crewneck"
+  },
+  "w": {
+   "pdp": true,
+   "price": 119.9,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere100",
+   "cOk": "ok",
+   "cat": null,
+   "title": "Mongolian Cashmere Oversized Crewneck"
+  }
+ },
+ {
+  "idx": 22,
+  "site": "Quince",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 1000,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "vicuna100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "100% Vicuña Crewneck Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 1000,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "vicuna100",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "100% Vicuña Crewneck Sweater"
+  }
+ },
+ {
+  "idx": 23,
+  "site": "Quince",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 39.9,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "got 39.9 want 44.9",
+   "comp": "cashmere3,cotton65,viscose32",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Lightweight Cotton Cashmere Link-Stitch Dolman Swe"
+  },
+  "w": {
+   "pdp": true,
+   "price": 39.9,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "got 39.9 want 44.9",
+   "comp": "cashmere3,cotton65,viscose32",
+   "cOk": "ok",
+   "cat": "sweater",
+   "title": "Lightweight Cotton Cashmere Link-Stitch Dolman Swe"
+  }
+ },
+ {
+  "idx": 24,
+  "site": "J.Crew",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 158,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere100",
+   "cOk": "got cashmere100 (truth: none)",
+   "cat": "sweater",
+   "title": "Cashmere crewneck sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 158,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere100",
+   "cOk": "got cashmere100 (truth: none)",
+   "cat": "sweater",
+   "title": "Cashmere crewneck sweater"
+  }
+ },
+ {
+  "idx": 25,
+  "site": "Taylor Stitch",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 65,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "tee",
+   "title": "The Organic Cotton Shop Tee"
+  },
+  "w": {
+   "pdp": true,
+   "price": 65,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "tee",
+   "title": "The Organic Cotton Shop Tee"
+  }
+ },
+ {
+  "idx": 26,
+  "site": "Faherty",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 178,
+   "cmp": 198,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton88,lyocell12",
+   "cOk": "ok",
+   "cat": "shirt",
+   "title": "Coastline Knit Shirt - North Beach Plaid"
+  },
+  "w": {
+   "pdp": true,
+   "price": 178,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton88,lyocell12",
+   "cOk": "ok",
+   "cat": "shirt",
+   "title": "Coastline Knit Shirt - North Beach Plaid"
+  }
+ },
+ {
+  "idx": 27,
+  "site": "Faherty",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 149,
+   "cmp": 178,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "elastane2,polyester64,viscose34",
+   "cOk": "ok",
+   "cat": "shirt",
+   "title": "Legend Sweater Shirt - Dark Azure Twill"
+  },
+  "w": {
+   "pdp": true,
+   "price": 149,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "elastane2,polyester64,viscose34",
+   "cOk": "ok",
+   "cat": "shirt",
+   "title": "Legend Sweater Shirt - Dark Azure Twill"
+  }
+ },
+ {
+  "idx": 28,
+  "site": "Alex Mill",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 225,
+   "cmp": 225,
+   "src": "meta",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "shirt",
+   "title": "Thomas Mason x Alex Mill Tuxedo Striped Shirt"
+  },
+  "w": {
+   "pdp": true,
+   "price": 225,
+   "cmp": null,
+   "src": "meta",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "shirt",
+   "title": "Thomas Mason x Alex Mill Tuxedo Striped Shirt"
+  }
+ },
+ {
+  "idx": 29,
+  "site": "Outdoor Voices",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 33.99,
+   "cmp": 48,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "elastane14,polyester86",
+   "cOk": "ok",
+   "cat": null,
+   "title": "Zephyr 3\" Short"
+  },
+  "w": {
+   "pdp": true,
+   "price": 33.99,
+   "cmp": 48,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "elastane14,polyester86",
+   "cOk": "ok",
+   "cat": null,
+   "title": "Zephyr 3\" Short"
+  }
+ },
+ {
+  "idx": 30,
+  "site": "Outdoor Voices",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 19.95,
+   "cmp": 98,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "elastane36,nylon34,polyester30",
+   "cOk": "ok",
+   "cat": "performance_bottom",
+   "title": "FrostKnit 7/8 Legging"
+  },
+  "w": {
+   "pdp": true,
+   "price": 19.95,
+   "cmp": 98,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "elastane36,nylon34,polyester30",
+   "cOk": "ok",
+   "cat": "performance_bottom",
+   "title": "FrostKnit 7/8 Legging"
+  }
+ },
+ {
+  "idx": 31,
+  "site": "Target",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "got null want 24",
+   "comp": "elastane21,nylon79",
+   "cOk": "ok",
+   "cat": "performance_bottom",
+   "title": "Women's Everyday Soft Ultra High-Rise 7/8 Leggings"
+  },
+  "w": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "got null want 24",
+   "comp": "elastane21,nylon79",
+   "cOk": "ok",
+   "cat": "performance_bottom",
+   "title": "Women's Everyday Soft Ultra High-Rise 7/8 Leggings"
+  }
+ },
+ {
+  "idx": 32,
+  "site": "Gap",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 47,
+   "cmp": 79.95,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton99,elastane1",
+   "cOk": "ok",
+   "cat": "jeans",
+   "title": "Slim Jeans"
+  },
+  "w": {
+   "pdp": true,
+   "price": 47,
+   "cmp": 79.95,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "MISSED want cotton99,elastane1",
+   "cat": "jeans",
+   "title": "Slim Jeans"
+  }
+ },
+ {
+  "idx": 33,
+  "site": "Gap",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 80,
+   "cmp": 89.95,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "trousers",
+   "title": "Corduroy Relaxed Straight Pants"
+  },
+  "w": {
+   "pdp": true,
+   "price": 80,
+   "cmp": 89.95,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "MISSED want cotton100",
+   "cat": "trousers",
+   "title": "Corduroy Relaxed Straight Pants"
+  }
+ },
+ {
+  "idx": 34,
+  "site": "Everlane",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 47,
+   "cmp": 118,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "names:cotton",
+   "cOk": "none/none",
+   "cat": "trousers",
+   "title": "The Performance Chino | Uniform | Midnight Navy | "
+  },
+  "w": {
+   "pdp": true,
+   "price": 47,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "names:cotton",
+   "cOk": "none/none",
+   "cat": "trousers",
+   "title": "The Performance Chino | Uniform | Midnight Navy | "
+  }
+ },
+ {
+  "idx": 35,
+  "site": "Everlane",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 38,
+   "cmp": 128,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "names:cotton",
+   "cOk": "none/none",
+   "cat": "sweatshirt",
+   "title": "Twill Terry Jacquard Hoodie | Dark Mahogany"
+  },
+  "w": {
+   "pdp": true,
+   "price": 38,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "names:cotton",
+   "cOk": "none/none",
+   "cat": "sweatshirt",
+   "title": "Twill Terry Jacquard Hoodie | Dark Mahogany"
+  }
+ },
+ {
+  "idx": 36,
+  "site": "Banana Republic",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 448,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "alpaca13,cotton16,nylon4,other2,polyester30,viscose4,wool31",
+   "cOk": "ok",
+   "cat": "coat",
+   "title": "Fuzzy Italian Plaid Topcoat"
+  },
+  "w": {
+   "pdp": true,
+   "price": 448,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "MISSED want alpaca13,cotton16,nylon4,other2,polyester30,viscose4,wool31",
+   "cat": "coat",
+   "title": "Fuzzy Italian Plaid Topcoat"
+  }
+ },
+ {
+  "idx": 37,
+  "site": "Banana Republic",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 240,
+   "cmp": 348,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "other9,polyester40,wool51",
+   "cOk": "ok",
+   "cat": "coat",
+   "title": "Double-Faced Topcoat"
+  },
+  "w": {
+   "pdp": true,
+   "price": 240,
+   "cmp": 348,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "MISSED want other9,polyester40,wool51",
+   "cat": "coat",
+   "title": "Double-Faced Topcoat"
+  }
+ },
+ {
+  "idx": 38,
+  "site": "Banana Republic",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 600,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere10,wool90",
+   "cOk": "ok",
+   "cat": "coat",
+   "title": "Wool-Cashmere Topcoat"
+  },
+  "w": {
+   "pdp": true,
+   "price": 600,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "MISSED want cashmere10,wool90",
+   "cat": "coat",
+   "title": "Wool-Cashmere Topcoat"
+  }
+ },
+ {
+  "idx": 39,
+  "site": "Alex Mill",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 875,
+   "cmp": 875,
+   "src": "meta",
+   "pOk": "ok",
+   "comp": "camel30,polyester22,wool48",
+   "cOk": "ok",
+   "cat": "coat",
+   "title": "Jamie Coat in Italian Wool"
+  },
+  "w": {
+   "pdp": true,
+   "price": 875,
+   "cmp": null,
+   "src": "meta",
+   "pOk": "ok",
+   "comp": "camel30,polyester22,wool48",
+   "cOk": "ok",
+   "cat": "coat",
+   "title": "Jamie Coat in Italian Wool"
+  }
+ },
+ {
+  "idx": 40,
+  "site": "Taylor Stitch",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 798,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "coat",
+   "title": "The Down Sweater Jacket in Brick Red Waxed Ripstop"
+  },
+  "w": {
+   "pdp": true,
+   "price": 798,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "coat",
+   "title": "The Down Sweater Jacket in Brick Red Waxed Ripstop"
+  }
+ },
+ {
+  "idx": 41,
+  "site": "Outdoor Voices",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 298,
+   "cmp": 298,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "nylon100",
+   "cOk": "ok",
+   "cat": "insulated",
+   "title": "Gloss Puffer"
+  },
+  "w": {
+   "pdp": true,
+   "price": 298,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "nylon100",
+   "cOk": "ok",
+   "cat": "insulated",
+   "title": "Gloss Puffer"
+  }
+ },
+ {
+  "idx": 42,
+  "site": "Naadam",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 528,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere10,wool90",
+   "cOk": "ok",
+   "cat": "insulated",
+   "title": "Luxe Cashmino Puffer Jacket"
+  },
+  "w": {
+   "pdp": true,
+   "price": 528,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "MISSED want cashmere10,wool90",
+   "cat": "insulated",
+   "title": "Luxe Cashmino Puffer Jacket"
+  }
+ },
+ {
+  "idx": 43,
+  "site": "Everlane",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 75,
+   "cmp": 298,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "none/none",
+   "cat": "insulated",
+   "title": "The Parka | Dark Chocolate"
+  },
+  "w": {
+   "pdp": true,
+   "price": 75,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "none/none",
+   "cat": "insulated",
+   "title": "The Parka | Dark Chocolate"
+  }
+ },
+ {
+  "idx": 44,
+  "site": "Amazon",
+  "known": true,
+  "r": {
+   "pdp": false,
+   "price": 90,
+   "cmp": null,
+   "src": "dom",
+   "pOk": "ok",
+   "comp": "nylon100",
+   "cOk": "ok",
+   "cat": null,
+   "title": "Product summary presents key product information K"
+  },
+  "w": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "got null want 90",
+   "comp": null,
+   "cOk": "MISSED want nylon100",
+   "cat": null,
+   "title": ""
+  }
+ },
+ {
+  "idx": 45,
+  "site": "Naadam",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 125,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cashmere10,elastane4,modal86",
+   "cOk": "ok",
+   "cat": "dress_skirt",
+   "title": "Ribbed Modal Cashmere Turtleneck Mini Dress"
+  },
+  "w": {
+   "pdp": true,
+   "price": 125,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "MISSED want cashmere10,elastane4,modal86",
+   "cat": "dress_skirt",
+   "title": "Ribbed Modal Cashmere Turtleneck Mini Dress"
+  }
+ },
+ {
+  "idx": 46,
+  "site": "Quince",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 82,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "polyester17,triacetate83",
+   "cOk": "ok",
+   "cat": "dress_skirt",
+   "title": "Wrinkle-Resistant Fluid Crepe Shirt Dress"
+  },
+  "w": {
+   "pdp": true,
+   "price": 82,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "polyester17,triacetate83",
+   "cOk": "ok",
+   "cat": "dress_skirt",
+   "title": "Wrinkle-Resistant Fluid Crepe Shirt Dress"
+  }
+ },
+ {
+  "idx": 47,
+  "site": "Banana Republic",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 220,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "elastane8,viscose92",
+   "cOk": "ok",
+   "cat": "tailoring",
+   "title": "Slim City Stretch Blazer"
+  },
+  "w": {
+   "pdp": true,
+   "price": 220,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "MISSED want elastane8,viscose92",
+   "cat": "tailoring",
+   "title": "Slim City Stretch Blazer"
+  }
+ },
+ {
+  "idx": 48,
+  "site": "Taylor Stitch",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 238,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "tailoring",
+   "title": "The Riley Sportcoat in Dark Navy Corduroy"
+  },
+  "w": {
+   "pdp": true,
+   "price": 238,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton100",
+   "cOk": "ok",
+   "cat": "tailoring",
+   "title": "The Riley Sportcoat in Dark Navy Corduroy"
+  }
+ },
+ {
+  "idx": 49,
+  "site": "Mack Weldon",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 91.2,
+   "cmp": 96,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "elastane17,nylon50,polyester33",
+   "cOk": "got elastane17,nylon50,polyester33 (truth: none)",
+   "cat": "underwear",
+   "title": "3-Pack AIRKNITˣ Trunks"
+  },
+  "w": {
+   "pdp": true,
+   "price": 91.2,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": null,
+   "cOk": "none/none",
+   "cat": "underwear",
+   "title": "3-Pack AIRKNITˣ Trunks"
+  }
+ },
+ {
+  "idx": 50,
+  "site": "Mack Weldon",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 68.4,
+   "cmp": 72,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton85,elastane1,metallic10,nylon4",
+   "cOk": "ok",
+   "cat": "dress_socks",
+   "title": "3-Pack SILVER Extended Crew Dress Sock"
+  },
+  "w": {
+   "pdp": true,
+   "price": 68.4,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton85,metallic10,nylon4",
+   "cOk": "WRONG cotton85,metallic10,nylon4 want cotton85,elastane1,metallic10,nylon4",
+   "cat": "dress_socks",
+   "title": "3-Pack SILVER Extended Crew Dress Sock"
+  }
+ },
+ {
+  "idx": 51,
+  "site": "Amazon",
+  "known": true,
+  "r": {
+   "pdp": false,
+   "price": 19.95,
+   "cmp": null,
+   "src": "dom",
+   "pOk": "ok",
+   "comp": "elastane4,merino51,nylon45",
+   "cOk": "ok",
+   "cat": null,
+   "title": "Product summary presents key product information K"
+  },
+  "w": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "got null want 19.95",
+   "comp": null,
+   "cOk": "MISSED want elastane4,merino51,nylon45",
+   "cat": null,
+   "title": ""
+  }
+ },
+ {
+  "idx": 52,
+  "site": "Amazon",
+  "known": true,
+  "r": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "n/a",
+   "comp": null,
+   "cOk": "none/none",
+   "cat": null,
+   "title": "Product summary presents key product information K"
+  },
+  "w": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "n/a",
+   "comp": null,
+   "cOk": "none/none",
+   "cat": null,
+   "title": ""
+  }
+ },
+ {
+  "idx": 53,
+  "site": "Faherty",
+  "known": true,
+  "r": {
+   "pdp": true,
+   "price": 98,
+   "cmp": 198,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton20,elastane8,polyester72",
+   "cOk": "ok",
+   "cat": "underwear",
+   "title": "All Day Trunk (6\") - Navy Golden Sunrays"
+  },
+  "w": {
+   "pdp": true,
+   "price": 98,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "ok",
+   "comp": "cotton20,elastane8,polyester72",
+   "cOk": "ok",
+   "cat": "underwear",
+   "title": "All Day Trunk (6\") - Navy Golden Sunrays"
+  }
+ },
+ {
+  "idx": 54,
+  "site": "allbirds.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 25,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "tee",
+   "title": "Women's Recycled Tee - Logo"
+  },
+  "w": {
+   "pdp": true,
+   "price": 25,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "tee",
+   "title": "Women's Recycled Tee - Logo"
+  }
+ },
+ {
+  "idx": 55,
+  "site": "allbirds.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 35,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "socks",
+   "title": "Anytime No Show Sock"
+  },
+  "w": {
+   "pdp": true,
+   "price": 35,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "socks",
+   "title": "Anytime No Show Sock"
+  }
+ },
+ {
+  "idx": 56,
+  "site": "aloyoga.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 47,
+   "cmp": 68,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "elastane6,polyester94",
+   "cOk": "?",
+   "cat": null,
+   "title": "Alosoft Crop Finesse Short Sleeve - Spearmint"
+  },
+  "w": {
+   "pdp": true,
+   "price": 54,
+   "cmp": 68,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": null,
+   "title": "Alosoft Crop Finesse Short Sleeve - Spearmint"
+  }
+ },
+ {
+  "idx": 57,
+  "site": "aloyoga.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 30,
+   "cmp": 38,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "socks",
+   "title": "Women's Pulse Grip Sock - Pink Wild Rose"
+  },
+  "w": {
+   "pdp": true,
+   "price": 30,
+   "cmp": 38,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "socks",
+   "title": "Women's Pulse Grip Sock - Pink Wild Rose"
+  }
+ },
+ {
+  "idx": 58,
+  "site": "marinelayer.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 118,
+   "cmp": 118,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton80,polyester20",
+   "cOk": "?",
+   "cat": "sweatshirt",
+   "title": "Cloud 9 Fleece Relaxed Hoodie"
+  },
+  "w": {
+   "pdp": true,
+   "price": 118,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton80,polyester20",
+   "cOk": "?",
+   "cat": "sweatshirt",
+   "title": "Cloud 9 Fleece Relaxed Hoodie"
+  }
+ },
+ {
+  "idx": 59,
+  "site": "marinelayer.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 98,
+   "cmp": 98,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton80,polyester20",
+   "cOk": "?",
+   "cat": "sweatshirt",
+   "title": "Cloud 9 Fleece Jogger"
+  },
+  "w": {
+   "pdp": true,
+   "price": 98,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton80,polyester20",
+   "cOk": "?",
+   "cat": "sweatshirt",
+   "title": "Cloud 9 Fleece Jogger"
+  }
+ },
+ {
+  "idx": 60,
+  "site": "kotn.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 48,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "tee",
+   "title": "Women's Shrunken Tee in White"
+  },
+  "w": {
+   "pdp": true,
+   "price": 48,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "tee",
+   "title": "Women's Shrunken Tee in White"
+  }
+ },
+ {
+  "idx": 61,
+  "site": "kotn.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 138,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "coat",
+   "title": "Women's Cozy Track Jacket in Black"
+  },
+  "w": {
+   "pdp": true,
+   "price": 138,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "coat",
+   "title": "Women's Cozy Track Jacket in Black"
+  }
+ },
+ {
+  "idx": 62,
+  "site": "cotopaxi.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 325,
+   "cmp": 325,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "polyester100",
+   "cOk": "?",
+   "cat": "insulated",
+   "title": "Amigazo Max Down Jacket - Men's"
+  },
+  "w": {
+   "pdp": true,
+   "price": 325,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "insulated",
+   "title": "Amigazo Max Down Jacket - Men's"
+  }
+ },
+ {
+  "idx": 63,
+  "site": "cotopaxi.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 55,
+   "cmp": 55,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "elastane11,polyester89",
+   "cOk": "?",
+   "cat": "tee",
+   "title": "Pulso Tech T-Shirt - Women's"
+  },
+  "w": {
+   "pdp": true,
+   "price": 55,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "tee",
+   "title": "Pulso Tech T-Shirt - Women's"
+  }
+ },
+ {
+  "idx": 64,
+  "site": "reigningchamp.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 128,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "trousers",
+   "title": "Cotton Canvas Grounds Standard Pant"
+  },
+  "w": {
+   "pdp": true,
+   "price": 128,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "trousers",
+   "title": "Cotton Canvas Grounds Standard Pant"
+  }
+ },
+ {
+  "idx": 65,
+  "site": "reigningchamp.com",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 128,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "sweatshirt",
+   "title": "Midweight Terry Relaxed Hoodie"
+  },
+  "w": {
+   "pdp": true,
+   "price": 128,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "sweatshirt",
+   "title": "Midweight Terry Relaxed Hoodie"
+  }
+ },
+ {
+  "idx": 68,
+  "site": "Zara",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 59.9,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "nylon18,viscose82",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "BASIC HIGH NECK JUMPER"
+  },
+  "w": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": null,
+   "title": ""
+  }
+ },
+ {
+  "idx": 69,
+  "site": "Zara",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 59.9,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton67,linen13,polyester20",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "LIGHTWEIGHT STRIPED JACQUARD JUMPER"
+  },
+  "w": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": null,
+   "title": ""
+  }
+ },
+ {
+  "idx": 73,
+  "site": "Abercrombie",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 39,
+   "cmp": 65,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton55,elastane4,nylon41",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "A&F Madeline Crew Sweater"
+  },
+  "w": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": null,
+   "title": ""
+  }
+ },
+ {
+  "idx": 74,
+  "site": "Abercrombie",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 90,
+   "cmp": 90,
+   "src": "dom",
+   "pOk": "?",
+   "comp": "acrylic12,cotton55,nylon9,polyester24",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Crew Sweater"
+  },
+  "w": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": null,
+   "title": ""
+  }
+ },
+ {
+  "idx": 78,
+  "site": "Old Navy",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 15.99,
+   "cmp": 39.99,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Seaside Cotton Shaker Oversized Tunic Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 15.99,
+   "cmp": 39.99,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Seaside Cotton Shaker Oversized Tunic Sweater"
+  }
+ },
+ {
+  "idx": 79,
+  "site": "Old Navy",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 15.99,
+   "cmp": 39.99,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Seaside Cotton Shaker Oversized Tunic Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 15.99,
+   "cmp": 39.99,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Seaside Cotton Shaker Oversized Tunic Sweater"
+  }
+ },
+ {
+  "idx": 83,
+  "site": "L.L.Bean",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": null,
+   "title": "Holiday Delivery"
+  },
+  "w": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": null,
+   "title": "Holiday Delivery"
+  }
+ },
+ {
+  "idx": 84,
+  "site": "L.L.Bean",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": null,
+   "title": "Privacy"
+  },
+  "w": {
+   "pdp": true,
+   "price": null,
+   "cmp": null,
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": null,
+   "title": "Privacy"
+  }
+ },
+ {
+  "idx": 85,
+  "site": "Everlane",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 128,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Everyday Cotton Fisherman Sweater | Sodalite Blue "
+  },
+  "w": {
+   "pdp": true,
+   "price": 128,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cotton100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Everyday Cotton Fisherman Sweater | Sodalite Blue "
+  }
+ },
+ {
+  "idx": 86,
+  "site": "Everlane",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 198,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "alpaca55,nylon30,wool15",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Alpaca Pullover Sweater | Dark Forest"
+  },
+  "w": "BLOCKED 429"
+ },
+ {
+  "idx": 87,
+  "site": "Banana Republic",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 65,
+   "cmp": 90,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "merino100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Merino Wool Crew-Neck Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 65,
+   "cmp": 90,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Merino Wool Crew-Neck Sweater"
+  }
+ },
+ {
+  "idx": 88,
+  "site": "Banana Republic",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 160,
+   "cmp": 230,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "nylon20,wool80",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Italian Merino Wool-Blend Turtleneck Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 160,
+   "cmp": 230,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Italian Merino Wool-Blend Turtleneck Sweater"
+  }
+ },
+ {
+  "idx": 89,
+  "site": "Quince",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 99.9,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cashmere100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Mongolian Cashmere Polo Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 99.9,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cashmere100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Mongolian Cashmere Polo Sweater"
+  }
+ },
+ {
+  "idx": 90,
+  "site": "Quince",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 99.9,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cashmere100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Mongolian Cashmere Fisherman Crewneck Sweater"
+  },
+  "w": {
+   "pdp": true,
+   "price": 99.9,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "cashmere100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Mongolian Cashmere Fisherman Crewneck Sweater"
+  }
+ },
+ {
+  "idx": 91,
+  "site": "Nordstrom",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 99.5,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "merino100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Washable Italian Merino Wool Quarter Zip Sweater"
+  },
+  "w": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": null,
+   "title": ""
+  }
+ },
+ {
+  "idx": 92,
+  "site": "Nordstrom",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 95,
+   "cmp": null,
+   "src": "json-ld",
+   "pOk": "?",
+   "comp": "merino100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Italian Merino Wool Crewneck Sweater"
+  },
+  "w": {
+   "pdp": false,
+   "price": null,
+   "cmp": null,
+   "pOk": "?",
+   "comp": null,
+   "cOk": "?",
+   "cat": null,
+   "title": ""
+  }
+ },
+ {
+  "idx": 93,
+  "site": "Madewell",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 138,
+   "cmp": null,
+   "src": "dom",
+   "pOk": "?",
+   "comp": "merino100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Fair Isle V-Neck Sweater in 100% Wool"
+  },
+  "w": {
+   "pdp": true,
+   "price": 138,
+   "cmp": null,
+   "src": "dom",
+   "pOk": "?",
+   "comp": "merino100",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "Fair Isle V-Neck Sweater in 100% Wool"
+  }
+ },
+ {
+  "idx": 94,
+  "site": "Madewell",
+  "known": false,
+  "r": {
+   "pdp": true,
+   "price": 138,
+   "cmp": null,
+   "src": "dom",
+   "pOk": "?",
+   "comp": "alpaca18,elastane2,merino36,nylon26,viscose18",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "The Ava Sweater in CloudSoft"
+  },
+  "w": {
+   "pdp": true,
+   "price": 138,
+   "cmp": null,
+   "src": "dom",
+   "pOk": "?",
+   "comp": "alpaca18,elastane2,merino36,nylon26,viscose18",
+   "cOk": "?",
+   "cat": "sweater",
+   "title": "The Ava Sweater in CloudSoft"
+  }
+ }
+]

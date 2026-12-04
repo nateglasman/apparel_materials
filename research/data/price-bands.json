@@ -1,0 +1,844 @@
+{
+  "_meta": {
+    "version": "0.2.0-draft",
+    "currency": "USD",
+    "priceBasis": "Current selling price, per unit (multipacks divided by pack size). Bands were built from full list prices on 2026-12-03; see research/price-bands.md.",
+    "bands": "[low, high) in USD per tier. Used for the tier label shown in the panel.",
+    "anchors": "Typical (median) price of each tier, from research/notes/prices.md section 3. The expected material score is interpolated between anchors on a log-price scale, so there are no cliffs at band edges (rubric.md step 3).",
+    "expected": "Expected material score (0-100) at each anchor: the score of the composition typically sold at that tier in this category, so a typical product grades C. Judgment calibrated against the 30 hand-scored products in rubric.md.",
+    "variants": "Optional sub-bands selected by title keyword, longest match first. A variant replaces bands and anchors, not expected scores.",
+    "perUnit": "If true, divide the price by the detected pack size."
+  },
+  "sweater": {
+    "bands": {
+      "mass": [
+        15,
+        80
+      ],
+      "mid": [
+        80,
+        170
+      ],
+      "premium": [
+        170,
+        430
+      ],
+      "luxury": [
+        430,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 45,
+      "mid": 148,
+      "premium": 198,
+      "luxury": 950
+    },
+    "expected": {
+      "mass": 56,
+      "mid": 70,
+      "premium": 82,
+      "luxury": 93
+    }
+  },
+  "sweatshirt": {
+    "bands": {
+      "mass": [
+        10,
+        70
+      ],
+      "mid": [
+        70,
+        160
+      ],
+      "premium": [
+        160,
+        450
+      ],
+      "luxury": [
+        450,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 45,
+      "mid": 110,
+      "premium": 225,
+      "luxury": 890
+    },
+    "expected": {
+      "mass": 65,
+      "mid": 73,
+      "premium": 76,
+      "luxury": 80
+    }
+  },
+  "tee": {
+    "bands": {
+      "mass": [
+        5,
+        35
+      ],
+      "mid": [
+        35,
+        75
+      ],
+      "premium": [
+        75,
+        220
+      ],
+      "luxury": [
+        220,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 22,
+      "mid": 58,
+      "premium": 98,
+      "luxury": 490
+    },
+    "expected": {
+      "mass": 68,
+      "mid": 74,
+      "premium": 77,
+      "luxury": 80
+    },
+    "variants": [
+      {
+        "match": [
+          "polo",
+          "polo shirt",
+          "rugby",
+          "rugby shirt"
+        ],
+        "bands": {
+          "mass": [
+            10,
+            50
+          ],
+          "mid": [
+            50,
+            120
+          ],
+          "premium": [
+            120,
+            380
+          ],
+          "luxury": [
+            380,
+            null
+          ]
+        },
+        "anchors": {
+          "mass": 27,
+          "mid": 88,
+          "premium": 168,
+          "luxury": 850
+        }
+      }
+    ]
+  },
+  "shirt": {
+    "bands": {
+      "mass": [
+        15,
+        75
+      ],
+      "mid": [
+        75,
+        160
+      ],
+      "premium": [
+        160,
+        370
+      ],
+      "luxury": [
+        370,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 45,
+      "mid": 118,
+      "premium": 228,
+      "luxury": 595
+    },
+    "expected": {
+      "mass": 65,
+      "mid": 74,
+      "premium": 78,
+      "luxury": 84
+    }
+  },
+  "dress_skirt": {
+    "bands": {
+      "mass": [
+        15,
+        70
+      ],
+      "mid": [
+        70,
+        170
+      ],
+      "premium": [
+        170,
+        600
+      ],
+      "luxury": [
+        600,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 45,
+      "mid": 104,
+      "premium": 268,
+      "luxury": 1290
+    },
+    "expected": {
+      "mass": 52,
+      "mid": 64,
+      "premium": 76,
+      "luxury": 88
+    },
+    "variants": [
+      {
+        "match": [
+          "skirt",
+          "skirts",
+          "skort",
+          "mini skirt",
+          "midi skirt"
+        ],
+        "bands": {
+          "mass": [
+            10,
+            65
+          ],
+          "mid": [
+            65,
+            180
+          ],
+          "premium": [
+            180,
+            500
+          ],
+          "luxury": [
+            500,
+            null
+          ]
+        },
+        "anchors": {
+          "mass": 38,
+          "mid": 118,
+          "premium": 265,
+          "luxury": 990
+        }
+      },
+      {
+        "match": [
+          "blouse",
+          "blouses"
+        ],
+        "bands": {
+          "mass": [
+            10,
+            80
+          ],
+          "mid": [
+            80,
+            160
+          ],
+          "premium": [
+            160,
+            360
+          ],
+          "luxury": [
+            360,
+            null
+          ]
+        },
+        "anchors": {
+          "mass": 45,
+          "mid": 138,
+          "premium": 188,
+          "luxury": 690
+        }
+      }
+    ]
+  },
+  "jeans": {
+    "bands": {
+      "mass": [
+        15,
+        85
+      ],
+      "mid": [
+        85,
+        200
+      ],
+      "premium": [
+        200,
+        410
+      ],
+      "luxury": [
+        410,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 50,
+      "mid": 148,
+      "premium": 258,
+      "luxury": 640
+    },
+    "expected": {
+      "mass": 70,
+      "mid": 73,
+      "premium": 75,
+      "luxury": 76
+    }
+  },
+  "trousers": {
+    "bands": {
+      "mass": [
+        15,
+        70
+      ],
+      "mid": [
+        70,
+        160
+      ],
+      "premium": [
+        160,
+        440
+      ],
+      "luxury": [
+        440,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 40,
+      "mid": 128,
+      "premium": 198,
+      "luxury": 1000
+    },
+    "expected": {
+      "mass": 66,
+      "mid": 73,
+      "premium": 77,
+      "luxury": 84
+    },
+    "variants": [
+      {
+        "match": [
+          "shorts",
+          "chino shorts",
+          "cargo shorts",
+          "bermuda",
+          "bermuda shorts"
+        ],
+        "bands": {
+          "mass": [
+            10,
+            50
+          ],
+          "mid": [
+            50,
+            110
+          ],
+          "premium": [
+            110,
+            340
+          ],
+          "luxury": [
+            340,
+            null
+          ]
+        },
+        "anchors": {
+          "mass": 30,
+          "mid": 78,
+          "premium": 150,
+          "luxury": 750
+        }
+      }
+    ]
+  },
+  "tailoring": {
+    "bands": {
+      "mass": [
+        25,
+        120
+      ],
+      "mid": [
+        120,
+        310
+      ],
+      "premium": [
+        310,
+        950
+      ],
+      "luxury": [
+        950,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 60,
+      "mid": 248,
+      "premium": 385,
+      "luxury": 2290
+    },
+    "expected": {
+      "mass": 50,
+      "mid": 70,
+      "premium": 82,
+      "luxury": 93
+    },
+    "variants": [
+      {
+        "match": [
+          "suit",
+          "suits",
+          "tuxedo",
+          "two-piece suit",
+          "3-piece suit"
+        ],
+        "excludeIfAlso": [
+          "suit jacket",
+          "suit trousers",
+          "suit pant",
+          "suit pants"
+        ],
+        "bands": {
+          "mass": [
+            80,
+            300
+          ],
+          "mid": [
+            300,
+            700
+          ],
+          "premium": [
+            700,
+            2000
+          ],
+          "luxury": [
+            2000,
+            null
+          ]
+        },
+        "anchors": {
+          "mass": 150,
+          "mid": 450,
+          "premium": 1200,
+          "luxury": 3500
+        },
+        "confidence": "low"
+      },
+      {
+        "match": [
+          "dress pants",
+          "dress trousers",
+          "suit trousers",
+          "suit pant",
+          "suit pants",
+          "tailored trousers",
+          "wool trousers",
+          "flannel trousers",
+          "pleated trousers"
+        ],
+        "bands": {
+          "mass": [
+            20,
+            70
+          ],
+          "mid": [
+            70,
+            210
+          ],
+          "premium": [
+            210,
+            500
+          ],
+          "luxury": [
+            500,
+            null
+          ]
+        },
+        "anchors": {
+          "mass": 35,
+          "mid": 148,
+          "premium": 298,
+          "luxury": 850
+        }
+      }
+    ]
+  },
+  "coat": {
+    "bands": {
+      "mass": [
+        40,
+        130
+      ],
+      "mid": [
+        130,
+        380
+      ],
+      "premium": [
+        380,
+        1350
+      ],
+      "luxury": [
+        1350,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 65,
+      "mid": 268,
+      "premium": 550,
+      "luxury": 3195
+    },
+    "expected": {
+      "mass": 50,
+      "mid": 70,
+      "premium": 82,
+      "luxury": 93
+    }
+  },
+  "technical_shell": {
+    "bands": {
+      "mass": [
+        20,
+        85
+      ],
+      "mid": [
+        85,
+        240
+      ],
+      "premium": [
+        240,
+        600
+      ],
+      "luxury": [
+        600,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 50,
+      "mid": 150,
+      "premium": 400,
+      "luxury": 975
+    },
+    "expected": null,
+    "note": "Not graded in v1; bands are kept so the panel can still say where the price sits."
+  },
+  "insulated": {
+    "bands": {
+      "mass": [
+        25,
+        110
+      ],
+      "mid": [
+        110,
+        340
+      ],
+      "premium": [
+        340,
+        900
+      ],
+      "luxury": [
+        900,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 55,
+      "mid": 230,
+      "premium": 495,
+      "luxury": 1600
+    },
+    "expected": {
+      "mass": 45,
+      "mid": 62,
+      "premium": 80,
+      "luxury": 90
+    }
+  },
+  "underwear": {
+    "perUnit": true,
+    "bands": {
+      "mass": [
+        2,
+        13
+      ],
+      "mid": [
+        13,
+        40
+      ],
+      "premium": [
+        40,
+        90
+      ],
+      "luxury": [
+        90,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 5,
+      "mid": 36,
+      "premium": 50,
+      "luxury": 120
+    },
+    "expected": {
+      "mass": 68,
+      "mid": 74,
+      "premium": 79,
+      "luxury": 86
+    },
+    "note": "Luxury anchor is a placeholder (no reliable source)."
+  },
+  "sleepwear": {
+    "bands": {
+      "mass": [
+        10,
+        55
+      ],
+      "mid": [
+        55,
+        120
+      ],
+      "premium": [
+        120,
+        310
+      ],
+      "luxury": [
+        310,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 30,
+      "mid": 98,
+      "premium": 158,
+      "luxury": 600
+    },
+    "expected": {
+      "mass": 55,
+      "mid": 70,
+      "premium": 80,
+      "luxury": 92
+    },
+    "note": "Per set. A single piece (just the pants) is about 60% of a set."
+  },
+  "socks": {
+    "perUnit": true,
+    "bands": {
+      "mass": [
+        1,
+        6
+      ],
+      "mid": [
+        6,
+        20
+      ],
+      "premium": [
+        20,
+        45
+      ],
+      "luxury": [
+        45,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 2,
+      "mid": 18,
+      "premium": 28,
+      "luxury": 80
+    },
+    "expected": {
+      "mass": 60,
+      "mid": 75,
+      "premium": 80,
+      "luxury": 90
+    }
+  },
+  "swimwear": {
+    "bands": {
+      "mass": [
+        10,
+        50
+      ],
+      "mid": [
+        50,
+        100
+      ],
+      "premium": [
+        100,
+        220
+      ],
+      "luxury": [
+        220,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 30,
+      "mid": 90,
+      "premium": 120,
+      "luxury": 400
+    },
+    "expected": {
+      "mass": 72,
+      "mid": 74,
+      "premium": 76,
+      "luxury": 78
+    },
+    "confidence": "low",
+    "note": "Per piece (a bikini top or bottom is one piece)."
+  },
+  "performance_top": {
+    "bands": {
+      "mass": [
+        5,
+        40
+      ],
+      "mid": [
+        40,
+        90
+      ],
+      "premium": [
+        90,
+        200
+      ],
+      "luxury": [
+        200,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 25,
+      "mid": 68,
+      "premium": 120,
+      "luxury": 300
+    },
+    "expected": {
+      "mass": 70,
+      "mid": 74,
+      "premium": 78,
+      "luxury": 82
+    },
+    "confidence": "low",
+    "note": "From performance-tee and base-layer bands in notes/prices.md."
+  },
+  "performance_bottom": {
+    "bands": {
+      "mass": [
+        10,
+        55
+      ],
+      "mid": [
+        55,
+        130
+      ],
+      "premium": [
+        130,
+        360
+      ],
+      "luxury": [
+        360,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 32,
+      "mid": 98,
+      "premium": 182,
+      "luxury": 700
+    },
+    "expected": {
+      "mass": 72,
+      "mid": 74,
+      "premium": 75,
+      "luxury": 76
+    },
+    "variants": [
+      {
+        "match": [
+          "shorts",
+          "running shorts",
+          "gym shorts",
+          "bike shorts",
+          "skort"
+        ],
+        "bands": {
+          "mass": [
+            10,
+            45
+          ],
+          "mid": [
+            45,
+            100
+          ],
+          "premium": [
+            100,
+            250
+          ],
+          "luxury": [
+            250,
+            null
+          ]
+        },
+        "anchors": {
+          "mass": 25,
+          "mid": 68,
+          "premium": 130,
+          "luxury": 400
+        },
+        "confidence": "low"
+      }
+    ],
+    "note": "Leggings/activewear-bottom bands from notes/prices.md; shorts variant is a judgment between the shorts and activewear-bottom bands."
+  },
+  "dress_socks": {
+    "perUnit": true,
+    "bands": {
+      "mass": [
+        1,
+        6
+      ],
+      "mid": [
+        6,
+        20
+      ],
+      "premium": [
+        20,
+        45
+      ],
+      "luxury": [
+        45,
+        null
+      ]
+    },
+    "anchors": {
+      "mass": 2,
+      "mid": 18,
+      "premium": 28,
+      "luxury": 80
+    },
+    "expected": {
+      "mass": 60,
+      "mid": 75,
+      "premium": 80,
+      "luxury": 90
+    },
+    "note": "Same bands as socks (no separate dress-sock price sample)."
+  }
+}

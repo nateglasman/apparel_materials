@@ -1,0 +1,609 @@
+{
+  "_meta": {
+    "version": "0.2.0-draft",
+    "description": "One entry per fiber. Synonyms are matched case-insensitively after the parser strips trademark symbols and marketing modifiers (see _stripModifiers). Longest synonym wins, so 'extra fine merino wool' maps to merino before 'wool' can match.",
+    "baseTier": "Raw fiber cost tier, 1 (<$2.5/kg) to 5 (>$200/kg). See research/notes/fibers.md section 6. Used to scale 'premium' points (rubric.md step 1).",
+    "tokenThresholdPct": "For luxury fibers: below this share of the graded part the fiber earns no premium credit and the panel flags it as token.",
+    "fullCreditPct": "For luxury fibers: at or above this share the fiber earns full premium credit. Between tokenThresholdPct and fullCreditPct, credit is interpolated.",
+    "_stripModifiers": [
+      "recycled",
+      "organic",
+      "responsibly sourced",
+      "rws",
+      "rds",
+      "certified",
+      "regenerative",
+      "bci",
+      "repreve",
+      "repreve takeback",
+      "lenzing",
+      "ecovero",
+      "livaeco",
+      "sorona",
+      "creora",
+      "coolmax",
+      "®",
+      "™",
+      "*"
+    ]
+  },
+  "cotton": {
+    "synonyms": [
+      "cotton",
+      "combed cotton",
+      "ring-spun cotton",
+      "ringspun cotton",
+      "pima cotton",
+      "pima",
+      "supima cotton",
+      "supima",
+      "egyptian cotton",
+      "giza cotton",
+      "sea island cotton",
+      "mercerized cotton",
+      "upland cotton",
+      "coton",
+      "baumwolle",
+      "cotone",
+      "algodón",
+      "algodon",
+      "katoen",
+      "bomull"
+    ],
+    "family": "natural_plant",
+    "baseTier": 1,
+    "costPerKgUsd": 1.8
+  },
+  "linen": {
+    "synonyms": [
+      "linen",
+      "flax",
+      "lin",
+      "leinen",
+      "flachs",
+      "lino",
+      "linho"
+    ],
+    "family": "natural_plant",
+    "baseTier": 2,
+    "costPerKgUsd": 6.5
+  },
+  "hemp": {
+    "synonyms": [
+      "hemp",
+      "true hemp",
+      "chanvre",
+      "hanf",
+      "canapa",
+      "cáñamo",
+      "canamo"
+    ],
+    "family": "natural_plant",
+    "baseTier": 2,
+    "costPerKgUsd": null
+  },
+  "ramie": {
+    "synonyms": [
+      "ramie",
+      "ramiè",
+      "ramio"
+    ],
+    "family": "natural_plant",
+    "baseTier": 1,
+    "costPerKgUsd": null
+  },
+  "wool": {
+    "synonyms": [
+      "wool",
+      "virgin wool",
+      "new wool",
+      "fleece wool",
+      "pure new wool",
+      "lambswool",
+      "lamb's wool",
+      "lambs wool",
+      "shetland wool",
+      "shetland",
+      "geelong",
+      "geelong lambswool",
+      "donegal wool",
+      "british wool",
+      "boiled wool",
+      "laine",
+      "wolle",
+      "lana",
+      "lã",
+      "schurwolle",
+      "laine vierge"
+    ],
+    "family": "natural_animal",
+    "baseTier": 2,
+    "costPerKgUsd": 4.2,
+    "notes": "Unspecified 'wool' may be coarse (28 µm ≈ $4/kg) or fine. Recycled wool maps here too (unsourced judgment: shorter fibers, but no source rated it separately)."
+  },
+  "merino": {
+    "synonyms": [
+      "merino",
+      "merino wool",
+      "extra fine merino",
+      "extrafine merino",
+      "extra-fine merino",
+      "extra fine merino wool",
+      "extrafine merino wool",
+      "extra-fine merino wool",
+      "superfine merino",
+      "superfine merino wool",
+      "ultrafine merino",
+      "fine merino",
+      "laine mérinos",
+      "merinowolle",
+      "lana merino"
+    ],
+    "family": "natural_animal",
+    "baseTier": 3,
+    "costPerKgUsd": 16
+  },
+  "cashmere": {
+    "synonyms": [
+      "cashmere",
+      "cashmere wool",
+      "kaschmir",
+      "cachemire",
+      "cachemira",
+      "cashmir",
+      "cashgora"
+    ],
+    "family": "luxury_animal",
+    "baseTier": 4,
+    "costPerKgUsd": 115,
+    "tokenThresholdPct": 10,
+    "fullCreditPct": 30
+  },
+  "alpaca": {
+    "synonyms": [
+      "alpaca",
+      "baby alpaca",
+      "alpaca wool",
+      "suri alpaca",
+      "royal alpaca",
+      "alpaga",
+      "alpaka",
+      "llama",
+      "lama",
+      "llama wool"
+    ],
+    "family": "luxury_animal",
+    "baseTier": 3,
+    "costPerKgUsd": null,
+    "tokenThresholdPct": 10,
+    "fullCreditPct": 30,
+    "notes": "No reliable raw price found. Tier 3 is a judgment from fineness (20–34 µm) and market position."
+  },
+  "mohair": {
+    "synonyms": [
+      "mohair",
+      "kid mohair",
+      "super kid mohair"
+    ],
+    "family": "luxury_animal",
+    "baseTier": 3,
+    "costPerKgUsd": 21,
+    "tokenThresholdPct": 10,
+    "fullCreditPct": 30
+  },
+  "camel": {
+    "synonyms": [
+      "camel",
+      "camel hair",
+      "camelhair",
+      "baby camel",
+      "cammello",
+      "chameau",
+      "kamel",
+      "camello",
+      "kamelhaar"
+    ],
+    "family": "luxury_animal",
+    "baseTier": 4,
+    "costPerKgUsd": null,
+    "tokenThresholdPct": 10,
+    "fullCreditPct": 30,
+    "notes": "No reliable raw price found. Tier 4 is a judgment (fine down 19–24 µm, low yield)."
+  },
+  "yak": {
+    "synonyms": [
+      "yak",
+      "yak wool",
+      "yak down",
+      "yack"
+    ],
+    "family": "luxury_animal",
+    "baseTier": 3,
+    "costPerKgUsd": null,
+    "tokenThresholdPct": 10,
+    "fullCreditPct": 30
+  },
+  "angora": {
+    "synonyms": [
+      "angora",
+      "angora rabbit hair",
+      "angora rabbit"
+    ],
+    "family": "luxury_animal",
+    "baseTier": 3,
+    "costPerKgUsd": null,
+    "tokenThresholdPct": 10,
+    "fullCreditPct": 30
+  },
+  "vicuna": {
+    "synonyms": [
+      "vicuña",
+      "vicuna",
+      "vicuña wool",
+      "vicuna wool",
+      "vigogna",
+      "vigogne",
+      "vikunja"
+    ],
+    "family": "luxury_animal",
+    "baseTier": 5,
+    "costPerKgUsd": 450,
+    "tokenThresholdPct": 10,
+    "fullCreditPct": 30
+  },
+  "guanaco": {
+    "synonyms": [
+      "guanaco",
+      "guanako"
+    ],
+    "family": "luxury_animal",
+    "baseTier": 5,
+    "costPerKgUsd": null,
+    "tokenThresholdPct": 10,
+    "fullCreditPct": 30
+  },
+  "qiviut": {
+    "synonyms": [
+      "qiviut",
+      "muskox",
+      "musk ox"
+    ],
+    "family": "luxury_animal",
+    "baseTier": 5,
+    "costPerKgUsd": null,
+    "tokenThresholdPct": 10,
+    "fullCreditPct": 30
+  },
+  "silk": {
+    "synonyms": [
+      "silk",
+      "mulberry silk",
+      "silk charmeuse",
+      "seta",
+      "soie",
+      "seide",
+      "seda",
+      "zijde"
+    ],
+    "family": "natural_animal",
+    "baseTier": 4,
+    "costPerKgUsd": 60,
+    "tokenThresholdPct": 10,
+    "fullCreditPct": 30
+  },
+  "viscose": {
+    "synonyms": [
+      "viscose",
+      "rayon",
+      "viscose rayon",
+      "viscosa",
+      "viskose",
+      "bamboo",
+      "bamboo viscose",
+      "viscose from bamboo",
+      "rayon from bamboo",
+      "rayon made from bamboo",
+      "bamboo rayon",
+      "ecovero viscose",
+      "livaeco viscose"
+    ],
+    "family": "regenerated",
+    "baseTier": 1,
+    "costPerKgUsd": 1.9,
+    "notes": "Bare 'bamboo' is legally suspect (FTC, EU Annex I); map to viscose and add a 'likely rayon' note."
+  },
+  "modal": {
+    "synonyms": [
+      "modal",
+      "micromodal",
+      "micro modal",
+      "tencel modal"
+    ],
+    "family": "regenerated",
+    "baseTier": 2,
+    "costPerKgUsd": null
+  },
+  "lyocell": {
+    "synonyms": [
+      "lyocell",
+      "tencel",
+      "tencel lyocell",
+      "bamboo lyocell",
+      "refibra"
+    ],
+    "family": "regenerated",
+    "baseTier": 2,
+    "costPerKgUsd": null
+  },
+  "cupro": {
+    "synonyms": [
+      "cupro",
+      "bemberg",
+      "bemberg cupro",
+      "cuprammonium rayon"
+    ],
+    "family": "regenerated",
+    "baseTier": 2,
+    "costPerKgUsd": null
+  },
+  "acetate": {
+    "synonyms": [
+      "acetate",
+      "acetato",
+      "acetat",
+      "acétate"
+    ],
+    "family": "regenerated",
+    "baseTier": 1,
+    "costPerKgUsd": null
+  },
+  "polyester": {
+    "synonyms": [
+      "polyester",
+      "poly",
+      "rpet",
+      "pet",
+      "recycled polyester",
+      "poliestere",
+      "poliéster",
+      "polyester fibre",
+      "triexta",
+      "ptt",
+      "pbt",
+      "polyester pbt",
+      "sorona"
+    ],
+    "family": "synthetic",
+    "baseTier": 1,
+    "costPerKgUsd": 0.9
+  },
+  "elastomultiester": {
+    "synonyms": [
+      "elastomultiester",
+      "elasterell-p",
+      "t400",
+      "lycra t400",
+      "t-400"
+    ],
+    "family": "synthetic",
+    "baseTier": 1,
+    "costPerKgUsd": null,
+    "notes": "A polyester bicomponent designed for stretch recovery (LYCRA T400). Rated like elastane in denim and trousers."
+  },
+  "nylon": {
+    "synonyms": [
+      "nylon",
+      "polyamide",
+      "polyamide nylon",
+      "pa",
+      "nylon 6",
+      "nylon 6,6",
+      "nylon 66",
+      "poliammide",
+      "polyamid",
+      "poliamida",
+      "nailon",
+      "cordura"
+    ],
+    "family": "synthetic",
+    "baseTier": 1,
+    "costPerKgUsd": 2
+  },
+  "acrylic": {
+    "synonyms": [
+      "acrylic",
+      "acrilico",
+      "acrilica",
+      "acrylique",
+      "acrílico",
+      "polyacryl",
+      "polyacrylic"
+    ],
+    "family": "synthetic",
+    "baseTier": 1,
+    "costPerKgUsd": 2.3
+  },
+  "modacrylic": {
+    "synonyms": [
+      "modacrylic",
+      "modacrilica",
+      "modacryl",
+      "modacrylique",
+      "modacrílico"
+    ],
+    "family": "synthetic",
+    "baseTier": 1,
+    "costPerKgUsd": null
+  },
+  "elastane": {
+    "synonyms": [
+      "elastane",
+      "spandex",
+      "lycra",
+      "lycra spandex",
+      "lycra elastane",
+      "elastan",
+      "élasthanne",
+      "elasthan",
+      "elastano",
+      "elastic",
+      "creora",
+      "roica"
+    ],
+    "family": "synthetic",
+    "baseTier": 2,
+    "costPerKgUsd": 3.4,
+    "notes": "'Elastic' appears as a fiber line on some sock labels (Mack Weldon P51)."
+  },
+  "polypropylene": {
+    "synonyms": [
+      "polypropylene",
+      "olefin",
+      "polipropilene",
+      "polipropilenica",
+      "polypropylen",
+      "polypropylène",
+      "polipropileno",
+      "lastol",
+      "elastolefin"
+    ],
+    "family": "synthetic",
+    "baseTier": 1,
+    "costPerKgUsd": null
+  },
+  "polyethylene": {
+    "synonyms": [
+      "polyethylene",
+      "polietilenica",
+      "polyethylen",
+      "polyéthylène",
+      "polietileno",
+      "dyneema",
+      "uhmwpe"
+    ],
+    "family": "synthetic",
+    "baseTier": 1,
+    "costPerKgUsd": null
+  },
+  "pla": {
+    "synonyms": [
+      "pla",
+      "polylactide",
+      "polilattide",
+      "polylactid",
+      "polilactida"
+    ],
+    "family": "synthetic",
+    "baseTier": 1,
+    "costPerKgUsd": null
+  },
+  "rubber": {
+    "synonyms": [
+      "rubber",
+      "elastodiene",
+      "latex",
+      "gomma"
+    ],
+    "family": "synthetic",
+    "baseTier": 1,
+    "costPerKgUsd": null
+  },
+  "metallic": {
+    "synonyms": [
+      "metallic",
+      "metallic fiber",
+      "metal",
+      "metallised",
+      "metallized",
+      "lurex",
+      "silver",
+      "ionic+ silver",
+      "x-static",
+      "metallo",
+      "metall",
+      "metálico"
+    ],
+    "family": "other",
+    "baseTier": 1,
+    "costPerKgUsd": null,
+    "notes": "Decorative (Lurex) or anti-odor (silver). Treated as a functional minor fiber in every category."
+  },
+  "down": {
+    "synonyms": [
+      "down",
+      "goose down",
+      "duck down",
+      "white goose down",
+      "white duck down",
+      "washed duck down",
+      "plumes",
+      "daunen",
+      "piumino",
+      "duvet"
+    ],
+    "family": "fill",
+    "baseTier": 4,
+    "costPerKgUsd": null,
+    "notes": "Fill only. Graded by fill power and down share in the 'insulated' category, not by this tier."
+  },
+  "feather": {
+    "synonyms": [
+      "feather",
+      "feathers",
+      "plumage",
+      "federn",
+      "piuma",
+      "plume"
+    ],
+    "family": "fill",
+    "baseTier": 2,
+    "costPerKgUsd": null
+  },
+  "other": {
+    "synonyms": [
+      "other fiber",
+      "other fibers",
+      "other fibres",
+      "other fibre",
+      "autres fibres",
+      "andere fasern",
+      "altre fibre",
+      "otras fibras",
+      "mixed fibres",
+      "unspecified textile composition",
+      "unknown fiber content",
+      "undetermined fiber content"
+    ],
+    "family": "unknown",
+    "baseTier": 1,
+    "costPerKgUsd": null,
+    "notes": "Legally ≤5% each (US) or ≤5%/≤15% total (EU). Ignored when ≤5%; rated 'acceptable' above that."
+  },
+  "leather": {
+    "synonyms": [
+      "leather",
+      "cow leather",
+      "cowhide",
+      "suede",
+      "shearling",
+      "lambskin",
+      "contains non-textile parts of animal origin"
+    ],
+    "family": "non_textile",
+    "baseTier": 3,
+    "costPerKgUsd": null,
+    "notes": "Not a textile fiber. Shown in the panel, never scored."
+  },
+  "triacetate": {
+    "synonyms": [
+      "triacetate",
+      "triacétate",
+      "triacetat",
+      "triacetato"
+    ],
+    "family": "regenerated",
+    "baseTier": 1,
+    "costPerKgUsd": null,
+    "notes": "More wrinkle- and heat-resistant than acetate (UGA Extension). Rated separately since rubric v1.1 (W7)."
+  }
+}

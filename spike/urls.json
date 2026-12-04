@@ -1,0 +1,812 @@
+[
+ {
+  "site": "Target",
+  "url": "https://www.target.com/p/men-39-s-soft-knit-wool-blend-crewneck-sweater-goodfellow-38-co-8482-navy-blue-l/-/A-95065873",
+  "truth": {
+   "price": 30,
+   "compareAt": null,
+   "composition": "60% Cotton, 30% Nylon, 10% Wool",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Target",
+  "url": "https://www.target.com/p/men-39-s-vintage-fair-isle-crewneck-sweater-goodfellow-38-co-8482-green-yellow-s/-/A-95071105",
+  "truth": {
+   "price": 40,
+   "compareAt": null,
+   "composition": "55% Cotton, 23% Recycled Polyester, 19% Nylon, 3% Spandex",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Target",
+  "url": "https://www.target.com/p/women-s-relaxed-cable-turtleneck-pullover-sweater-universal-thread/-/A-95161233",
+  "truth": {
+   "price": 35,
+   "compareAt": null,
+   "composition": "100% Cotton",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Amazon",
+  "url": "https://www.amazon.com/dp/B08TVKYGYB",
+  "truth": {
+   "price": null,
+   "compareAt": null,
+   "composition": "56% Cotton, 23% Polyester, 18% Acrylic, 3% Elastane",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Amazon",
+  "url": "https://www.amazon.com/dp/B0D1YKPSDJ",
+  "truth": {
+   "price": 22.9,
+   "compareAt": null,
+   "composition": "100% Cotton",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Gap",
+  "url": "https://www.gap.com/browse/product.do?pid=907276032",
+  "truth": {
+   "price": 48,
+   "compareAt": 69.95,
+   "composition": "53% Cotton, 24% Nylon, 23% Acrylic.",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Gap",
+  "url": "https://www.gap.com/browse/product.do?pid=1182958012",
+  "truth": {
+   "price": 80,
+   "compareAt": 89.95,
+   "composition": "60% Cotton, 30% Nylon, 10% Wool.",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Gap",
+  "url": "https://www.gap.com/browse/product.do?pid=889774062",
+  "truth": {
+   "price": 47,
+   "compareAt": 59.95,
+   "composition": "100% Cotton.",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Naadam",
+  "url": "https://naadam.co/products/the-original-cashmere-sweater-womens",
+  "truth": {
+   "price": 75,
+   "compareAt": 98,
+   "composition": "100% cashmere, under $100.",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Naadam",
+  "url": "https://naadam.co/products/super-luxe-cashmere-turtleneck",
+  "truth": {
+   "price": 428,
+   "compareAt": null,
+   "composition": "100% Cashmere",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Naadam",
+  "url": "https://naadam.co/products/cashmino-honeycomb-crewneck-sweater",
+  "truth": {
+   "price": 89.1,
+   "compareAt": 198,
+   "composition": "90% Wool, 10% Cashmere",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Naadam",
+  "url": "https://naadam.co/products/wool-cotton-skier-crewneck-sweater",
+  "truth": {
+   "price": 148,
+   "compareAt": null,
+   "composition": "55% Merino Wool, 25% Recycled Nylon, 20% Organic Cotton",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Jenni Kayne",
+  "url": "https://www.jennikayne.com/products/murphy-cardigan-ivory",
+  "truth": {
+   "price": 495,
+   "compareAt": null,
+   "composition": "80% cashmere, 18% polyamide, 2% elastane.",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Jenni Kayne",
+  "url": "https://www.jennikayne.com/products/cashmere-oversized-crewneck-undyed-stone",
+  "truth": {
+   "price": 495,
+   "compareAt": null,
+   "composition": "100% cashmere.",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Jenni Kayne",
+  "url": "https://www.jennikayne.com/products/everyday-sweater-taupe",
+  "truth": {
+   "price": 195,
+   "compareAt": null,
+   "composition": "40% wool, 25% viscose, 25% polyamide, 10% cashmere.",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Faherty",
+  "url": "https://fahertybrand.com/products/steven-paul-judd-zip-cardigan-forest-thunderbird",
+  "truth": {
+   "price": 348,
+   "compareAt": null,
+   "composition": "40% Alpaca, 35% Acrylic, 25% Wool",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Faherty",
+  "url": "https://fahertybrand.com/products/vintage-marl-sweater-new-york-navy-night-marl",
+  "truth": {
+   "price": 248,
+   "compareAt": null,
+   "composition": "95% Organic Cotton, 5% Cashmere",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Faherty",
+  "url": "https://fahertybrand.com/products/donegal-crew-sweater-spruce-black-marl",
+  "truth": {
+   "price": 198,
+   "compareAt": null,
+   "composition": "62% Extrafine Merino Wool, 28% Nylon, 6% Recycled Polyester, 4% Alpaca",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Taylor Stitch",
+  "url": "https://www.taylorstitch.com/products/mariner-crew-sweater-in-slate-stripe-cotton-2611",
+  "truth": {
+   "price": 178,
+   "compareAt": 178,
+   "composition": "100% organic cotton.",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Taylor Stitch",
+  "url": "https://www.taylorstitch.com/products/haven-sweater-hoodie-in-heather-grey-wool-2611",
+  "truth": {
+   "price": 208,
+   "compareAt": null,
+   "composition": "100% RWS wool face with 30% RWS extrafine merino wool, 70% organic cotton interior.",
+   "category": "sweater (sweater-hoodie)",
+   "pack": null
+  }
+ },
+ {
+  "site": "Mack Weldon",
+  "url": "https://www.mackweldon.com/products/tech-cashmere-crew-neck-sweater-fs",
+  "truth": {
+   "price": 89.99,
+   "compareAt": 218,
+   "composition": "The 90% Merino Wool and 10% Cashmere exterior delivers genuine warmth without weight, while the cooling cotton interior keeps you comfortable through transitions.",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Quince",
+  "url": "https://www.quince.com/women/mongolian-cashmere-oversized-crewneck?color=true-navy",
+  "truth": {
+   "price": 119.9,
+   "compareAt": null,
+   "composition": "Crafted from 100% Grade-A Mongolian cashmere",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Quince",
+  "url": "https://www.quince.com/women/100-vicu-a-crewneck-sweater?color=natural-vicu%C3%B1a",
+  "truth": {
+   "price": 1000,
+   "compareAt": null,
+   "composition": "Crafted from 100% pure vicuña wool, the world’s rarest natural fiber",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Quince",
+  "url": "https://www.quince.com/women/lightweight-cotton-cashmere-dolman-sleeve-sweater?color=heathered-mica-teal",
+  "truth": {
+   "price": 44.9,
+   "compareAt": null,
+   "composition": "Materials: 65% organic cotton, 32% ecovero viscose, 3% cashmere",
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "J.Crew",
+  "url": "https://www.jcrew.com/p/mens/categories/clothing/sweaters/pullover/cashmere-crewneck-sweater/BE895",
+  "truth": {
+   "price": 158,
+   "compareAt": null,
+   "composition": null,
+   "category": "sweater",
+   "pack": null
+  }
+ },
+ {
+  "site": "Taylor Stitch",
+  "url": "https://www.taylorstitch.com/products/organic-cotton-shop-tee-in-port-twist-2610",
+  "truth": {
+   "price": 65,
+   "compareAt": null,
+   "composition": "9.5-oz. 100% organic cotton jersey.",
+   "category": "t-shirt (casual)",
+   "pack": null
+  }
+ },
+ {
+  "site": "Faherty",
+  "url": "https://fahertybrand.com/products/coastline-knit-shirt-north-beach-plaid",
+  "truth": {
+   "price": 178,
+   "compareAt": null,
+   "composition": "88% Supima® Cotton, 12% TENCEL™ Lyocell",
+   "category": "casual shirt (knit button-up)",
+   "pack": null
+  }
+ },
+ {
+  "site": "Faherty",
+  "url": "https://fahertybrand.com/products/legend-sweater-shirt-dark-azure-twill",
+  "truth": {
+   "price": 149,
+   "compareAt": 178,
+   "composition": "64% REPREVE® Recycled Polyester, 34% LENZING™ ECOVERO™ Viscose, 2% Elastane",
+   "category": "casual shirt",
+   "pack": null
+  }
+ },
+ {
+  "site": "Alex Mill",
+  "url": "https://www.alexmill.com/products/tuxedo-shirt-in-thomas-mason-stripe",
+  "truth": {
+   "price": 225,
+   "compareAt": 225,
+   "composition": "100% cotton",
+   "category": "dress shirt",
+   "pack": null
+  }
+ },
+ {
+  "site": "Outdoor Voices",
+  "url": "https://www.outdoorvoices.com/products/w-zephyr-3-short-lava",
+  "truth": {
+   "price": 33.99,
+   "compareAt": 48,
+   "composition": "86% Recycled Polyester 14% Spandex",
+   "category": "athletic shorts",
+   "pack": null
+  }
+ },
+ {
+  "site": "Outdoor Voices",
+  "url": "https://www.outdoorvoices.com/products/w-frostknit-7-8-legging-ov-blue",
+  "truth": {
+   "price": 19.95,
+   "compareAt": 98,
+   "composition": "36% Lycra, 34% Nylon, 30% Polyester",
+   "category": "leggings",
+   "pack": null
+  }
+ },
+ {
+  "site": "Target",
+  "url": "https://www.target.com/p/women-s-everyday-soft-ultra-high-rise-7-8-leggings-all-in-motion/-/A-91007917",
+  "truth": {
+   "price": 24,
+   "compareAt": 30,
+   "composition": "79% Nylon, 21% Spandex",
+   "category": "leggings",
+   "pack": null
+  }
+ },
+ {
+  "site": "Gap",
+  "url": "https://www.gap.com/browse/product.do?pid=709140002",
+  "truth": {
+   "price": 47,
+   "compareAt": 79.95,
+   "composition": "94% Cotton, 5% Recycled Cotton, 1% Elastane.",
+   "category": "jeans",
+   "pack": null
+  }
+ },
+ {
+  "site": "Gap",
+  "url": "https://www.gap.com/browse/product.do?pid=1184870052",
+  "truth": {
+   "price": 80,
+   "compareAt": 89.95,
+   "composition": "100% Cotton.",
+   "category": "trousers / chinos (casual)",
+   "pack": null
+  }
+ },
+ {
+  "site": "Everlane",
+  "url": "https://www.everlane.com/products/mens-performance-slim-chino-midnight-navy",
+  "truth": {
+   "price": 47,
+   "compareAt": 118,
+   "composition": null,
+   "category": "chinos / trousers",
+   "pack": null
+  }
+ },
+ {
+  "site": "Everlane",
+  "url": "https://www.everlane.com/products/mens-twill-terry-jacquard-hoodie-dark-mahogany",
+  "truth": {
+   "price": 38,
+   "compareAt": 128,
+   "composition": null,
+   "category": "hoodie / sweatshirt",
+   "pack": null
+  }
+ },
+ {
+  "site": "Banana Republic",
+  "url": "https://bananarepublic.gap.com/browse/product.do?pid=1186880002",
+  "truth": {
+   "price": 448,
+   "compareAt": null,
+   "composition": "Shell: 31% wool, 23% recycled polyester, 16% recycled cotton, 13% alpaca, 7% polyester , 4% nylon, 4% viscose rayon, 2% other fibers. | Body lining: 58% viscose rayon, 42% cotton. | Lining: 100% viscose rayon.",
+   "category": "wool coat",
+   "pack": null
+  }
+ },
+ {
+  "site": "Banana Republic",
+  "url": "https://bananarepublic.gap.com/browse/product.do?pid=808595062",
+  "truth": {
+   "price": 240,
+   "compareAt": 348,
+   "composition": "51% recycled wool, 40% polyester, 9% other fibers.",
+   "category": "wool coat",
+   "pack": null
+  }
+ },
+ {
+  "site": "Banana Republic",
+  "url": "https://bananarepublic.gap.com/browse/product.do?pid=1181009002",
+  "truth": {
+   "price": 600,
+   "compareAt": null,
+   "composition": "90% wool, 10% cashmere. | Body lining: 58% viscose, 42% cotton. | Sleeve lining: 100% viscose rayon.",
+   "category": "wool coat",
+   "pack": null
+  }
+ },
+ {
+  "site": "Alex Mill",
+  "url": "https://www.alexmill.com/products/jamie-coat-in-italian-wool-in-camel",
+  "truth": {
+   "price": 875,
+   "compareAt": 875,
+   "composition": "48% wool, 30% camel and 22% polyester Shell. 100% polyester lining.",
+   "category": "wool coat",
+   "pack": null
+  }
+ },
+ {
+  "site": "Taylor Stitch",
+  "url": "https://www.taylorstitch.com/products/down-sweater-jacket-in-brick-red-waxed-ripstop-2610",
+  "truth": {
+   "price": 798,
+   "compareAt": null,
+   "composition": "3.5-oz. 100% cotton waxed ripstop from British Millerain. | PFC-free 100% nylon lining. | 11 oz 700+ fill power ethically-sourced goose down.",
+   "category": "puffer / down jacket",
+   "pack": null
+  }
+ },
+ {
+  "site": "Outdoor Voices",
+  "url": "https://www.outdoorvoices.com/products/gloss-puffer-black",
+  "truth": {
+   "price": 298,
+   "compareAt": 298,
+   "composition": "Lining: 100% Nylon | Lining 2: 100% Polyester | Fill: 80% Washed duck down RDS",
+   "category": "puffer / down jacket",
+   "pack": null
+  }
+ },
+ {
+  "site": "Naadam",
+  "url": "https://naadam.co/products/luxe-cashmino-puffer-jacket",
+  "truth": {
+   "price": 528,
+   "compareAt": null,
+   "composition": "90% Wool, 10% Cashmere",
+   "category": "puffer (knit) / outerwear",
+   "pack": null
+  }
+ },
+ {
+  "site": "Everlane",
+  "url": "https://www.everlane.com/products/mens-parka-dark-chocolate",
+  "truth": {
+   "price": 75,
+   "compareAt": 298,
+   "composition": "Plus, it’s made from our technical, water-resistant, 100% recycled fabric and filled with 100% recycled high-performance PrimaLoft® insulation.",
+   "category": "puffer / insulated parka",
+   "pack": null
+  }
+ },
+ {
+  "site": "Amazon",
+  "url": "https://www.amazon.com/dp/B088YDVJH8",
+  "truth": {
+   "price": 90,
+   "compareAt": null,
+   "composition": "Shell: 100% Nylon; Lining: 100% Polyester",
+   "category": "rain shell",
+   "pack": null
+  }
+ },
+ {
+  "site": "Naadam",
+  "url": "https://naadam.co/products/rib-movement-turtleneck-mini-dress",
+  "truth": {
+   "price": 125,
+   "compareAt": null,
+   "composition": "86% Modal, 10% Cashmere, 4% Lycra",
+   "category": "dress (knit)",
+   "pack": null
+  }
+ },
+ {
+  "site": "Quince",
+  "url": "https://www.quince.com/women/fluid-crepe-shirt-dress?color=chocolate-plum-brown",
+  "truth": {
+   "price": 82,
+   "compareAt": null,
+   "composition": "Made from 83% triacetate, 17% polyester",
+   "category": "dress",
+   "pack": null
+  }
+ },
+ {
+  "site": "Banana Republic",
+  "url": "https://bananarepublic.gap.com/browse/product.do?pid=867505022",
+  "truth": {
+   "price": 220,
+   "compareAt": null,
+   "composition": "Shell: 92% LENZING™ ECOVERO™ viscose, 8% elastane. | Lining: 97% viscose rayon, 3% spandex.",
+   "category": "blazer / suit jacket",
+   "pack": null
+  }
+ },
+ {
+  "site": "Taylor Stitch",
+  "url": "https://www.taylorstitch.com/products/riley-sportcoat-in-dark-navy-corduroy-2611",
+  "truth": {
+   "price": 238,
+   "compareAt": null,
+   "composition": "12-oz. 100% organic cotton corduroy. | 5.5-oz. 100% organic cotton herringbone pocketing. | 4-oz. 100% organic cotton oxford binding on interior.",
+   "category": "blazer / sport coat",
+   "pack": null
+  }
+ },
+ {
+  "site": "Mack Weldon",
+  "url": "https://www.mackweldon.com/products/3-pack-airknit%CB%A3-trunks",
+  "truth": {
+   "price": 91.2,
+   "compareAt": 96,
+   "composition": null,
+   "category": "underwear",
+   "pack": "3"
+  }
+ },
+ {
+  "site": "Mack Weldon",
+  "url": "https://www.mackweldon.com/products/3-pack-silver-extended-crew-dress-sock",
+  "truth": {
+   "price": 68.4,
+   "compareAt": 72,
+   "composition": "85% Combed Cotton / 10% Ionic+® Silver / 4% Nylon / 1% Elastic",
+   "category": "socks",
+   "pack": "3 ('Includes 3 pairs.')"
+  }
+ },
+ {
+  "site": "Amazon",
+  "url": "https://www.amazon.com/dp/B00F0NCI6G",
+  "truth": {
+   "price": 19.95,
+   "compareAt": null,
+   "composition": "51% Merino Wool 45% Nylon 4% Lycra Spandex",
+   "category": "socks",
+   "pack": null
+  }
+ },
+ {
+  "site": "Amazon",
+  "url": "https://www.amazon.com/dp/B07C2X8JFG",
+  "truth": {
+   "price": null,
+   "compareAt": null,
+   "composition": "Merino Wool,Spandex",
+   "category": "socks",
+   "pack": "6"
+  }
+ },
+ {
+  "site": "Faherty",
+  "url": "https://fahertybrand.com/products/all-day-trunk-6-navy-golden-sunrays",
+  "truth": {
+   "price": 98,
+   "compareAt": null,
+   "composition": "37% REPREVE® Takeback™ Recycled Polyester, 35% REPREVE® Recycled Polyester, 20% Organic Cotton, 8% Elastane",
+   "category": "swimwear",
+   "pack": null
+  }
+ },
+ {
+  "site": "allbirds.com",
+  "url": "https://www.allbirds.com/products/womens-recycled-tee-logo",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "allbirds.com",
+  "url": "https://www.allbirds.com/products/anytime-no-show-sock-3-pack-natural-black",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "aloyoga.com",
+  "url": "https://www.aloyoga.com/products/w1406r-alosoft-crop-finesse-short-sleeve-spearmint",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "aloyoga.com",
+  "url": "https://www.aloyoga.com/products/a0485w-womens-pulse-grip-sock-pink-wild-rose",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "marinelayer.com",
+  "url": "https://www.marinelayer.com/products/relaxed-cloud-9-fleece-hoodie-17",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "marinelayer.com",
+  "url": "https://www.marinelayer.com/products/cloud-9-fleece-jogger-1",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "kotn.com",
+  "url": "https://www.kotn.com/products/womens-shrunken-tee-in-white",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "kotn.com",
+  "url": "https://www.kotn.com/products/womens-cozy-track-jacket-in-black",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "cotopaxi.com",
+  "url": "https://www.cotopaxi.com/products/amigazo-max-down-jacket-mens",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "cotopaxi.com",
+  "url": "https://www.cotopaxi.com/products/pulso-tech-t-shirt-womens-1",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "reigningchamp.com",
+  "url": "https://www.reigningchamp.com/products/cotton-canvas-grounds-standard-pant-5719-black",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "reigningchamp.com",
+  "url": "https://www.reigningchamp.com/products/midweight-terry-relaxed-hoodie-hgrey",
+  "platform": "shopify(new)"
+ },
+ {
+  "site": "Uniqlo",
+  "url": null,
+  "listUrl": "https://www.uniqlo.com/us/en/search?q=sweater",
+  "discoverFail": "403 Access Denied"
+ },
+ {
+  "site": "H&M",
+  "url": null,
+  "listUrl": "https://www2.hm.com/en_us/search-results.html?q=sweater",
+  "discoverFail": "403 Access Denied"
+ },
+ {
+  "site": "Zara",
+  "url": "https://www.zara.com/us/en/basic-turtleneck-jumper-p00304330.html",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Zara",
+  "url": "https://www.zara.com/us/en/lightweight-striped-jacquard-jumper-p03003301.html",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Macy's",
+  "url": null,
+  "listUrl": "https://www.macys.com/shop/featured/mens-sweater",
+  "discoverFail": "403 Access Denied - Macy's"
+ },
+ {
+  "site": "Lululemon",
+  "url": null,
+  "listUrl": "https://shop.lululemon.com/search?Ntt=running%20shorts",
+  "discoverFail": "403 Access Denied"
+ },
+ {
+  "site": "Nike",
+  "url": null,
+  "listUrl": "https://www.nike.com/w?q=running%20shorts",
+  "discoverFail": "200 Products. Nike.com"
+ },
+ {
+  "site": "Abercrombie",
+  "url": "https://www.abercrombie.com/shop/us/p/a-and-f-madeline-textural-crew-sweater-63490379?faceout=model&seq=07&pagefm=navigation-grid&prodvm=navigation-grid&gridProductPosition=1",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Abercrombie",
+  "url": "https://www.abercrombie.com/shop/us/p/crew-sweater-63914329?faceout=model&seq=03&pagefm=navigation-grid&prodvm=navigation-grid&gridProductPosition=2",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Patagonia",
+  "url": null,
+  "listUrl": "https://www.patagonia.com/search/?q=fleece",
+  "discoverFail": "200 Patagonia Outdoor Clothing & Gear"
+ },
+ {
+  "site": "REI",
+  "url": null,
+  "listUrl": "https://www.rei.com/search?q=merino%20base%20layer",
+  "discoverFail": "403 Access Denied"
+ },
+ {
+  "site": "Levi's",
+  "url": null,
+  "listUrl": "https://www.levi.com/US/en_US/search/jeans",
+  "discoverFail": "403 Access Denied"
+ },
+ {
+  "site": "Old Navy",
+  "url": "https://oldnavy.gap.com/browse/product.do?pid=903453022&vid=REGULAR&searchText=sweater",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Old Navy",
+  "url": "https://oldnavy.gap.com/browse/product.do?pid=903453022&vid=REGULAR&searchText=sweater#pdp-reviews-widget-header",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Kohl's",
+  "url": null,
+  "listUrl": "https://www.kohls.com/search.jsp?search=mens+sweater",
+  "discoverFail": "403 Access Denied"
+ },
+ {
+  "site": "Walmart",
+  "url": null,
+  "listUrl": "https://www.walmart.com/search?q=mens+sweater",
+  "discoverFail": "200 Robot or human?"
+ },
+ {
+  "site": "Lands' End",
+  "url": null,
+  "listUrl": "https://www.landsend.com/shop/mens-sweaters/-/N-fz3",
+  "discoverFail": "403 Access Denied"
+ },
+ {
+  "site": "L.L.Bean",
+  "url": "https://www.llbean.com/llb/shop/512274?nav=GNB0NNTLt512274-20010634",
+  "platform": "other(new)"
+ },
+ {
+  "site": "L.L.Bean",
+  "url": "https://www.llbean.com/llb/shop/518583",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Everlane",
+  "url": "https://www.everlane.com/products/m-swtr-cty-fish-ls-navy",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Everlane",
+  "url": "https://www.everlane.com/products/m-swtr-apc-pull-ls-dgrn",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Banana Republic",
+  "url": "https://bananarepublic.gap.com/browse/product.do?pid=906192032&vid=REGULAR&searchText=sweater",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Banana Republic",
+  "url": "https://bananarepublic.gap.com/browse/product.do?pid=1180195022&vid=REGULAR&searchText=sweater",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Quince",
+  "url": "https://www.quince.com/men/mongolian-cashmere-polo-sweater?color=lugano-teal",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Quince",
+  "url": "https://www.quince.com/men/men-s-mongolian-cashmere-ribbed-crewneck-sweater?color=brown",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Nordstrom",
+  "url": "https://www.nordstrom.com/s/nordstrom-washable-italian-merino-wool-quarter-zip-sweater/8129135?origin=keywordsearch-personalizedsort&breadcrumb=Home%2FAll+Results&color=444444ZW2V",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Nordstrom",
+  "url": "https://www.nordstrom.com/s/italian-merino-wool-crewneck-sweater/8129140?origin=keywordsearch-personalizedsort&breadcrumb=Home%2FAll+Results&color=444444ZWZY",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Madewell",
+  "url": "https://www.madewell.com/p/womens/clothing/sweaters/pullovers/fair-isle-v-neck-sweater-in-100-wool/OC014/?ccode=SX0773",
+  "platform": "other(new)"
+ },
+ {
+  "site": "Madewell",
+  "url": "https://www.madewell.com/p/womens/clothing/sweaters/pullovers/the-ava-sweater-in-cloudsoft/OC034/?ccode=HT3508",
+  "platform": "other(new)"
+ }
+]
