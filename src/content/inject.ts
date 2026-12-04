@@ -14,23 +14,41 @@
  * executeScript({ files }) can't easily return a value from a bundled file, so
  * this file only registers a function on globalThis. The popup then calls it in
  * a second executeScript({ func }) call. Both run in the same isolated world, so
- * the global is still there.
+ * the global is still there. run() returns a promise; Chrome waits for it.
  */
-import { detectProductPage, type ProductPageResult } from '../detect/product-page';
+import { detectProductPage } from '../detect/product-page';
+import type { ShopifyFeed } from '../extract/price';
+import { gradePage, type PageReport } from '../pipeline';
 
 declare global {
   // eslint-disable-next-line no-var
-  var __apparelMaterials: { run: () => ProductPageResult } | undefined;
+  var __apparelMaterials: { run: () => Promise<PageReport> } | undefined;
+}
+
+/**
+ * Shopify stores publish every product as JSON at /products/<handle>.js. It has
+ * the price, the original (compare-at) price and the full description. It's on
+ * the same site as the page, so no extra permission is needed.
+ */
+async function shopifyFeed(): Promise<(ShopifyFeed & { description?: string }) | null> {
+  const m = location.pathname.match(/^(.*?\/products\/[^/?#]+)/);
+  if (!m) return null;
+  try {
+    const res = await fetch(`${location.origin}${m[1]}.js`, { credentials: 'same-origin' });
+    if (!res.ok) return null;
+    return (await res.json()) as ShopifyFeed & { description?: string };
+  } catch {
+    return null;
+  }
 }
 
 globalThis.__apparelMaterials = {
-  run() {
-    const result = detectProductPage(document, location.href);
-    // Milestone 1's acceptance check: log the verdict to the page's console.
-    console.log(
-      `[apparel_materials] ${result.isProductPage ? 'product page' : 'not a product page'} (${result.confidence}): ${result.reason}`,
-      result.signals,
-    );
-    return result;
+  async run() {
+    const detection = detectProductPage(document, location.href);
+    const feed = detection.isProductPage && (detection.signals.shopify || /\/products\//.test(location.pathname)) ? await shopifyFeed() : null;
+    const report = gradePage(document, location.href, feed);
+    // Visible in the page's console (DevTools), for debugging.
+    console.log('[apparel_materials]', report.grade?.grade ?? 'not a product page', report);
+    return report;
   },
 };

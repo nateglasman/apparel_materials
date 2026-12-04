@@ -1,0 +1,44 @@
+{
+ "title": "Coastline Knit Shirt - North Beach Plaid",
+ "type": "Men's Button Ups",
+ "price": 17800,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 44872335196229,
+   "title": "North Beach Plaid / XS",
+   "price": 17800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44872335228997,
+   "title": "North Beach Plaid / S",
+   "price": 17800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44872335261765,
+   "title": "North Beach Plaid / M",
+   "price": 17800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44872335294533,
+   "title": "North Beach Plaid / L",
+   "price": 17800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44872335327301,
+   "title": "North Beach Plaid / XL",
+   "price": 17800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44872335360069,
+   "title": "North Beach Plaid / XXL",
+   "price": 17800,
+   "compare_at_price": null
+  }
+ ]
+}

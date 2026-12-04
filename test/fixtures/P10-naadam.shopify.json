@@ -1,0 +1,152 @@
+{
+ "title": "Super Luxe Cashmere Turtleneck",
+ "type": "Turtleneck Sweaters",
+ "price": 42800,
+ "compare_at_price": 0,
+ "variants": [
+  {
+   "id": 42290971213920,
+   "title": "Cacao / XS",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42290971279456,
+   "title": "Cacao / S",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42290971344992,
+   "title": "Cacao / M",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42290971410528,
+   "title": "Cacao / L",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42290971476064,
+   "title": "Cacao / XL",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42290971541600,
+   "title": "Cacao / XXL",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42290971246688,
+   "title": "Black / XS",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42290971312224,
+   "title": "Black / S",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42290971377760,
+   "title": "Black / M",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42290971443296,
+   "title": "Black / L",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42290971508832,
+   "title": "Black / XL",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42290971574368,
+   "title": "Black / XXL",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681207904,
+   "title": "Oatmeal / XS",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681273440,
+   "title": "Oatmeal / S",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681338976,
+   "title": "Oatmeal / M",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681404512,
+   "title": "Oatmeal / L",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681470048,
+   "title": "Oatmeal / XL",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681535584,
+   "title": "Oatmeal / XXL",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681175136,
+   "title": "Pine / XS",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681240672,
+   "title": "Pine / S",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681306208,
+   "title": "Pine / M",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681371744,
+   "title": "Pine / L",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681437280,
+   "title": "Pine / XL",
+   "price": 42800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 41116681502816,
+   "title": "Pine / XXL",
+   "price": 42800,
+   "compare_at_price": 0
+  }
+ ]
+}

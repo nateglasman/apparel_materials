@@ -11,8 +11,10 @@ A Chrome extension, in progress, that grades clothing on whether its **fiber con
 |---|---|
 | 0. Research | ✅ Done. See [`research/`](research/) |
 | 1. Extension skeleton | ✅ Done. Click the icon: "product page" or "not a product page" |
-| 2–3. Extraction and grading | Next |
-| 4–6. Sweaters end to end, all categories, publish | Planned |
+| 2. Extraction | ✅ Done. Price and composition correct on 30/30 saved pages from 5 retailers |
+| 3. Grading | ✅ Done. Matches all 30 hand-scored products in the rubric. Click the icon on a product page for a grade |
+| 4. Sweaters end to end | Next: change-category menu, on-page polish, more sweater pages |
+| 5–6. All categories, publish | Planned |
 
 ## Try it
 
@@ -49,7 +51,8 @@ The extension asks only for `activeTab` and `scripting`. It can read a page only
 | [`research/categories.md`](research/categories.md), [`fiber-matrix.md`](research/fiber-matrix.md), [`price-bands.md`](research/price-bands.md) | Categories, per-category fiber ratings, price tiers |
 | [`research/technical-walkthrough.md`](research/technical-walkthrough.md) | How the extension will pull price, materials and category, scenario by scenario |
 | [`research/data/`](research/data/) | Draft data files the extension will ship with |
-| [`src/`](src/) | Extension source: `detect/` (pure logic + tests), `content/` (runs in the page on click), `popup/` |
+| [`src/`](src/) | Extension source. Pure logic with tests: `detect/` (is this a product page?), `extract/` (price, materials, title), `categorize/`, `grade/`, and `pipeline.ts` joining them. Then `content/` (runs in the page on click) and `popup/` |
+| [`test/expected/`](test/expected/) | What the tests expect: extraction results for the 30 saved pages, and the rubric's 30 hand-scored grades |
 | [`static/`](static/) | `manifest.json` and the popup's HTML and CSS |
 | [`test/fixtures/`](test/fixtures/) | Saved pages (gzipped, scripts and styles stripped) used by the tests |
 | [`spike/`](spike/) | Throwaway extraction prototype and its results on 84 live pages ([RESULTS.md](spike/RESULTS.md)) |

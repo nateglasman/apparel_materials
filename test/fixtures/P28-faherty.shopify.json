@@ -1,0 +1,44 @@
+{
+ "title": "Legend Sweater Shirt - Dark Azure Twill",
+ "type": "Men's Button Ups",
+ "price": 14900,
+ "compare_at_price": 17800,
+ "variants": [
+  {
+   "id": 44432240705605,
+   "title": "Dark Azure Twill / XS",
+   "price": 14900,
+   "compare_at_price": 17800
+  },
+  {
+   "id": 44432240738373,
+   "title": "Dark Azure Twill / S",
+   "price": 14900,
+   "compare_at_price": 17800
+  },
+  {
+   "id": 44432240771141,
+   "title": "Dark Azure Twill / M",
+   "price": 14900,
+   "compare_at_price": 17800
+  },
+  {
+   "id": 44432240803909,
+   "title": "Dark Azure Twill / L",
+   "price": 14900,
+   "compare_at_price": 17800
+  },
+  {
+   "id": 44432240836677,
+   "title": "Dark Azure Twill / XL",
+   "price": 14900,
+   "compare_at_price": 17800
+  },
+  {
+   "id": 44432240869445,
+   "title": "Dark Azure Twill / XXL",
+   "price": 14900,
+   "compare_at_price": 17800
+  }
+ ]
+}

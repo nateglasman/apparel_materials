@@ -1,0 +1,92 @@
+{
+ "title": "Luxe Cashmino Puffer Jacket",
+ "type": "Coats",
+ "price": 52800,
+ "compare_at_price": 0,
+ "variants": [
+  {
+   "id": 42291007881312,
+   "title": "Granite / XXS",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291007946848,
+   "title": "Granite / XS",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291008012384,
+   "title": "Granite / S",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291008077920,
+   "title": "Granite / M",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291008143456,
+   "title": "Granite / L",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291008208992,
+   "title": "Granite / XL",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291008274528,
+   "title": "Granite / XXL",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291007914080,
+   "title": "Dark Camel / XXS",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291007979616,
+   "title": "Dark Camel / XS",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291008045152,
+   "title": "Dark Camel / S",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291008110688,
+   "title": "Dark Camel / M",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291008176224,
+   "title": "Dark Camel / L",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291008241760,
+   "title": "Dark Camel / XL",
+   "price": 52800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 42291008307296,
+   "title": "Dark Camel / XXL",
+   "price": 52800,
+   "compare_at_price": 0
+  }
+ ]
+}

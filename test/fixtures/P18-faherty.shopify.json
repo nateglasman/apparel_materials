@@ -1,0 +1,44 @@
+{
+ "title": "Donegal Crew Sweater - Spruce Black Marl",
+ "type": "Men's Sweaters",
+ "price": 19800,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 44872263303237,
+   "title": "Spruce Black Marl / XS",
+   "price": 19800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44872263336005,
+   "title": "Spruce Black Marl / S",
+   "price": 19800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44872263368773,
+   "title": "Spruce Black Marl / M",
+   "price": 19800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44872263401541,
+   "title": "Spruce Black Marl / L",
+   "price": 19800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44872263434309,
+   "title": "Spruce Black Marl / XL",
+   "price": 19800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44872263467077,
+   "title": "Spruce Black Marl / XXL",
+   "price": 19800,
+   "compare_at_price": null
+  }
+ ]
+}

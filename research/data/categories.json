@@ -1182,6 +1182,7 @@
       3066
     ],
     "gradeable": false,
+    "notGradeableMessage": "Rain shells aren't graded: you pay for the waterproof membrane and construction, which the fiber label doesn't show.",
     "notGradeableReason": "Almost every shell is nylon or polyester. Quality comes from the membrane, layer construction (2/2.5/3-layer), denier and DWR, which fiber content does not show (OutdoorGearLab).",
     "gradedPart": [
       "shell",

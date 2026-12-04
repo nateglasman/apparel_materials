@@ -1,0 +1,946 @@
+{
+ "_about": "Milestone 3: the 30 hand-scored products from research/rubric.md (v1.1). Inputs are the hand-parsed compositions, plus the raw text, linings and titles the grader must find bonuses and title-claim penalties in by itself. Expected values are the rubric table.",
+ "cases": [
+  {
+   "id": "P01",
+   "input": {
+    "category": "sweater",
+    "title": "Men's Soft Knit Wool Blend Crewneck Sweater",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cotton": 60,
+       "nylon": 30,
+       "wool": 10
+      }
+     }
+    ],
+    "fill": null,
+    "price": 30,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "B",
+    "material": 59,
+    "expected": 52.3,
+    "gap": 6.7,
+    "tier": "mass",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P05",
+   "input": {
+    "category": "sweater",
+    "title": "Amazon Essentials Men's Cable Knit Crewneck Sweater, 100% Cotton",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cotton": 100
+      }
+     }
+    ],
+    "fill": null,
+    "price": 22.9,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "A",
+    "material": 75,
+    "expected": 49.9,
+    "gap": 25.1,
+    "tier": "mass",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P06",
+   "input": {
+    "category": "sweater",
+    "title": "CashSoft Crew Sweater",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cotton": 53,
+       "nylon": 24,
+       "acrylic": 23
+      }
+     }
+    ],
+    "fill": null,
+    "price": 48,
+    "originalPrice": 69.95,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "C",
+    "material": 53.8,
+    "expected": 56.8,
+    "gap": -3,
+    "tier": "mass",
+    "fullPriceGrade": {
+     "grade": "D",
+     "price": 69.95
+    }
+   }
+  },
+  {
+   "id": "P07",
+   "input": {
+    "category": "sweater",
+    "title": "Relaxed Stripe Crew Sweater",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cotton": 60,
+       "nylon": 30,
+       "wool": 10
+      }
+     }
+    ],
+    "fill": null,
+    "price": 80,
+    "originalPrice": 89.95,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "C",
+    "material": 64,
+    "expected": 62.8,
+    "gap": 1.2,
+    "tier": "mid",
+    "fullPriceGrade": {
+     "grade": "C",
+     "price": 89.95
+    }
+   }
+  },
+  {
+   "id": "P09",
+   "input": {
+    "category": "sweater",
+    "title": "The Original Cashmere Sweater",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cashmere": 100
+      }
+     }
+    ],
+    "fill": null,
+    "price": 75,
+    "originalPrice": 98,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "A",
+    "material": 95,
+    "expected": 62,
+    "gap": 33,
+    "tier": "mass",
+    "fullPriceGrade": {
+     "grade": "A",
+     "price": 98
+    }
+   }
+  },
+  {
+   "id": "P10",
+   "input": {
+    "category": "sweater",
+    "title": "Super Luxe Cashmere Turtleneck",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cashmere": 100
+      }
+     }
+    ],
+    "fill": null,
+    "price": 428,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "B",
+    "material": 95,
+    "expected": 87.4,
+    "gap": 7.6,
+    "tier": "premium",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P13",
+   "input": {
+    "category": "sweater",
+    "title": "Murphy Cardigan",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cashmere": 80,
+       "nylon": 18,
+       "elastane": 2
+      }
+     }
+    ],
+    "fill": null,
+    "price": 495,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "C",
+    "material": 86.7,
+    "expected": 88.4,
+    "gap": -1.7,
+    "tier": "luxury",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P15",
+   "input": {
+    "category": "sweater",
+    "title": "Everyday Sweater",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "wool": 40,
+       "viscose": 25,
+       "nylon": 25,
+       "cashmere": 10
+      }
+     }
+    ],
+    "fill": null,
+    "price": 195,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "F",
+    "material": 52,
+    "expected": 81.4,
+    "gap": -29.4,
+    "tier": "premium",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P16",
+   "input": {
+    "category": "sweater",
+    "title": "Steven Paul Judd Zip Cardigan",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "alpaca": 40,
+       "acrylic": 35,
+       "wool": 25
+      }
+     }
+    ],
+    "fill": null,
+    "price": 348,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "F",
+    "material": 58,
+    "expected": 86,
+    "gap": -28,
+    "tier": "premium",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P17",
+   "input": {
+    "category": "sweater",
+    "title": "Vintage Marl Sweater (New York)",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cotton": 95,
+       "cashmere": 5
+      }
+     }
+    ],
+    "fill": null,
+    "price": 248,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "D",
+    "material": 75,
+    "expected": 83.6,
+    "gap": -8.6,
+    "tier": "premium",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P22",
+   "input": {
+    "category": "sweater",
+    "title": "Mongolian Cashmere Oversized Crewneck",
+    "text": "Each sweater is knit from Grade-A Mongolian cashmere fibers measuring 15.8–16.2 microns.",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cashmere": 100
+      }
+     }
+    ],
+    "fill": null,
+    "price": 119.9,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "A",
+    "material": 100,
+    "expected": 67.5,
+    "gap": 32.5,
+    "tier": "mid",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P23",
+   "input": {
+    "category": "sweater",
+    "title": "100% Vicuña Crewneck Sweater",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "vicuna": 100
+      }
+     }
+    ],
+    "fill": null,
+    "price": 1000,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "B",
+    "material": 100,
+    "expected": 93,
+    "gap": 7,
+    "tier": "luxury",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P24",
+   "input": {
+    "category": "sweater",
+    "title": "Lightweight Cotton Cashmere Link-Stitch Dolman Sweater",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cotton": 65,
+       "viscose": 32,
+       "cashmere": 3
+      }
+     }
+    ],
+    "fill": null,
+    "price": 44.9,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "D",
+    "material": 50.8,
+    "expected": 56,
+    "gap": -5.2,
+    "tier": "mass",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P25",
+   "input": {
+    "category": "sweater",
+    "title": "Cashmere crewneck sweater",
+    "text": "",
+    "parts": [],
+    "fill": null,
+    "price": 158,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "?",
+    "material": null,
+    "expected": null,
+    "gap": null,
+    "tier": "mid",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P26",
+   "input": {
+    "category": "tee",
+    "title": "The Organic Cotton Shop Tee",
+    "text": "Cut from a 9.5-oz organic cotton jersey that softens with every wash.",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cotton": 100
+      }
+     }
+    ],
+    "fill": null,
+    "price": 65,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "C",
+    "material": 78,
+    "expected": 74.7,
+    "gap": 3.3,
+    "tier": "mid",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P27",
+   "input": {
+    "category": "shirt",
+    "title": "Coastline Knit Shirt",
+    "text": "88% Supima® Cotton, 12% TENCEL™ Lyocell",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cotton": 88,
+       "lyocell": 12
+      }
+     }
+    ],
+    "fill": null,
+    "price": 178,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "C",
+    "material": 80,
+    "expected": 76.5,
+    "gap": 3.5,
+    "tier": "premium",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P29",
+   "input": {
+    "category": "shirt",
+    "title": "Thomas Mason x Alex Mill Tuxedo Striped Shirt",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cotton": 100
+      }
+     }
+    ],
+    "fill": null,
+    "price": 225,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "C",
+    "material": 75,
+    "expected": 77.9,
+    "gap": -2.9,
+    "tier": "premium",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P31",
+   "input": {
+    "category": "performance_bottom",
+    "title": "FrostKnit 7/8 Legging",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "elastane": 36,
+       "nylon": 34,
+       "polyester": 30
+      }
+     }
+    ],
+    "fill": null,
+    "price": 19.95,
+    "originalPrice": 98,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "✓",
+    "material": 75,
+    "expected": 67.9,
+    "gap": 7.1,
+    "tier": "mass",
+    "fullPriceGrade": {
+     "grade": "C",
+     "price": 98
+    }
+   }
+  },
+  {
+   "id": "P33",
+   "input": {
+    "category": "jeans",
+    "title": "Slim Jeans",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cotton": 99,
+       "elastane": 1
+      }
+     }
+    ],
+    "fill": null,
+    "price": 47,
+    "originalPrice": 79.95,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "B",
+    "material": 75,
+    "expected": 69.5,
+    "gap": 5.5,
+    "tier": "mass",
+    "fullPriceGrade": {
+     "grade": "C",
+     "price": 79.95
+    }
+   }
+  },
+  {
+   "id": "P37",
+   "input": {
+    "category": "coat",
+    "title": "Fuzzy Italian Plaid Topcoat",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "wool": 31,
+       "polyester": 30,
+       "cotton": 16,
+       "alpaca": 13,
+       "nylon": 4,
+       "viscose": 4,
+       "other": 2
+      }
+     },
+     {
+      "label": "body lining",
+      "fibers": {
+       "viscose": 58,
+       "cotton": 42
+      }
+     },
+     {
+      "label": "lining",
+      "fibers": {
+       "viscose": 100
+      }
+     }
+    ],
+    "fill": null,
+    "price": 448,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "D",
+    "material": 68.5,
+    "expected": 78.6,
+    "gap": -10.1,
+    "tier": "premium",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P38",
+   "input": {
+    "category": "coat",
+    "title": "Double-Faced Topcoat",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "wool": 51,
+       "polyester": 40,
+       "other": 9
+      }
+     }
+    ],
+    "fill": null,
+    "price": 240,
+    "originalPrice": 348,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "D",
+    "material": 59.7,
+    "expected": 68.4,
+    "gap": -8.7,
+    "tier": "mid",
+    "fullPriceGrade": {
+     "grade": "D",
+     "price": 348
+    }
+   }
+  },
+  {
+   "id": "P40",
+   "input": {
+    "category": "coat",
+    "title": "Jamie Coat in Italian Wool",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "wool": 48,
+       "camel": 30,
+       "polyester": 22
+      }
+     },
+     {
+      "label": "lining",
+      "fibers": {
+       "polyester": 100
+      }
+     }
+    ],
+    "fill": null,
+    "price": 875,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "D",
+    "material": 75.5,
+    "expected": 84.9,
+    "gap": -9.4,
+    "tier": "premium",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P41",
+   "input": {
+    "category": "insulated",
+    "title": "The Down Sweater Jacket in Brick Red Waxed Ripstop",
+    "text": "",
+    "parts": [],
+    "fill": {
+     "type": "down",
+     "fillPower": 700
+    },
+    "price": 798,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "B",
+    "material": 90,
+    "expected": 84.1,
+    "gap": 5.9,
+    "tier": "premium",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P42",
+   "input": {
+    "category": "insulated",
+    "title": "Gloss Puffer",
+    "text": "",
+    "parts": [],
+    "fill": {
+     "type": "down",
+     "downPct": 80
+    },
+    "price": 298,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "D",
+    "material": 60,
+    "expected": 68.1,
+    "gap": -8.1,
+    "tier": "mid",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P45",
+   "input": {
+    "category": "technical_shell",
+    "title": "Columbia Men's Watertight II Rain Jacket",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "nylon": 100
+      }
+     }
+    ],
+    "fill": null,
+    "price": 90,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "–",
+    "material": null,
+    "expected": null,
+    "gap": null,
+    "tier": "mid",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P47",
+   "input": {
+    "category": "dress_skirt",
+    "title": "Wrinkle-Resistant Fluid Crepe Shirt Dress",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "triacetate": 83,
+       "polyester": 17
+      }
+     }
+    ],
+    "fill": null,
+    "price": 82,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "B",
+    "material": 70.8,
+    "expected": 60.6,
+    "gap": 10.2,
+    "tier": "mid",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P48",
+   "input": {
+    "category": "tailoring",
+    "title": "Slim City Stretch Blazer",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "viscose": 92,
+       "elastane": 8
+      }
+     },
+     {
+      "label": "lining",
+      "fibers": {
+       "viscose": 97,
+       "elastane": 3
+      }
+     }
+    ],
+    "fill": null,
+    "price": 220,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "F",
+    "material": 53,
+    "expected": 68.3,
+    "gap": -15.3,
+    "tier": "mid",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P51",
+   "input": {
+    "category": "dress_socks",
+    "title": "3-Pack SILVER Extended Crew Dress Sock",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "cotton": 85,
+       "metallic": 10,
+       "nylon": 4,
+       "elastane": 1
+      }
+     }
+    ],
+    "fill": null,
+    "price": 68.4,
+    "originalPrice": 72,
+    "packSize": 3,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "C",
+    "material": 73.7,
+    "expected": 77.7,
+    "gap": -4,
+    "tier": "premium",
+    "fullPriceGrade": {
+     "grade": "C",
+     "price": 72
+    }
+   }
+  },
+  {
+   "id": "P52",
+   "input": {
+    "category": "socks",
+    "title": "Darn Tough Men's Quarter Lightweight Running Sock",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "merino": 51,
+       "nylon": 45,
+       "elastane": 4
+      }
+     }
+    ],
+    "fill": null,
+    "price": 19.95,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "C",
+    "material": 80.1,
+    "expected": 76.2,
+    "gap": 3.9,
+    "tier": "mid",
+    "fullPriceGrade": null
+   }
+  },
+  {
+   "id": "P54",
+   "input": {
+    "category": "swimwear",
+    "title": "All Day Trunk (6\")",
+    "text": "",
+    "parts": [
+     {
+      "label": "body",
+      "fibers": {
+       "polyester": 72,
+       "cotton": 20,
+       "elastane": 8
+      }
+     }
+    ],
+    "fill": null,
+    "price": 98,
+    "originalPrice": null,
+    "packSize": null,
+    "currency": "USD"
+   },
+   "expected": {
+    "grade": "C",
+    "material": 70,
+    "expected": 74.6,
+    "gap": -4.6,
+    "tier": "mid",
+    "fullPriceGrade": null
+   }
+  }
+ ]
+}

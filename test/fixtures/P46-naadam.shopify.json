@@ -1,0 +1,92 @@
+{
+ "title": "Ribbed Modal Cashmere Turtleneck Mini Dress",
+ "type": "Knit Dresses",
+ "price": 12500,
+ "compare_at_price": 0,
+ "variants": [
+  {
+   "id": 39761314676832,
+   "title": "Fossil / XXS",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761314742368,
+   "title": "Fossil / XS",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761314807904,
+   "title": "Fossil / S",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761314873440,
+   "title": "Fossil / M",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761314938976,
+   "title": "Fossil / L",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761315004512,
+   "title": "Fossil / XL",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761315070048,
+   "title": "Fossil / XXL",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761314644064,
+   "title": "Black / XXS",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761314709600,
+   "title": "Black / XS",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761314775136,
+   "title": "Black / S",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761314840672,
+   "title": "Black / M",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761314906208,
+   "title": "Black / L",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761314971744,
+   "title": "Black / XL",
+   "price": 12500,
+   "compare_at_price": 0
+  },
+  {
+   "id": 39761315037280,
+   "title": "Black / XXL",
+   "price": 12500,
+   "compare_at_price": 0
+  }
+ ]
+}

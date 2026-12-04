@@ -1,5 +1,8 @@
 // Saves a page, as Chrome renders it, into test/fixtures/<name>.html.gz (gzipped:
 // some pages embed megabytes of JSON). Read one with: gunzip -c <file> | less
+// On Shopify product pages it also saves the store's product feed
+// (/products/<handle>.js) as <name>.shopify.json, which is where the
+// original (compare-at) price lives.
 //
 //   npm run fixture -- <name> <url> [<name> <url> ...]
 //
@@ -37,6 +40,12 @@ for (let i = 0; i < args.length; i += 2) {
     });
     const header = `<!-- fixture: ${name}\n     url: ${page.url()}\n     saved: ${new Date().toISOString().slice(0, 10)}, HTTP ${response?.status()}, title: ${(await page.title()).replace(/--/g, '-')} -->\n`;
     writeFileSync(`test/fixtures/${name}.html.gz`, gzipSync(header + html, { level: 9 }));
+    const feed = await page.evaluate(async () => {
+      const isShopify = !!document.querySelector('link[href*="cdn.shopify.com"], script[src*="cdn.shopify.com"], link[href*="/cdn/shop/"], script[src*="/cdn/shop/"]');
+      if (!isShopify || !/\/products\//.test(location.pathname)) return null;
+      try { return await (await fetch(location.pathname.replace(/\/$/, '') + '.js')).json(); } catch { return null; }
+    });
+    if (feed) writeFileSync(`test/fixtures/${name}.shopify.json`, JSON.stringify({ title: feed.title, type: feed.type, price: feed.price, compare_at_price: feed.compare_at_price, variants: feed.variants?.map((v) => ({ id: v.id, title: v.title, price: v.price, compare_at_price: v.compare_at_price })) }, null, 1));
     console.log(`saved ${name} (${(html.length / 1024).toFixed(0)} KB, HTTP ${response?.status()}) ${await page.title()}`);
   } catch (err) {
     console.log(`FAILED ${name}: ${err.message.split('\n')[0]}`);

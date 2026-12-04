@@ -11,6 +11,8 @@
  * Rules come from research/notes/taxonomy-and-detection.md §7.
  */
 
+import { topLevelJsonLd, typesOf as types } from '../extract/jsonld';
+
 export type Confidence = 'high' | 'medium' | 'low';
 
 export interface ProductPageSignals {
@@ -67,28 +69,6 @@ const LIST_TYPES = /^(ItemList|CollectionPage|SearchResultsPage|OfferCatalog)$/;
 const PRODUCT_TYPES = /^(Product|ProductGroup|IndividualProduct|ProductModel)$/;
 const ADD_TO_CART = /\badd (it )?to (cart|bag|basket|tote)\b/i;
 
-function types(node: unknown): string[] {
-  if (!node || typeof node !== 'object') return [];
-  const t = (node as Record<string, unknown>)['@type'];
-  return ([] as unknown[]).concat(t ?? []).map(String);
-}
-
-/** JSON-LD blocks can be one object, an array, or a {"@graph": [...]} wrapper. */
-function topLevelJsonLd(doc: Document): unknown[] {
-  const out: unknown[] = [];
-  for (const script of Array.from(doc.querySelectorAll('script[type="application/ld+json"]'))) {
-    try {
-      const data: unknown = JSON.parse(script.textContent ?? '');
-      for (const item of ([] as unknown[]).concat(data)) {
-        const graph = item && typeof item === 'object' ? (item as Record<string, unknown>)['@graph'] : undefined;
-        out.push(...(Array.isArray(graph) ? graph : [item]));
-      }
-    } catch {
-      // Sites sometimes ship broken JSON-LD. Ignore that block, keep going.
-    }
-  }
-  return out;
-}
 
 function hasAddToCart(doc: Document): boolean {
   // Buttons and submit inputs whose visible text or value says "add to cart/bag".

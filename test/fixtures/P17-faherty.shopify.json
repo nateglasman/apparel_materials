@@ -1,0 +1,44 @@
+{
+ "title": "Vintage Marl Sweater (New York) - Navy Night Marl",
+ "type": "Men's Sweaters",
+ "price": 24800,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 45409966817349,
+   "title": "Navy Night Marl / XS",
+   "price": 24800,
+   "compare_at_price": null
+  },
+  {
+   "id": 45409966850117,
+   "title": "Navy Night Marl / S",
+   "price": 24800,
+   "compare_at_price": null
+  },
+  {
+   "id": 45409966882885,
+   "title": "Navy Night Marl / M",
+   "price": 24800,
+   "compare_at_price": null
+  },
+  {
+   "id": 45409966915653,
+   "title": "Navy Night Marl / L",
+   "price": 24800,
+   "compare_at_price": null
+  },
+  {
+   "id": 45409966948421,
+   "title": "Navy Night Marl / XL",
+   "price": 24800,
+   "compare_at_price": null
+  },
+  {
+   "id": 45409966981189,
+   "title": "Navy Night Marl / XXL",
+   "price": 24800,
+   "compare_at_price": null
+  }
+ ]
+}

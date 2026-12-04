@@ -1,0 +1,44 @@
+{
+ "title": "All Day Trunk (6\") - Navy Golden Sunrays",
+ "type": "Men's Swim",
+ "price": 9800,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 44869982879813,
+   "title": "Navy Golden Sunrays / XS",
+   "price": 9800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44869982912581,
+   "title": "Navy Golden Sunrays / S",
+   "price": 9800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44869982945349,
+   "title": "Navy Golden Sunrays / M",
+   "price": 9800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44869982978117,
+   "title": "Navy Golden Sunrays / L",
+   "price": 9800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44869983010885,
+   "title": "Navy Golden Sunrays / XL",
+   "price": 9800,
+   "compare_at_price": null
+  },
+  {
+   "id": 44869983043653,
+   "title": "Navy Golden Sunrays / XXL",
+   "price": 9800,
+   "compare_at_price": null
+  }
+ ]
+}

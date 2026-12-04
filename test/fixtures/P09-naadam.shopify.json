@@ -1,0 +1,344 @@
+{
+ "title": "The Original Cashmere Crewneck Sweater Women's",
+ "type": "Crew Neck Sweaters",
+ "price": 7500,
+ "compare_at_price": 9800,
+ "variants": [
+  {
+   "id": 41879092035680,
+   "title": "Peacock Blue / XXS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092068448,
+   "title": "Peacock Blue / XS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092101216,
+   "title": "Peacock Blue / S",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092133984,
+   "title": "Peacock Blue / M",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092166752,
+   "title": "Peacock Blue / L",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092199520,
+   "title": "Peacock Blue / XL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092232288,
+   "title": "Peacock Blue / XXL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091347552,
+   "title": "Camel / XXS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091380320,
+   "title": "Camel / XS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091413088,
+   "title": "Camel / S",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091445856,
+   "title": "Camel / M",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091478624,
+   "title": "Camel / L",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091511392,
+   "title": "Camel / XL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091544160,
+   "title": "Camel / XXL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092723808,
+   "title": "Olive / XXS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092756576,
+   "title": "Olive / XS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092789344,
+   "title": "Olive / S",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092822112,
+   "title": "Olive / M",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092854880,
+   "title": "Olive / L",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092887648,
+   "title": "Olive / XL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092920416,
+   "title": "Olive / XXL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091576928,
+   "title": "Cement / XXS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091609696,
+   "title": "Cement / XS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091642464,
+   "title": "Cement / S",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091675232,
+   "title": "Cement / M",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091708000,
+   "title": "Cement / L",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091740768,
+   "title": "Cement / XL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091773536,
+   "title": "Cement / XXL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091150944,
+   "title": "Black / XXS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091183712,
+   "title": "Black / XS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091216480,
+   "title": "Black / S",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091249248,
+   "title": "Black / M",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 32474754744416,
+   "title": "Black / L",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091282016,
+   "title": "Black / XL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091314784,
+   "title": "Black / XXL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092265056,
+   "title": "Navy / XXS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092297824,
+   "title": "Navy / XS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092330592,
+   "title": "Navy / S",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092363360,
+   "title": "Navy / M",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092396128,
+   "title": "Navy / L",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092428896,
+   "title": "Navy / XL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092461664,
+   "title": "Navy / XXL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092953184,
+   "title": "White / XXS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092985952,
+   "title": "White / XS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879093018720,
+   "title": "White / S",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879093051488,
+   "title": "White / M",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879093084256,
+   "title": "White / L",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879093117024,
+   "title": "White / XL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879093149792,
+   "title": "White / XXL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091806304,
+   "title": "Smoke / XXS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091839072,
+   "title": "Smoke / XS",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091871840,
+   "title": "Smoke / S",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091904608,
+   "title": "Smoke / M",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091937376,
+   "title": "Smoke / L",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879091970144,
+   "title": "Smoke / XL",
+   "price": 7500,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41879092002912,
+   "title": "Smoke / XXL",
+   "price": 7500,
+   "compare_at_price": 9800
+  }
+ ]
+}

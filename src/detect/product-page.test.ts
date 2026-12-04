@@ -1,18 +1,13 @@
+import { readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { loadFixture } from '../../test/fixtures';
 import { detectProductPage } from './product-page';
 
-// Saved product pages from six platforms. Each must be recognised.
-const productPages = [
-  'pdp-faherty-cardigan', // Shopify
-  'pdp-naadam-cashmere', // Shopify
-  'pdp-gap-cashsoft', // Gap (custom)
-  'pdp-br-topcoat', // Banana Republic (custom)
-  'pdp-quince-cashmere', // Quince (custom Next.js)
-  'pdp-jcrew-cashmere', // J.Crew (custom)
-  'pdp-target-sweater', // Target: no JSON-LD at all
-  'pdp-amazon-sweater', // Amazon: no JSON-LD at all
-];
+// Every saved product page: the 30 retailer fixtures (P..-retailer) plus
+// Target and J.Crew. Each must be recognised.
+const productPages = readdirSync(new URL('../../test/fixtures/', import.meta.url))
+  .filter((f) => /^(P\d+-|pdp-).*\.html\.gz$/.test(f))
+  .map((f) => f.replace('.html.gz', ''));
 
 // Listings, searches, a home page and an article. None may be a product page.
 const otherPages = [
