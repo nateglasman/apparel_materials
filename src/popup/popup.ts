@@ -94,6 +94,7 @@ function render(r: PageReport) {
     $('sale').textContent = fp ? `Full price ${money(Math.round(fp.price))}: ${fp.grade === g.grade ? `still ${fp.grade}` : fp.grade}` : '';
   }
 
+  $('fine').hidden = !onScale;
   $('note').hidden = !part?.estimated;
   $('note').textContent = part?.estimated ? 'Percentages not listed: estimated from the order.' : '';
 }

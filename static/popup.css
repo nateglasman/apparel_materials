@@ -46,3 +46,5 @@ body { width: 340px; margin: 0; font: 15px/1.35 Inter, system-ui, -apple-system,
 }
 .kind select:hover, .kind select:focus-visible { color: var(--text); outline: none; }
 .kind option { background: var(--bg); color: var(--text); }
+.fine { font-size: 11px; color: var(--none); line-height: 1.4; }
+.fine a { color: var(--muted); }

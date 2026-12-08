@@ -1,13 +1,25 @@
 {
   "manifest_version": 3,
-  "name": "Blend Check (dev)",
-  "description": "Is the fabric worth the price? Grades a product's fiber content against what that price usually buys.",
-  "version": "0.2.0",
-  "icons": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
-  "permissions": ["activeTab", "scripting"],
+  "name": "Blend Check",
+  "description": "Is the fabric worth the price? Click on a clothing product page to grade its fiber content against what that price usually buys.",
+  "version": "1.0.0",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
   "action": {
     "default_title": "Blend Check",
     "default_popup": "popup.html",
-    "default_icon": { "16": "icons/icon-16.png", "32": "icons/icon-32.png" }
-  }
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "homepage_url": "https://github.com/nateglasman/apparel_materials"
 }
