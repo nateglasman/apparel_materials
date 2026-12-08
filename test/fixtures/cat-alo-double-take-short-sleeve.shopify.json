@@ -1,0 +1,39 @@
+{
+ "title": "Double Take Short Sleeve - Monument",
+ "type": "Men:Tops:Short Sleeves",
+ "description": "<p>Think of the Double Take as a thicker, more substantial version of your favorite tee. The fit is a touch oversized (in a cool way, not a slouchy way) with slightly extended sleeves and a slightly extended hem. Wear it with baggy cargos, classic shorts or whenever you want to level up your look.</p>",
+ "price": 8800,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 50662283739495,
+   "title": "Monument / S",
+   "price": 8800,
+   "compare_at_price": null
+  },
+  {
+   "id": 50662283772263,
+   "title": "Monument / M",
+   "price": 8800,
+   "compare_at_price": null
+  },
+  {
+   "id": 50662283805031,
+   "title": "Monument / L",
+   "price": 8800,
+   "compare_at_price": null
+  },
+  {
+   "id": 50662283837799,
+   "title": "Monument / XL",
+   "price": 8800,
+   "compare_at_price": null
+  },
+  {
+   "id": 50662283870567,
+   "title": "Monument / 2XL",
+   "price": 8800,
+   "compare_at_price": null
+  }
+ ]
+}

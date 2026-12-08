@@ -1,0 +1,57 @@
+{
+ "title": "The Box-Cut Tee in Essential Cotton | White | No Pocket",
+ "type": "Knit Tops",
+ "description": "With over 1M sold, we don’t mean to brag, but this tee is kind of a big deal. Famous for its crew neck, perfectly relaxed fit, slightly cropped length, easy short sleeves, it’s made of 100% organic cotton which makes it super breathable and soft to the touch. Like fries though, you can’t have just one, you’ll want a handful.",
+ "price": 3400,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 42242642280534,
+   "title": "XXS",
+   "price": 3400,
+   "compare_at_price": null
+  },
+  {
+   "id": 42242642313302,
+   "title": "XS",
+   "price": 3400,
+   "compare_at_price": null
+  },
+  {
+   "id": 42242642346070,
+   "title": "S",
+   "price": 3400,
+   "compare_at_price": null
+  },
+  {
+   "id": 42242642378838,
+   "title": "M",
+   "price": 3400,
+   "compare_at_price": null
+  },
+  {
+   "id": 42242642411606,
+   "title": "L",
+   "price": 3400,
+   "compare_at_price": null
+  },
+  {
+   "id": 42242642444374,
+   "title": "XL",
+   "price": 3400,
+   "compare_at_price": null
+  },
+  {
+   "id": 42242642477142,
+   "title": "XXL",
+   "price": 3400,
+   "compare_at_price": null
+  },
+  {
+   "id": 42242642509910,
+   "title": "XXXL",
+   "price": 3400,
+   "compare_at_price": null
+  }
+ ]
+}

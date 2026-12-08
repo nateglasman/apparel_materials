@@ -1,0 +1,45 @@
+{
+ "title": "Men's Vintage Freestyler Ski Jacket",
+ "type": "Jackets",
+ "description": "<meta charset=\"utf-8\">\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\"><span data-mce-fragment=\"1\" style=\"font-weight: 400;\" data-mce-style=\"font-weight: 400;\">For those who have long admired the ski and snowboarding careers of the early days of the Olympics, the Men’s Vintage Freestyler Ski Jacket is for you. It's instant time travel the second you toss it on - all you’ve got to do is make one zip, take one look at yourself and boom – where’s my medal?! You’ll win best-dressed, at the very least.</span></strong></p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\"><br><br>Technical Specs:</strong></p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">Waterproof Fabric</li>\n<li data-mce-fragment=\"1\">Exposed Hood</li>\n<li data-mce-fragment=\"1\">Inner neck piecing with soft quality fabric</li>\n<li data-mce-fragment=\"1\">\n<meta charset=\"utf-8\">Powder skirt at inside of jacket with two layers of buttons, elastic, and grip tape</li>\n<li data-mce-fragment=\"1\">Large center-front zipper puller</li>\n<li data-mce-fragment=\"1\">All other zippers contain a twill fabric puller</li>\n<li data-mce-fragment=\"1\">Wrist gaiters<span data-mce-fragment=\"1\"> </span>with thumb holes</li>\n<li data-mce-fragment=\"1\">Black Lining </li>\n<li data-mce-fragment=\"1\">Drawstring with toggle at inner wait at hem</li>\n<li data-mce-fragment=\"1\">Zippered vents at underarm</li>\n</ul>",
+ "price": 7995,
+ "compare_at_price": 16995,
+ "variants": [
+  {
+   "id": 42719750193327,
+   "title": "XS",
+   "price": 7995,
+   "compare_at_price": 16995
+  },
+  {
+   "id": 42719750226095,
+   "title": "S",
+   "price": 7995,
+   "compare_at_price": 16995
+  },
+  {
+   "id": 42719750258863,
+   "title": "M",
+   "price": 7995,
+   "compare_at_price": 16995
+  },
+  {
+   "id": 42719750291631,
+   "title": "L",
+   "price": 7995,
+   "compare_at_price": 16995
+  },
+  {
+   "id": 42719750324399,
+   "title": "XL",
+   "price": 7995,
+   "compare_at_price": 16995
+  },
+  {
+   "id": 42719750357167,
+   "title": "XXL",
+   "price": 7995,
+   "compare_at_price": 16995
+  }
+ ]
+}

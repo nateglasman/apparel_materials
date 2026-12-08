@@ -1,0 +1,39 @@
+{
+ "title": "Doing Things 3\" Skort",
+ "type": "Skorts/Skirts",
+ "description": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\">A pleated skirt-and-built-in-short combo with a 2 ½” inseam and featuring OV’s signature inner leg silicone gripper band in our legacy Textured Compression fabric.</p>",
+ "price": 2697,
+ "compare_at_price": 8800,
+ "variants": [
+  {
+   "id": 43727058862158,
+   "title": "Black / XS",
+   "price": 2697,
+   "compare_at_price": 8800
+  },
+  {
+   "id": 43727058894926,
+   "title": "Black / S",
+   "price": 2697,
+   "compare_at_price": 8800
+  },
+  {
+   "id": 43727058927694,
+   "title": "Black / M",
+   "price": 2697,
+   "compare_at_price": 8800
+  },
+  {
+   "id": 43727058960462,
+   "title": "Black / L",
+   "price": 2697,
+   "compare_at_price": 8800
+  },
+  {
+   "id": 43727058993230,
+   "title": "Black / XL",
+   "price": 2697,
+   "compare_at_price": 8800
+  }
+ ]
+}

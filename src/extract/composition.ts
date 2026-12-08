@@ -64,7 +64,8 @@ const PROSE = /\b(made|from|with|blend of|crafted|filled|knit|woven|in a|of)\b/;
 /** Parses every composition in one piece of text. */
 export function parseCompositions(text: string, source: string): CompositionPart[] {
   const { alternation, lookup } = fibers();
-  const percentFirst = new RegExp(`${NUMBER}\\s?%\\s*${MODIFIER}(${alternation})(?![\\p{L}])`, 'giu');
+  // (?!\s?%): "15% Nylon 6% Elastane" is nylon then elastane, not the fiber "nylon 6".
+  const percentFirst = new RegExp(`${NUMBER}\\s?%\\s*${MODIFIER}(${alternation})(?![\\p{L}])(?!\\s?%)`, 'giu');
   const fiberFirst = new RegExp(`(?<![\\p{L}])(${alternation})\\s*:?\\s*${NUMBER}\\s?%`, 'giu');
 
   type Hit = { start: number; end: number; pct: number; fiber: string };
@@ -80,13 +81,31 @@ export function parseCompositions(text: string, source: string): CompositionPart
   hits.sort((a, b) => a.start - b.start);
 
   // Group hits into runs: one run per part. A run breaks at a label, a
-  // sentence end, a semicolon, or a gap longer than a separator.
+  // sentence end, a gap longer than a separator, or a semicolon followed by
+  // words ("; Lining"; a bare "92% Cotton; 6% EME" stays together). It also
+  // breaks when a complete run would repeat a fiber: Darn Tough prints the
+  // same composition once per colour, back to back.
   const runs: Hit[][] = [];
+  const total = (r: Hit[]) => r.reduce((a, h) => a + h.pct, 0);
   for (const h of hits) {
     const run = runs[runs.length - 1];
     const gap = run ? text.slice(run[run.length - 1].end, h.start) : '';
-    if (run && gap.length <= 14 && !/[:;]|\.\s/.test(gap) && !PART_WORD.test(gap)) run.push(h);
+    const brk = /:|\.\s/.test(gap) || (/;/.test(gap) && /\p{L}/u.test(gap)) || PART_WORD.test(gap);
+    const repeats = !!run && total(run) >= 97 && run.some((x) => x.fiber === h.fiber);
+    if (run && gap.length <= 14 && !brk && !repeats) run.push(h);
     else runs.push([h]);
+  }
+  // Join two incomplete neighbours that make 100 together, split only by a
+  // longer aside: "79% Viscose made from bamboo, 15% Nylon, 6% Elastane",
+  // "37% Nylon (anti-odor Protimo® yarn), 26% Nylon, 34% Cotton".
+  for (let i = 0; i + 1 < runs.length; i++) {
+    const [a, b] = [runs[i], runs[i + 1]];
+    const gap = text.slice(a[a.length - 1].end, b[0].start);
+    const sum = total(a) + total(b);
+    if (total(a) < 97 && sum >= 97 && sum <= 103 && gap.length <= 45 && !/[:;]|\.\s/.test(gap) && !PART_WORD.test(gap)) {
+      runs.splice(i, 2, [...a, ...b]);
+      i--;
+    }
   }
 
   return runs.map((run) => {

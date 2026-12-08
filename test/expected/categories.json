@@ -1,0 +1,381 @@
+{
+ "_about": "Milestone 5 truth set: the right category for each saved page, set by hand from the page and research/categories.md before running the categorizer. \"excluded\" = should not be graded (kids, shoes, bags).",
+ "P04-amazon": {
+  "category": "sweater"
+ },
+ "P05-amazon": {
+  "category": "sweater"
+ },
+ "P06-gap": {
+  "category": "sweater"
+ },
+ "P07-gap": {
+  "category": "sweater"
+ },
+ "P08-gap": {
+  "category": "sweater"
+ },
+ "P09-naadam": {
+  "category": "sweater"
+ },
+ "P10-naadam": {
+  "category": "sweater"
+ },
+ "P11-naadam": {
+  "category": "sweater"
+ },
+ "P12-naadam": {
+  "category": "sweater"
+ },
+ "P16-faherty": {
+  "category": "sweater"
+ },
+ "P17-faherty": {
+  "category": "sweater"
+ },
+ "P18-faherty": {
+  "category": "sweater"
+ },
+ "P22-quince": {
+  "category": "sweater"
+ },
+ "P23-quince": {
+  "category": "sweater"
+ },
+ "P24-quince": {
+  "category": "sweater"
+ },
+ "P27-faherty": {
+  "category": "shirt"
+ },
+ "P28-faherty": {
+  "category": "shirt"
+ },
+ "P33-gap": {
+  "category": "jeans"
+ },
+ "P34-gap": {
+  "category": "trousers"
+ },
+ "P37-bananarepublic": {
+  "category": "coat"
+ },
+ "P38-bananarepublic": {
+  "category": "coat"
+ },
+ "P39-bananarepublic": {
+  "category": "coat"
+ },
+ "P43-naadam": {
+  "category": "insulated"
+ },
+ "P45-amazon": {
+  "category": "technical_shell"
+ },
+ "P46-naadam": {
+  "category": "dress_skirt"
+ },
+ "P47-quince": {
+  "category": "dress_skirt"
+ },
+ "P48-bananarepublic": {
+  "category": "tailoring"
+ },
+ "P52-amazon": {
+  "category": "socks"
+ },
+ "P53-amazon": {
+  "category": "socks"
+ },
+ "P54-faherty": {
+  "category": "swimwear"
+ },
+ "cos-knitted-jacket": {
+  "category": "coat"
+ },
+ "cat-taylorstitch-cpo-overshirt-wool": {
+  "category": "coat",
+  "note": "wool shirt-jacket is a coat (taxonomy rule)"
+ },
+ "cat-taylorstitch-mariner-jean": {
+  "category": "jeans"
+ },
+ "cat-taylorstitch-roamer-cord-pant": {
+  "category": "trousers"
+ },
+ "cat-taylorstitch-riley-sportcoat": {
+  "category": "tailoring"
+ },
+ "cat-taylorstitch-field-jacket": {
+  "category": "coat"
+ },
+ "cat-taylorstitch-jackson-denim-jacket": {
+  "category": "jeans",
+  "note": "denim jacket"
+ },
+ "cat-outerknown-big-heavy-tee": {
+  "category": "tee"
+ },
+ "cat-outerknown-luna-wrap-dress": {
+  "category": "dress_skirt"
+ },
+ "cat-outerknown-scallop-trunks": {
+  "category": "swimwear"
+ },
+ "cat-outerknown-woolaroo-hoodie": {
+  "category": "sweater",
+  "note": "wool hoodie: fiber decides (taxonomy rule 4)"
+ },
+ "cat-marinelayer-funnel-neck-sweater": {
+  "category": "sweater"
+ },
+ "cat-marinelayer-cloud9-hoodie": {
+  "category": "sweatshirt"
+ },
+ "cat-marinelayer-riley-barn-jacket": {
+  "category": "coat"
+ },
+ "cat-mottandbow-slim-jeans": {
+  "category": "jeans"
+ },
+ "cat-mottandbow-boxer-6pack": {
+  "category": "underwear"
+ },
+ "cat-mottandbow-socks-6pack": {
+  "category": "socks"
+ },
+ "cat-alo-bootcut-legging": {
+  "category": "performance_bottom"
+ },
+ "cat-alo-alosoft-bra": {
+  "category": "performance_bottom",
+  "note": "sports bra, title says only \"Bra\""
+ },
+ "cat-alo-double-take-short-sleeve": {
+  "category": "performance_top",
+  "note": "no garment noun in title"
+ },
+ "cat-alo-gold-rush-puffer": {
+  "category": "insulated"
+ },
+ "cat-alo-tennis-skirt": {
+  "category": "performance_bottom",
+  "note": "athletic skirt"
+ },
+ "cat-andie-seychelles-one-piece": {
+  "category": "swimwear"
+ },
+ "cat-andie-elwood-bikini-top": {
+  "category": "swimwear"
+ },
+ "cat-andie-pouchette": {
+  "category": "excluded",
+  "note": "bag"
+ },
+ "cat-boody-midi-briefs": {
+  "category": "underwear"
+ },
+ "cat-cotopaxi-pacaya-insulated": {
+  "category": "insulated"
+ },
+ "cat-cotopaxi-cielo-rain-jacket": {
+  "category": "technical_shell"
+ },
+ "cat-cotopaxi-fleece-pullover": {
+  "category": "performance_top",
+  "note": "technical fleece"
+ },
+ "cat-cotopaxi-backpack": {
+  "category": "excluded",
+  "note": "bag"
+ },
+ "cat-darntough-hiking-sock": {
+  "category": "socks"
+ },
+ "cat-fct-crew-neck": {
+  "category": "tee",
+  "note": "title is just \"Crew Neck\""
+ },
+ "cat-fct-polo-3pack": {
+  "category": "tee",
+  "note": "casual polo"
+ },
+ "cat-girlfriend-foldover-legging": {
+  "category": "performance_bottom"
+ },
+ "cat-knickey-soft-bra": {
+  "category": "underwear",
+  "note": "\"+ Take Back Bag\" in title"
+ },
+ "cat-lunya-silk-tee-short-set": {
+  "category": "sleepwear",
+  "note": "\"Tee Short Set\""
+ },
+ "cat-lunya-silk-robe": {
+  "category": "sleepwear"
+ },
+ "cat-mackweldon-henley": {
+  "category": "tee"
+ },
+ "cat-mackweldon-sweatpant": {
+  "category": "sweatshirt"
+ },
+ "cat-ov-skort": {
+  "category": "performance_bottom"
+ },
+ "cat-pot-boxer-briefs": {
+  "category": "underwear"
+ },
+ "cat-reigningchamp-hoodie": {
+  "category": "sweatshirt"
+ },
+ "cat-reigningchamp-sweatpant": {
+  "category": "sweatshirt"
+ },
+ "cat-setactive-leggings": {
+  "category": "performance_bottom"
+ },
+ "cat-tenthousand-distance-short": {
+  "category": "performance_bottom"
+ },
+ "cat-tenthousand-distance-shirt": {
+  "category": "performance_top",
+  "note": "\"shirt\" is a running tee"
+ },
+ "cat-parade-pajamas-mens": {
+  "category": "sleepwear"
+ },
+ "cat-parade-kids-pajamas": {
+  "category": "excluded",
+  "note": "kids"
+ },
+ "cat-kotn-midweight-tee": {
+  "category": "tee"
+ },
+ "cat-kotn-lana-skirt": {
+  "category": "dress_skirt"
+ },
+ "cat-kotn-ruched-blouse": {
+  "category": "dress_skirt"
+ },
+ "cat-kotn-rugby-shirt": {
+  "category": "tee",
+  "note": "rugby shirt is a jersey knit top"
+ },
+ "cat-chubbies-swim-trunk": {
+  "category": "swimwear"
+ },
+ "cat-everlane-puffer-bomber": {
+  "category": "insulated"
+ },
+ "cat-everlane-shirtdress": {
+  "category": "dress_skirt"
+ },
+ "cat-everlane-way-high-jean": {
+  "category": "jeans"
+ },
+ "cat-everlane-chino-short": {
+  "category": "trousers",
+  "note": "\"Performance Chino Short\""
+ },
+ "cat-everlane-box-cut-tee": {
+  "category": "tee"
+ },
+ "cat-allbirds-wool-runner": {
+  "category": "excluded",
+  "note": "shoes"
+ },
+ "cat-allbirds-ankle-sock": {
+  "category": "socks"
+ },
+ "cat-pangaia-kids-hoodie-dress": {
+  "category": "excluded",
+  "note": "kids"
+ },
+ "cat-jcrew-merino-dress-socks": {
+  "category": "dress_socks"
+ },
+ "cat-jcrew-lana-one-piece": {
+  "category": "swimwear"
+ },
+ "cat-jcrew-madelyn-blazer": {
+  "category": "tailoring"
+ },
+ "cat-jcrew-tuxedo-dress": {
+  "category": "dress_skirt"
+ },
+ "cat-jcrew-esme-suiting-shirt": {
+  "category": "shirt"
+ },
+ "cat-jcrew-icon-trench": {
+  "category": "coat",
+  "note": "trench, filed under rain jackets"
+ },
+ "cat-jcrew-perfect-raincoat": {
+  "category": "technical_shell"
+ },
+ "cat-jcrew-flannel-shirt": {
+  "category": "shirt"
+ },
+ "cat-jcrew-tweed-shirt-jacket": {
+  "category": "coat",
+  "note": "wool shirt-jacket, filed under blazers"
+ },
+ "cat-jcrew-pajama-pant": {
+  "category": "sleepwear"
+ },
+ "cat-jcrew-sleep-shirt": {
+  "category": "sleepwear"
+ },
+ "cat-jcrew-pajama-boxer-short": {
+  "category": "sleepwear",
+  "note": "\"boxer short\" in pajamas"
+ },
+ "cat-oldnavy-grinch-pajama-pants": {
+  "category": "sleepwear"
+ },
+ "cat-oldnavy-kids-pajama-pants": {
+  "category": "excluded",
+  "note": "kids"
+ },
+ "cat-oldnavy-graphic-tee": {
+  "category": "tee"
+ },
+ "cat-athleta-powermove-legging": {
+  "category": "performance_bottom"
+ },
+ "cat-athleta-sports-bra": {
+  "category": "performance_bottom"
+ },
+ "cat-athleta-utility-rain-jacket": {
+  "category": "technical_shell"
+ },
+ "cat-athleta-rainout-trench": {
+  "category": "technical_shell",
+  "note": "waterproof \"trench\""
+ },
+ "cat-amazon-goldtoe-otc-dress-socks": {
+  "category": "dress_socks"
+ },
+ "cat-amazon-polo-otc-dress-socks": {
+  "category": "dress_socks"
+ },
+ "cat-amazon-womens-trouser-socks": {
+  "category": "dress_socks"
+ },
+ "cat-amazon-softshell-raincoat": {
+  "category": "technical_shell"
+ },
+ "cat-tipsyelves-snow-suit": {
+  "category": "insulated",
+  "note": "insulated one-piece ski suit; \"suit\" is not tailoring"
+ },
+ "cat-tipsyelves-ski-jacket": {
+  "category": "insulated",
+  "note": "insulated ski jacket (page tags and image names say insulated)"
+ },
+ "cat-johnnywas-kimono": {
+  "category": "dress_skirt",
+  "note": "woven fashion kimono: a top layer, graded like a blouse"
+ }
+}

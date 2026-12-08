@@ -1,0 +1,39 @@
+{
+ "title": "Contiguo Fleece Pullover - Dark Mode - Men's",
+ "type": "Outerwear",
+ "description": "<p>Now in limited edition nighttime neutrals. You won't ever want to take off this 100% recycled midlayer. The Encima Fleece Pullover is a snap-front, lightweight fleece that pairs perfectly with your favorite tee and down jacket, but is also awesome worn solo.</p>",
+ "price": 14000,
+ "compare_at_price": 14000,
+ "variants": [
+  {
+   "id": 43333138939965,
+   "title": "Heather Grey/Ocean / S",
+   "price": 14000,
+   "compare_at_price": 14000
+  },
+  {
+   "id": 43333138972733,
+   "title": "Heather Grey/Ocean / M",
+   "price": 14000,
+   "compare_at_price": 14000
+  },
+  {
+   "id": 43333139005501,
+   "title": "Heather Grey/Ocean / L",
+   "price": 14000,
+   "compare_at_price": 14000
+  },
+  {
+   "id": 43333139038269,
+   "title": "Heather Grey/Ocean / XL",
+   "price": 14000,
+   "compare_at_price": 14000
+  },
+  {
+   "id": 43333139071037,
+   "title": "Heather Grey/Ocean / XXL",
+   "price": 14000,
+   "compare_at_price": 14000
+  }
+ ]
+}

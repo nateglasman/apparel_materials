@@ -33,6 +33,8 @@ export interface CategoryInput {
   url: string;
   breadcrumbs: string[];
   storeType: string | null;
+  /** The main part's fibers, if known: breaks ties for a few nouns (taxonomy §4.1 rule 4). */
+  fibers?: Record<string, number> | null;
 }
 
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -44,9 +46,18 @@ const AMBIGUOUS: Record<string, string[]> = {
   short: ['trousers', 'performance_bottom', 'swimwear', 'jeans'], shorts: ['trousers', 'performance_bottom', 'swimwear', 'jeans'],
   bra: ['underwear', 'performance_bottom'], tights: ['performance_bottom'], vest: ['insulated', 'sweater', 'tailoring', 'performance_top'],
   jacket: ['coat', 'insulated', 'technical_shell', 'tailoring', 'jeans'],
+  // "Midweight Crew" is a tee; "Crew" from a sweats brand is a sweatshirt.
+  crew: ['tee', 'sweatshirt', 'sweater'], crewneck: ['tee', 'sweatshirt', 'sweater'], 'crew neck': ['tee', 'sweatshirt', 'sweater'],
 };
 const INSULATED_HINT = /(?<!button[- ])\bdown\b|\bpuffer\b|\bquilted\b|\binsulated\b|\bpadded\b|\bprimaloft\b|\bthermoball\b/i;
-const OUTER_NOUN = /\b(jacket|coat|vest|parka|gilet|hoodie|shacket|shirt jacket)\b/i;
+const OUTER_NOUN = /\b(jacket|coat|vest|parka|gilet|hoodie|shacket|shirt jacket|bomber)\b/i;
+const DENIM_HINT = /\b(denim|selvedge|selvage|trucker)\b/i;
+const DRESS_SOCK_HINT = /\b(dress|trouser|otc)\b/i;
+// Nouns whose category depends on the fabric (research/categories.md, "Fiber breaks ties").
+const SHIRT_JACKET = /^(overshirt|shirt jacket|shirt-jacket|shacket)$/;
+const WOOL_HOODIE = /^(hoodie|hoody|zip hoodie|jogger|joggers)$/;
+const WOOLLY = ['wool', 'merino', 'cashmere', 'alpaca', 'mohair', 'camel', 'yak', 'angora', 'vicuna', 'guanaco', 'qiviut'];
+const woolShare = (f?: Record<string, number> | null) => (f ? WOOLLY.reduce((s, k) => s + (f[k] ?? 0), 0) : 0);
 
 function contextScores(input: CategoryInput): Map<string, number> {
   const ctx = `${input.breadcrumbs.join(' / ')} | ${input.storeType ?? ''}`.toLowerCase();
@@ -91,8 +102,17 @@ export function categorize(input: CategoryInput): CategoryResult {
   const nonApparel = g.nonApparelKeywords.find(
     (k) => wordRe(k).test(title) && !g.nonApparelPhraseExceptions.some((x) => title.includes(x)),
   );
-  if (nonApparel && (!best || title.lastIndexOf(nonApparel) > best.end - best.word.length)) {
-    return { category: null, confidence: 'medium', matched: nonApparel, excluded: 'This doesn’t look like clothing we grade.' };
+  const NOT_CLOTHING = 'This doesn’t look like clothing we grade.';
+  // "Soft Bra + Take Back Bag": a bundled add-on, not the product.
+  const addOn = (at: number) => !!best && /\+|\bwith\b|\band\b/.test(title.slice(best.end, at));
+  if (nonApparel && (!best || (title.lastIndexOf(nonApparel) > best.end - best.word.length && !addOn(title.lastIndexOf(nonApparel))))) {
+    return { category: null, confidence: 'medium', matched: nonApparel, excluded: NOT_CLOTHING };
+  }
+  // No garment word in the title, but the store files it under shoes or bags.
+  if (!best) {
+    const filed = [input.storeType ?? '', input.breadcrumbs[input.breadcrumbs.length - 1] ?? ''].join(' | ').toLowerCase();
+    const k = g.nonApparelKeywords.find((k) => wordRe(k).test(filed) || wordRe(`${k}s`).test(filed));
+    if (k) return { category: null, confidence: 'low', matched: `filed under ${k}`, excluded: NOT_CLOTHING };
   }
 
   const context = contextScores(input);
@@ -107,6 +127,15 @@ export function categorize(input: CategoryInput): CategoryResult {
   if (INSULATED_HINT.test(title) && OUTER_NOUN.test(title) && best.id !== 'insulated') {
     return { category: 'insulated', confidence: 'medium', matched: `${best.word} + insulation word` };
   }
+
+  // Denim jackets are denim: "Trucker Jacket", "Jacket in Selvedge".
+  if (best.word === 'jacket' && DENIM_HINT.test(title)) return { category: 'jeans', confidence: 'medium', matched: 'jacket + denim word' };
+  // "Dress OTC Socks", "Trouser Socks".
+  if (best.id === 'socks' && DRESS_SOCK_HINT.test(title)) return { category: 'dress_socks', confidence: 'medium', matched: `${best.word} + dress word` };
+  // Fiber breaks ties: a wool shirt-jacket is a coat, a wool hoodie is a sweater.
+  const wool = woolShare(input.fibers);
+  if (wool >= 50 && SHIRT_JACKET.test(best.word)) return { category: 'coat', confidence: 'medium', matched: `${best.word} + wool` };
+  if (wool >= 50 && WOOL_HOODIE.test(best.word)) return { category: 'sweater', confidence: 'medium', matched: `${best.word} + wool` };
 
   // Ambiguous words: let breadcrumbs, URL and store type choose among the candidates.
   const options = AMBIGUOUS[best.word];

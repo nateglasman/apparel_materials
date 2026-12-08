@@ -14,7 +14,8 @@
 | 2. Extraction | ✅ Done. Price and composition correct on 30/30 saved pages from 5 retailers |
 | 3. Grading | ✅ Done. Matches all 30 hand-scored products in the rubric. Click the icon on a product page for a grade |
 | 4. Sweaters end to end | ✅ Done. Name and popup design ([design/](design/)); "Graded as ▾" menu to fix a wrong category, remembered per product. 15 sweater pages in the test set |
-| 5–6. All categories, publish | Planned |
+| 5. All categories | ✅ Done. Right category on 110 of 117 saved pages (94.0%; target 85%) from 37 sites, all 18 categories. Answers in [`test/expected/categories.json`](test/expected/categories.json) |
+| 6. Publish | Planned |
 
 ## Try it
 

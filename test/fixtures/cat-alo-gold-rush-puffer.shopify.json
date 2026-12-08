@@ -1,0 +1,39 @@
+{
+ "title": "Gold Rush Puffer - Rich Bordeaux",
+ "type": "Women:Outerwear:Jackets",
+ "description": "<p>We can’t decide what we love most about the best-selling Gold Rush Puffer. Maybe it’s the weather-resistant ripstop and the wonderfully warm fill. Or the tall collar, snap front and zippered pockets. Or the flattering slightly cropped hem and cinchable bungees. Pick your color and get ready to wear it on repeat</p>",
+ "price": 19800,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 50662310740327,
+   "title": "Rich Bordeaux / XXS",
+   "price": 19800,
+   "compare_at_price": null
+  },
+  {
+   "id": 50662310773095,
+   "title": "Rich Bordeaux / XS",
+   "price": 19800,
+   "compare_at_price": null
+  },
+  {
+   "id": 50662310805863,
+   "title": "Rich Bordeaux / S",
+   "price": 19800,
+   "compare_at_price": null
+  },
+  {
+   "id": 50662310838631,
+   "title": "Rich Bordeaux / M",
+   "price": 19800,
+   "compare_at_price": null
+  },
+  {
+   "id": 50662310871399,
+   "title": "Rich Bordeaux / L",
+   "price": 19800,
+   "compare_at_price": null
+  }
+ ]
+}

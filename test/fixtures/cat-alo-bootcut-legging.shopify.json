@@ -1,0 +1,39 @@
+{
+ "title": "Airbrush High-Waist Bootcut Legging (Short) - Taupe",
+ "type": "Women:Bottoms:Leggings",
+ "description": "<p>The Airbrush Bootcut 7/8 Legging is a must-have. Made from our signature Airbrush performance fabric, this style features a sleek silhouette that flatters from every angle with a high-rise fit complete with a wide waistband. They’re the perfect style for dressing up or down, making them a staple piece that no wardrobe is complete without. Pair them with your favorite cropped tee, bra, or blazer, and you’re ready to hit practice or pavement—no outfit change required. Our 7/8 length is perfect for petite girls or for taller girls who want to show a little ankle.</p>",
+ "price": 8900,
+ "compare_at_price": 12800,
+ "variants": [
+  {
+   "id": 50661352309095,
+   "title": "Taupe / XXS / Short 29.5\"",
+   "price": 8900,
+   "compare_at_price": 12800
+  },
+  {
+   "id": 50661352341863,
+   "title": "Taupe / XS / Short 29.5\"",
+   "price": 8900,
+   "compare_at_price": 12800
+  },
+  {
+   "id": 50661352374631,
+   "title": "Taupe / S / Short 29.5\"",
+   "price": 8900,
+   "compare_at_price": 12800
+  },
+  {
+   "id": 50661352407399,
+   "title": "Taupe / M / Short 29.5\"",
+   "price": 8900,
+   "compare_at_price": 12800
+  },
+  {
+   "id": 50661352440167,
+   "title": "Taupe / L / Short 29.5\"",
+   "price": 8900,
+   "compare_at_price": 12800
+  }
+ ]
+}

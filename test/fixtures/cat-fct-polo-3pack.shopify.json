@@ -1,0 +1,93 @@
+{
+ "title": "Winter Bold Tones Polo 3-Pack",
+ "type": "One-Time 3-pack",
+ "description": "Business casual, without the stiff collar feeling. Soft, breathable polo shirts with a classic fit that looks sharp at the office and relaxed on the weekend. Wear it to work, the golf course, or your kid’s game, and look like you planned it.",
+ "price": 5500,
+ "compare_at_price": 8100,
+ "variants": [
+  {
+   "id": 67304034598987,
+   "title": "Small / Regular",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034631755,
+   "title": "Small / Tall",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034664523,
+   "title": "Medium / Regular",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034697291,
+   "title": "Medium / Tall",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034730059,
+   "title": "Large / Regular",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034762827,
+   "title": "Large / Tall",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034795595,
+   "title": "XLarge / Regular",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034828363,
+   "title": "XLarge / Tall",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034861131,
+   "title": "2XLarge / Regular",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034893899,
+   "title": "2XLarge / Tall",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034926667,
+   "title": "3XLarge / Regular",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034959435,
+   "title": "3XLarge / Tall",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304034992203,
+   "title": "4XLarge / Regular",
+   "price": 5500,
+   "compare_at_price": 8100
+  },
+  {
+   "id": 67304035024971,
+   "title": "4XLarge / Tall",
+   "price": 5500,
+   "compare_at_price": 8100
+  }
+ ]
+}

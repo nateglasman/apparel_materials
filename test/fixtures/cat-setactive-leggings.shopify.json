@@ -1,0 +1,45 @@
+{
+ "title": "FORMCLOUD® CLOUD CONTROL LEGGINGS - TETHER",
+ "type": "activewear bottom",
+ "description": "<p class=\"p1\">Buttery-soft, high-rise Formcloud® Control Leggings with medium compression and a sculpting double-layer waistband. Seam-free design creates a smooth, streamlined look.</p>",
+ "price": 5320,
+ "compare_at_price": 7600,
+ "variants": [
+  {
+   "id": 42067002032213,
+   "title": "Tether / XS",
+   "price": 5320,
+   "compare_at_price": 7600
+  },
+  {
+   "id": 42067002064981,
+   "title": "Tether / S",
+   "price": 5320,
+   "compare_at_price": 7600
+  },
+  {
+   "id": 42067002097749,
+   "title": "Tether / M",
+   "price": 5320,
+   "compare_at_price": 7600
+  },
+  {
+   "id": 42067002130517,
+   "title": "Tether / L",
+   "price": 5320,
+   "compare_at_price": 7600
+  },
+  {
+   "id": 42067002163285,
+   "title": "Tether / XL",
+   "price": 5320,
+   "compare_at_price": 7600
+  },
+  {
+   "id": 42067002196053,
+   "title": "Tether / XXL",
+   "price": 5320,
+   "compare_at_price": 7600
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "title": "The Seychelles One Piece - Eco Nylon - Black - Long Torso",
+ "type": "One Piece",
+ "description": null,
+ "price": 12200,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 41070089044040,
+   "title": "BLACK / XS",
+   "price": 12200,
+   "compare_at_price": null
+  },
+  {
+   "id": 41070089076808,
+   "title": "BLACK / S",
+   "price": 12200,
+   "compare_at_price": null
+  },
+  {
+   "id": 41070089109576,
+   "title": "BLACK / M",
+   "price": 12200,
+   "compare_at_price": null
+  },
+  {
+   "id": 41070089142344,
+   "title": "BLACK / L",
+   "price": 12200,
+   "compare_at_price": null
+  },
+  {
+   "id": 41070089175112,
+   "title": "BLACK / XL",
+   "price": 12200,
+   "compare_at_price": null
+  },
+  {
+   "id": 41153487667272,
+   "title": "BLACK / 2X",
+   "price": 12200,
+   "compare_at_price": null
+  },
+  {
+   "id": 41153487700040,
+   "title": "BLACK / 3X",
+   "price": 12200,
+   "compare_at_price": null
+  }
+ ]
+}

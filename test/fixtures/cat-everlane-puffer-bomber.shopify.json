@@ -1,0 +1,51 @@
+{
+ "title": "Renew Oversized Puffer Bomber | Deep Plum",
+ "type": "Outerwear",
+ "description": "We took the classic silhouette and gave it an oversized fit, with ribbed, elasticated waist and cuffs—plus a ribbed collar. Versatile and practical, it has front snap pockets, sleeve zip pockets, plus an inner chest pocket to stash your essentials. Water resistant and repellent, it's made with GRS-certified recycled nylon plus Primaloft® recycled poly fill. Your easiest throw-on-and-go jacket, it works with everything you got.",
+ "price": 6800,
+ "compare_at_price": 22800,
+ "variants": [
+  {
+   "id": 42914941042774,
+   "title": "XXS",
+   "price": 6800,
+   "compare_at_price": 22800
+  },
+  {
+   "id": 42914941075542,
+   "title": "XS",
+   "price": 6800,
+   "compare_at_price": 22800
+  },
+  {
+   "id": 42914941108310,
+   "title": "S",
+   "price": 6800,
+   "compare_at_price": 22800
+  },
+  {
+   "id": 42914941141078,
+   "title": "M",
+   "price": 6800,
+   "compare_at_price": 22800
+  },
+  {
+   "id": 42914941173846,
+   "title": "L",
+   "price": 6800,
+   "compare_at_price": 22800
+  },
+  {
+   "id": 42914941206614,
+   "title": "XL",
+   "price": 6800,
+   "compare_at_price": 22800
+  },
+  {
+   "id": 42914941239382,
+   "title": "XXL",
+   "price": 6800,
+   "compare_at_price": 22800
+  }
+ ]
+}

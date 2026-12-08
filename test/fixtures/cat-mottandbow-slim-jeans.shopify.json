@@ -1,0 +1,165 @@
+{
+ "title": "Slim Jay Jeans",
+ "type": "Mens-jeans",
+ "description": "<h2>Product Features:</h2>\n                <div class=\"best-seller\" id=\"new-tab-description\">\n                  <div class=\"best-seller-icon\">\n                    <img src=\"https://cdn.shopify.com/s/files/1/0578/7385/8748/files/pdp_ItalianFabric.svg?v=1706288441\" loading=\"lazy\" width=\"79\" height=\"79\" alt=\"\">\n                    <p>\n                    Italian Fabric\n                    </p>\n                  </div>\n                  <p>\n                  Jay is an Italian light-weight denim that has a unique left-hand weave that makes them incredibly soft. The softness of the left weave plus the stretch will make this the black jean you'll want to wear every day.\n                  </p>\n                </div>\n                <div class=\"icons-features\">\n                  <div class=\"item-icon\">\n                    <img src=\"https://cdn.shopify.com/s/files/1/0578/7385/8748/files/M_ConfortStretch.svg?v=1702657248\" loading=\"lazy\" width=\"79\" height=\"79\" alt=\"\">\n                    <p class=\"icon-title\">\n                    Comfort Stretch:\n                    </p>\n                    <p class=\"icon-description\">11% Stretch Factor</p>\n                  </div>\n                  <div class=\"item-icon\">\n                    <img src=\"https://cdn.shopify.com/s/files/1/0578/7385/8748/files/mid_lightwiegh.svg?v=1706555386\" loading=\"lazy\" width=\"79\" height=\"79\" alt=\"\">\n                    <p class=\"icon-title\">\n                    Light Weight:\n                    </p>\n                    <p class=\"icon-description\">10.25 oz</p>\n                  </div>\n                  <div class=\"item-icon\">\n                    <img src=\"https://cdn.shopify.com/s/files/1/0578/7385/8748/files/mid_UltraSoftDenim.svg?v=1706288441\" loading=\"lazy\" width=\"79\" height=\"79\" alt=\"\">\n                    <p class=\"icon-title\">\n                    Ultra Soft Demin\n                    </p>\n                  </div>\n                </div>\n                <h2>Fit Details:</h2>\n                <ul>\n                  <li>\n                  A classic slim fit that's not too tight nor too loose. Slim throughout hip and leg. This is our most popular fit.\n                  </li>\n                  <li>\n                  15.5'' leg opening (measurement comes from 32'' waist size). Mid-rise with a zipper fly. When in between sizes keep the size that fits a bit snug.\n                  </li>\n                  <li class=\"model-size hidden\">Model is 5'10'' wearing size 32</li>\n                  <li class=\"fit-information hidden\">\n                    <img src=\"https://cdn.shopify.com/s/files/1/0578/7385/8748/files/Slim_Jeans.svg?v=1702581458\" width=\"35\" height=\"70\" loading=\"lazy\" alt=\"\">\n                        <p>Our most popular style, it’s slim fitted through the hips, and features a slight taper at the hem, creating a long and lean silhouette that is flattering on most body types.</p>\n                    </li>\n                </ul>\n                <h2>Material and Care:</h2>\n                <ul>\n                  <li>Fabric Composition: 92% Cotton; 6 % EME; 2% Elastane.</li>\n                  <li>Can be machine washed in cold water inside out. Can be tumble dried or hang dried. Washing often not required.</li>\n                </ul>\n                <h2>Shipping and Returns:</h2>\n                <div class=\"content-returns\">\n                  <div>\n                    <strong>USA shipping: </strong>\n                  </div>\n                  <div style=\"margin-bottom: 1rem;\">\n                    <ul style=\"padding-left: 2rem;\">\n                      <li>Our deliveries take between 3 to 7 business days. We have different options available at checkout.</li>\n                    </ul>\n                  </div>\n                  <div>\n                    <strong>International shipping:</strong>\n                  </div>\n                  <div style=\"margin-bottom: 1rem;\">\n                    <ul style=\"padding-left: 2rem;\">\n                      <li>Our deliveries take between 2 to 10 business days, and are taken care of by local carriers.</li>\n                    </ul>\n                  </div>\n                  <div>\n                    <strong>Returns:</strong>\n                  </div>\n                  <div style=\"margin-bottom: 1rem;\">\n                    <ul style=\"padding-left: 2rem;\">\n                      <li>\n                      You have 30 days from the date of delivery to return your item. Returns are refunded via store credit in the form of a Mott &amp; Bow gift card. You can find additional information about our Return Policy\n                        <a href=\"https://www.mottandbow.com/pages/returns\" style=\"color: #000;\">here.</a>\n                      </li>\n                    </ul>\n                  </div>\n                </div>",
+ "price": 11900,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 48451480846524,
+   "title": "Black / 29 / 30",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451480879292,
+   "title": "Black / 29 / 32",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451480912060,
+   "title": "Black / 30 / 30",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451480944828,
+   "title": "Black / 30 / 32",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451480977596,
+   "title": "Black / 31 / 30",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481010364,
+   "title": "Black / 31 / 32",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481043132,
+   "title": "Black / 32 / 30",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481075900,
+   "title": "Black / 32 / 32",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481108668,
+   "title": "Black / 32 / 34",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481141436,
+   "title": "Black / 33 / 30",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481174204,
+   "title": "Black / 33 / 32",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481206972,
+   "title": "Black / 33 / 34",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481239740,
+   "title": "Black / 34 / 30",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481272508,
+   "title": "Black / 34 / 32",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481305276,
+   "title": "Black / 34 / 34",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481338044,
+   "title": "Black / 35 / 30",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481370812,
+   "title": "Black / 35 / 32",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481403580,
+   "title": "Black / 35 / 34",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481436348,
+   "title": "Black / 36 / 30",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481469116,
+   "title": "Black / 36 / 32",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481501884,
+   "title": "Black / 36 / 34",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481534652,
+   "title": "Black / 38 / 30",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481567420,
+   "title": "Black / 38 / 32",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481600188,
+   "title": "Black / 40 / 32",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481632956,
+   "title": "Black / 38 / 34",
+   "price": 11900,
+   "compare_at_price": null
+  },
+  {
+   "id": 48451481665724,
+   "title": "Black / 40 / 30",
+   "price": 11900,
+   "compare_at_price": null
+  }
+ ]
+}

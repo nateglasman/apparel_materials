@@ -1,0 +1,39 @@
+{
+ "title": "Riley Barn Jacket",
+ "type": "Womens - Outerwear - Jackets",
+ "description": null,
+ "price": 26800,
+ "compare_at_price": 26800,
+ "variants": [
+  {
+   "id": 43640374001738,
+   "title": "Extra Small / Navy",
+   "price": 26800,
+   "compare_at_price": 26800
+  },
+  {
+   "id": 43640374034506,
+   "title": "Small / Navy",
+   "price": 26800,
+   "compare_at_price": 26800
+  },
+  {
+   "id": 43640374067274,
+   "title": "Medium / Navy",
+   "price": 26800,
+   "compare_at_price": 26800
+  },
+  {
+   "id": 43640374100042,
+   "title": "Large / Navy",
+   "price": 26800,
+   "compare_at_price": 26800
+  },
+  {
+   "id": 43640374132810,
+   "title": "Extra Large / Navy",
+   "price": 26800,
+   "compare_at_price": 26800
+  }
+ ]
+}

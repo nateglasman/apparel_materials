@@ -6,7 +6,7 @@ import { detectProductPage } from './product-page';
 // Every saved product page: the 30 retailer fixtures (P..-retailer) plus
 // Target and J.Crew. Each must be recognised.
 const productPages = readdirSync(new URL('../../test/fixtures/', import.meta.url))
-  .filter((f) => /^(P\d+-|pdp-).*\.html\.gz$/.test(f))
+  .filter((f) => /^(P\d+-|pdp-|cat-).*\.html\.gz$/.test(f))
   .map((f) => f.replace('.html.gz', ''));
 
 // Listings, searches, a home page and an article. None may be a product page.

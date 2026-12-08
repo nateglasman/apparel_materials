@@ -1,0 +1,33 @@
+{
+ "title": "Anytime Ankle Sock - Natural Grey Heather",
+ "type": "Socks",
+ "description": "<p>Designed to keep you comfortable for workouts, work, or WFH. They’re breathable, and extra durable for the long haul. </p>",
+ "price": 1600,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 41364740571216,
+   "title": "S (W5-7)",
+   "price": 1600,
+   "compare_at_price": null
+  },
+  {
+   "id": 41364740603984,
+   "title": "M (W8-10 / M8)",
+   "price": 1600,
+   "compare_at_price": null
+  },
+  {
+   "id": 41364740636752,
+   "title": "L (W11 / M9-12)",
+   "price": 1600,
+   "compare_at_price": null
+  },
+  {
+   "id": 41364740669520,
+   "title": "XL (M13-14)",
+   "price": 1600,
+   "compare_at_price": null
+  }
+ ]
+}

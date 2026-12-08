@@ -1,0 +1,57 @@
+{
+ "title": "The Must-Have Shirtdress in Butterlite | Navy",
+ "type": "Dresses",
+ "description": "This piece features a button placket, shirt collar, knee length, belted waist, pleated cuff, and long sleeves in our soft and airy Butterlite fabric.",
+ "price": 5900,
+ "compare_at_price": 14800,
+ "variants": [
+  {
+   "id": 42254425555030,
+   "title": "XXS",
+   "price": 5900,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 42254425587798,
+   "title": "XS",
+   "price": 5900,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 42254425620566,
+   "title": "S",
+   "price": 5900,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 42254425653334,
+   "title": "M",
+   "price": 5900,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 42254425686102,
+   "title": "L",
+   "price": 5900,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 42254425718870,
+   "title": "XL",
+   "price": 5900,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 42254425751638,
+   "title": "XXL",
+   "price": 5900,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 42254425784406,
+   "title": "XXXL",
+   "price": 5900,
+   "compare_at_price": 14800
+  }
+ ]
+}

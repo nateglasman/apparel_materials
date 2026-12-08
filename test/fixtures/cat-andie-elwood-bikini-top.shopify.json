@@ -1,0 +1,39 @@
+{
+ "title": "The Elwood Bikini Top - Rustic Rib - Artichoke",
+ "type": "Bikini Top",
+ "description": null,
+ "price": 8200,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 41070091075656,
+   "title": "ARTICHOKE / XS",
+   "price": 8200,
+   "compare_at_price": null
+  },
+  {
+   "id": 41070091108424,
+   "title": "ARTICHOKE / S",
+   "price": 8200,
+   "compare_at_price": null
+  },
+  {
+   "id": 41070091141192,
+   "title": "ARTICHOKE / M",
+   "price": 8200,
+   "compare_at_price": null
+  },
+  {
+   "id": 41070091173960,
+   "title": "ARTICHOKE / L",
+   "price": 8200,
+   "compare_at_price": null
+  },
+  {
+   "id": 41070091206728,
+   "title": "ARTICHOKE / XL",
+   "price": 8200,
+   "compare_at_price": null
+  }
+ ]
+}

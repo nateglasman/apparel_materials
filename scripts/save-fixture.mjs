@@ -2,7 +2,7 @@
 // some pages embed megabytes of JSON). Read one with: gunzip -c <file> | less
 // On Shopify product pages it also saves the store's product feed
 // (/products/<handle>.js) as <name>.shopify.json, which is where the
-// original (compare-at) price lives.
+// original (compare-at) price lives, and often the materials (in the description).
 //
 //   npm run fixture -- <name> <url> [<name> <url> ...]
 //
@@ -46,7 +46,7 @@ for (let i = 0; i < args.length; i += 2) {
       if (!isShopify || !/\/products\//.test(location.pathname)) return null;
       try { return await (await fetch(location.pathname.replace(/\/$/, '') + '.js')).json(); } catch { return null; }
     });
-    if (feed) writeFileSync(`test/fixtures/${name}.shopify.json`, JSON.stringify({ title: feed.title, type: feed.type, price: feed.price, compare_at_price: feed.compare_at_price, variants: feed.variants?.map((v) => ({ id: v.id, title: v.title, price: v.price, compare_at_price: v.compare_at_price })) }, null, 1));
+    if (feed) writeFileSync(`test/fixtures/${name}.shopify.json`, JSON.stringify({ title: feed.title, type: feed.type, description: feed.description, price: feed.price, compare_at_price: feed.compare_at_price, variants: feed.variants?.map((v) => ({ id: v.id, title: v.title, price: v.price, compare_at_price: v.compare_at_price })) }, null, 1));
     console.log(`saved ${name} (${(html.length / 1024).toFixed(0)} KB, HTTP ${response?.status()}) ${await page.title()}`);
   } catch (err) {
     console.log(`FAILED ${name}: ${err.message.split('\n')[0]}`);

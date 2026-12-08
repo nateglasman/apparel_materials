@@ -1,6 +1,6 @@
 # Rubric v1 (proposed)
 
-**Status: v1.1 draft for Nate's approval.** v1.1 adds the display scale, splits performance wear and dress socks, and separates triacetate from acetate (see [changes in v1.1](#changes-in-v11)).  Nothing here is final until approved. Data files: [`fibers.json`](data/fibers.json), [`categories.json`](data/categories.json), [`price-bands.json`](data/price-bands.json).
+**Status: v1.2.** v1.1 adds the display scale, splits performance wear and dress socks, and separates triacetate from acetate (see [changes in v1.1](#changes-in-v11)). v1.2 adds the fabric floor for high prices ([changes in v1.2](#changes-in-v12)).  Nothing here is final until approved. Data files: [`fibers.json`](data/fibers.json), [`categories.json`](data/categories.json), [`price-bands.json`](data/price-bands.json).
 
 The grade answers one question: **given the price, is the fiber content what you'd expect for this kind of garment?** It does not measure construction, fit, durability or ethics. Independent lab tests find price does not predict durability ([Morris et al. 2025](https://eprints.whiterose.ac.uk/id/eprint/229192/1/120_Morris-Measuring%2BPhysical%2BGarment%2BDurability_a.pdf), [Which? 2021](https://www.which.co.uk/news/2021/08/made-to-last-popular-jeans-put-to-the-test/)), so the UI must not imply that a good grade means the garment will last.
 
@@ -75,7 +75,8 @@ This targets the pattern the FTC prohibits: featuring a fiber "in a way that imp
 - A ≥50% cupro, silk, viscose or wool lining adds +3 in coats and tailoring.
 - The total is **capped at +10**.
 - Bonuses are **withheld entirely if red-flag fibers are 30% or more** of the graded part, so a keyword can't rescue a cost-cut composition. This copies Nutri-Score's rule that a high negative score blocks protein points ([Santé publique France Q&A](https://www.blv.admin.ch/dam/fr/sd-web/xemdwgNevqQT/faq-nutri-score-en.pdf)).
-- No bonus for Pima, Egyptian, Grade A, mulberry, selvedge, gauge, oz, organic or recycled ([fiber-matrix.md](fiber-matrix.md)).
+- No bonus for Pima, Egyptian, Grade A, mulberry, gauge, oz, organic or recycled ([fiber-matrix.md](fiber-matrix.md)).
+- **Selvedge (v1.2):** +3 for jeans with ≥90% cotton when the title says selvedge (title only: shop menus link to selvedge collections on every jeans page).
 
 **f. Puffers (`insulated`).** The material score is the fill score instead:
 
@@ -109,6 +110,7 @@ Each category has four **anchor prices**: the typical price at each tier, from [
 - Between anchors, `expected` is **linear in log(price)**.
 - Below the mass anchor, it slopes down to `expected_mass − 10` at the bottom of the mass band, and stays flat below that.
 - Above the luxury anchor, it stays flat.
+- **Fabric floor (v1.2).** Above the premium anchor, `expected` rises by at least **7 points per doubling of the price**, up to 95 (the score of the top fibers, so the best fabric there is can't fall short of a price): `expected = max(curve, min(95, expected_premium + 7 × log2(price / premium anchor)))`. Where the market's curve is flatter than that (jeans, tees, sweatshirts, swimwear, activewear bottoms) or flat (above every luxury anchor), the floor takes over. Past that point, the price is paying for something the label can't show, and the one-liner says "The fabric doesn't explain $X".
 
 This removes cliffs: $149 and $151 differ by 0.1 points of expectation, not a whole grade.
 
@@ -240,7 +242,7 @@ This mock-up is P07 (Gap stripe sweater). The marker sits inside the segment at 
 | 3 | Letter bands A ≥+10, B 0..+9, C −1..−10, D −11..−20, F <−20 | **Symmetric around 0:** A ≥+15, B +5..+15, C ±5, D −5..−15, F <−15 | v0 gave "exactly typical" a B, so the middle grade meant "slightly worse than usual". C should mean "what this price usually buys". Label accuracy is only ±3 points by law, and 37% of garments are worse than that ([EU 2026](https://single-market-economy.ec.europa.eu/news/inaccurate-clothing-labels-systemic-issue-eu-testing-finds-2026-06-18_en)), so a ±5 band around typical is the right resolution. |
 | 4 | Premium = 100 for every premium fiber | **85 / 95 / 100 by raw-cost tier** | Merino costs about $16/kg and cashmere about $115/kg ([fibers notes](notes/fibers.md)). With a flat 100, a $495 merino sweater graded the same as a $495 cashmere one. |
 | 5 | Token luxury: below threshold = standard | Same, **plus partial credit from 10% to 30%** | Avoids a cliff at 10%. The 30% anchor comes from Woolmark's Wool Blend minimum. |
-| 6 | Quality keywords +5 each, any keyword, capped at +10 | **Whitelist with sourced points. No bonus for Pima, Egyptian, Grade A, selvedge, gsm/oz (except heavyweight cotton tees and sweats) or gauge. Withheld at ≥30% red flag.** | Pima and Egyptian claims fail DNA testing 80–90% of the time ([Textile World](https://www.textileworld.com/textile-world/knitting-apparel/2017/04/5-surprising-facts-about-supima-cotton/), [Down To Earth](https://www.downtoearth.org.in/economy/cotton-imposters-55660)). Grade A has no standard ([CCMI](https://cashmere.org/definition-cashmere-wool.php)). Selvedge is a loom type ([Heddels](https://www.heddels.com/?p=10478)). |
+| 6 | Quality keywords +5 each, any keyword, capped at +10 | **Whitelist with sourced points. No bonus for Pima, Egyptian, Grade A, selvedge, gsm/oz (except heavyweight cotton tees and sweats) or gauge. Withheld at ≥30% red flag.** | Pima and Egyptian claims fail DNA testing 80–90% of the time ([Textile World](https://www.textileworld.com/textile-world/knitting-apparel/2017/04/5-surprising-facts-about-supima-cotton/), [Down To Earth](https://www.downtoearth.org.in/economy/cotton-imposters-55660)). Grade A has no standard ([CCMI](https://cashmere.org/definition-cashmere-wool.php)). Selvedge is a loom type ([Heddels](https://www.heddels.com/?p=10478)); v1.2 reverses this with a small +3 (see changes in v1.2). |
 | 7 | — | **Title claim penalty** (−5 / −10) | Catches "Cashmere" in the title over 3% cashmere (P24) and "Wool Blend" over 10% wool (P01). The FTC prohibits implying a garment is mostly a fiber it isn't. |
 | 8 | — | **Red-flag cap (max C) and mass-tier floor (min D)** | The cap is the Yuka disqualifier pattern. The floor fixes the "$25 acrylic sweater graded too harshly" weakness. |
 | 9 | Multi-part: grade `gradedPart`, show the others | Same, **but puffers grade the fill, coats and tailoring get a lining bonus, and shells are not graded** | Fill drives puffer warmth and shell fiber barely varies. Lining quality runs cupro > viscose > polyester. Shell quality is invisible in fiber ([category-norms §16–17, §24](notes/category-norms.md)). |
@@ -274,6 +276,13 @@ These came from Nate's review of v1.0.
 
 ---
 
+### Changes in v1.2
+
+| # | Change | Why |
+|---|---|---|
+| 17 | **Fabric floor:** above the premium anchor, the expected score rises at least 7 points per doubling of the price, up to 95 (Step 3) | Nate, testing live pages: $795 Dsquared2 jeans (98% cotton) got C, while $49 Levi's (100% cotton) got B. Jeans' expected scores were nearly flat (70 → 76 from $50 to $640) because pricier jeans are still cotton, so price barely counted, and above each luxury anchor it didn't count at all. The question is whether the fabric is worth the price; once no better fabric exists, a higher price can't be. Now 98% cotton jeans: $49 B, $148–$400 C, $458 and $795 D ("The fabric doesn't explain $795"), $1,200 F. Tees: D from about $130. First tried at 5 points per doubling, which left $458 jeans at C (Nate: too generous). The cap at 95 keeps P23 (vicuña, material 100) at B. No letter of the 30 hand-scored products changed; seven expected scores moved by 0.7–2.7. |
+| 18 | **Selvedge bonus:** +3 for jeans with ≥90% cotton and "selvedge" in the title | Nate asked whether selvedge should count. It's not a fiber, but it is how the fabric is made: slower, narrower shuttle looms, often with better (rope-dyed, heavier) denim, and the claim is honest and checkable at the cuff, unlike Pima. Cheap selvedge exists and durability isn't shown, so it gets the 2-ply shirting bonus (+3), not Supima's +5. Effect on 100% cotton jeans: $148 C → B, $458 D → C. |
+
 ## 30 hand-scored products
 
 These are live pages fetched on 2026-12-03 from **13 retailers** across three platform types:
@@ -292,13 +301,13 @@ The raw page data, including exact composition text and where on the page it was
 | [P06](https://www.gap.com/browse/product.do?pid=907276032) | Gap | CashSoft Crew Sweater | $48 (was $69.95) | sweater · mass | 53 cotton / 24 nylon / 23 acrylic | 53.8 | 56.8 | −3.0 | **C** (D at full price) | B | ✗ see W2 |
 | [P07](https://www.gap.com/browse/product.do?pid=1182958012) | Gap | Relaxed Stripe Crew Sweater | $80 (was $89.95) | sweater · mid | 60 cotton / 30 nylon / 10 wool | 64.0 | 62.8 | +1.2 | **C** | B | ✓ same fibers as P01 at 2.7× the price |
 | [P09](https://naadam.co/products/the-original-cashmere-sweater-womens) | Naadam | The Original Cashmere Sweater | $75 (was $98) | sweater · mass | 100 cashmere | 95.0 | 62.0 | +33.0 | **A** | A | ✗ see W3 |
-| [P10](https://naadam.co/products/super-luxe-cashmere-turtleneck) | Naadam | Super Luxe Cashmere Turtleneck | $428 | sweater · premium | 100 cashmere | 95.0 | 87.4 | +7.6 | **B** | A | ✓ |
-| [P13](https://www.jennikayne.com/products/murphy-cardigan-ivory) | Jenni Kayne | Murphy Cardigan | $495 | sweater · luxury | 80 cashmere / 18 nylon / 2 elastane | 86.7 | 88.4 | −1.7 | **C** | B | ✓ |
+| [P10](https://naadam.co/products/super-luxe-cashmere-turtleneck) | Naadam | Super Luxe Cashmere Turtleneck | $428 | sweater · premium | 100 cashmere | 95.0 | 89.8 | +5.2 | **B** | A | ✓ |
+| [P13](https://www.jennikayne.com/products/murphy-cardigan-ivory) | Jenni Kayne | Murphy Cardigan | $495 | sweater · luxury | 80 cashmere / 18 nylon / 2 elastane | 86.7 | 91.3 | −4.5 | **C** | B | ✓ |
 | [P15](https://www.jennikayne.com/products/everyday-sweater-taupe) | Jenni Kayne | Everyday Sweater | $195 | sweater · premium | 40 wool / 25 viscose / 25 nylon / 10 cashmere | 52.0 | 81.4 | −29.4 | **F** | D | ✓ |
-| [P16](https://fahertybrand.com/products/steven-paul-judd-zip-cardigan-forest-thunderbird) | Faherty | Steven Paul Judd Zip Cardigan | $348 | sweater · premium | 40 alpaca / 35 acrylic / 25 wool | 58.0 | 86.0 | −28.0 | **F** | D | ✓ |
-| [P17](https://fahertybrand.com/products/vintage-marl-sweater-new-york-navy-night-marl) | Faherty | Vintage Marl Sweater | $248 | sweater · premium | 95 cotton / 5 cashmere | 75.0 | 83.6 | −8.6 | **D** | B | ✓ token cashmere flagged |
+| [P16](https://fahertybrand.com/products/steven-paul-judd-zip-cardigan-forest-thunderbird) | Faherty | Steven Paul Judd Zip Cardigan | $348 | sweater · premium | 40 alpaca / 35 acrylic / 25 wool | 58.0 | 87.7 | −29.7 | **F** | D | ✓ |
+| [P17](https://fahertybrand.com/products/vintage-marl-sweater-new-york-navy-night-marl) | Faherty | Vintage Marl Sweater | $248 | sweater · premium | 95 cotton / 5 cashmere | 75.0 | 84.3 | −9.3 | **D** | B | ✓ token cashmere flagged |
 | [P22](https://www.quince.com/women/mongolian-cashmere-oversized-crewneck?color=true-navy) | Quince | Mongolian Cashmere Oversized Crewneck | $119.90 | sweater · mid | 100 cashmere, 15.8–16.2 µm | 100 | 67.5 | +32.5 | **A** | A | ✓ |
-| [P23](https://www.quince.com/women/100-vicu-a-crewneck-sweater?color=natural-vicu%C3%B1a) | Quince | 100% Vicuña Crewneck | $1,000 | sweater · luxury | 100 vicuña | 100 | 93.0 | +7.0 | **B** | A | ✗ see W4 |
+| [P23](https://www.quince.com/women/100-vicu-a-crewneck-sweater?color=natural-vicu%C3%B1a) | Quince | 100% Vicuña Crewneck | $1,000 | sweater · luxury | 100 vicuña | 100 | 95.0 | +5.0 | **B** | A | ✗ see W4 |
 | [P24](https://www.quince.com/women/lightweight-cotton-cashmere-dolman-sleeve-sweater?color=heathered-mica-teal) | Quince | Lightweight Cotton Cashmere Dolman Sweater | $44.90 | sweater · mass | 65 cotton / 32 viscose / 3 cashmere | 50.8 | 56.0 | −5.2 | **D** | A | ✓ |
 | [P25](https://www.jcrew.com/p/mens/categories/clothing/sweaters/pullover/cashmere-crewneck-sweater/BE895) | J.Crew | Cashmere crewneck sweater | $158 | sweater · mid | not on page | — | — | — | **?** | ? | ✓ |
 | [P26](https://www.taylorstitch.com/products/organic-cotton-shop-tee-in-port-twist-2610) | Taylor Stitch | Organic Cotton Shop Tee | $65 | tee · mid | 100 cotton, 9.5 oz | 78.0 | 74.7 | +3.3 | **C** | A | ✓ |
@@ -308,8 +317,8 @@ The raw page data, including exact composition text and where on the page it was
 | [P33](https://www.gap.com/browse/product.do?pid=709140002) | Gap | Slim Jeans | $47 (was $79.95) | jeans · mass | 99 cotton / 1 elastane | 75.0 | 69.5 | +5.5 | **B** (C at full price) | A | ✓ |
 | [P37](https://bananarepublic.gap.com/browse/product.do?pid=1186880002) | Banana Republic | Fuzzy Italian Plaid Topcoat | $448 | coat · premium | 31 wool / 30 polyester / 16 cotton / 13 alpaca / 4 nylon / 4 viscose / 2 other; viscose lining | 68.5 | 78.6 | −10.1 | **D** | C | ✓ |
 | [P38](https://bananarepublic.gap.com/browse/product.do?pid=808595062) | Banana Republic | Double-Faced Topcoat | $240 (was $348) | coat · mid | 51 wool / 40 polyester / 9 other | 59.7 | 68.4 | −8.7 | **D** (D at full price) | B | ✓ |
-| [P40](https://www.alexmill.com/products/jamie-coat-in-italian-wool-in-camel) | Alex Mill | Jamie Coat in Italian Wool | $875 | coat · premium | 48 wool / 30 camel / 22 polyester | 75.5 | 84.9 | −9.4 | **D** | B | ✓ |
-| [P41](https://www.taylorstitch.com/products/down-sweater-jacket-in-brick-red-waxed-ripstop-2610) | Taylor Stitch | Down Sweater Jacket, Waxed Ripstop | $798 | insulated · premium | fill: goose down 700+ FP | 90 | 84.1 | +5.9 | **B** | A | ✓ |
+| [P40](https://www.alexmill.com/products/jamie-coat-in-italian-wool-in-camel) | Alex Mill | Jamie Coat in Italian Wool | $875 | coat · premium | 48 wool / 30 camel / 22 polyester | 75.5 | 86.7 | −11.2 | **D** | B | ✓ |
+| [P41](https://www.taylorstitch.com/products/down-sweater-jacket-in-brick-red-waxed-ripstop-2610) | Taylor Stitch | Down Sweater Jacket, Waxed Ripstop | $798 | insulated · premium | fill: goose down 700+ FP | 90 | 84.8 | +5.2 | **B** | A | ✓ |
 | [P42](https://www.outdoorvoices.com/products/gloss-puffer-black) | Outdoor Voices | Gloss Puffer | $298 | insulated · mid | fill: 80% duck down, no fill power | 60 | 68.1 | −8.1 | **D** | A | ✗ see W6 |
 | [P45](https://www.amazon.com/dp/B088YDVJH8) | Amazon | Columbia Watertight II Rain Jacket | $90 | technical_shell · mid | shell 100 nylon | — | — | — | **–** | n/a* | ✓ |
 | [P47](https://www.quince.com/women/fluid-crepe-shirt-dress?color=chocolate-plum-brown) | Quince | Wrinkle-Resistant Fluid Crepe Shirt Dress | $82 | dress_skirt · mid | 83 triacetate / 17 polyester | 70.8 | 60.6 | +10.2 | **B** | C | ✓ (was D in v1.0, W7) |
@@ -334,13 +343,13 @@ Notation: `share% × points (rating)`. "Base" is the weighted mean before step 2
 - **P06** · 53 × 75 + 20 × 50 + 4 × 15 (nylon over) + 23 × 15 (acrylic, red) = 5,380 / 100 = **53.8**. Red share 27%, under the 50% cap. Expected at $48 = 56.8. Gap −3.0 → **C**. At $69.95: expected 61.2, gap −7.4 → D.
 - **P07** · Same as P01 without the title penalty = **64.0**. Expected at $80 = 62.8. Gap +1.2 → **C**.
 - **P09** · 100 × 95 (cashmere, premium tier 4) = **95.0**. Expected at $75 = 62.0. Gap +33 → **A**.
-- **P10** · **95.0**. Expected at $428 = 82 + 11 × ln(428/198)/ln(950/198) = 87.4. Gap +7.6 → **B**.
-- **P13** · 80 × 95 + 18 × 50 (nylon, acc ≤20) and 2% elastane ignored = 8,500 / 98 = **86.7**. Expected at $495 = 88.4. Gap −1.7 → **C**.
+- **P10** · **95.0**. Expected at $428 = 82 + 11 × ln(428/198)/ln(950/198) = 87.4, raised to 89.8 by the v1.2 fabric floor (82 + 7 × log2(428/198)). Gap +5.2 → **B**.
+- **P13** · 80 × 95 + 18 × 50 (nylon, acc ≤20) and 2% elastane ignored = 8,500 / 98 = **86.7**. Expected at $495 = 91.3 (v1.2 floor). Gap −4.5 → **C**.
 - **P15** · 40 × 75 (wool) + 25 × 15 (viscose, red in sweaters) + 20 × 50 + 5 × 15 (nylon) + 10 × 75 (cashmere at exactly 10%: partial credit starts at 75) = 5,200 / 100 = **52.0**. Red share 30%. Expected at $195 = 81.4. Gap −29.4 → **F**.
-- **P16** · 40 × 85 (alpaca, premium tier 3) + 35 × 15 (acrylic) + 25 × 75 (wool) = **58.0**. Red share 35%. Expected at $348 = 86.0. Gap −28 → **F**.
-- **P17** · 95 × 75 + 5 × 75 (cashmere token, <10% → standard) = **75.0**. No title penalty: the title doesn't say cashmere, though the description says "a touch of cashmere". Expected at $248 = 83.6. Gap −8.6 → **D**.
+- **P16** · 40 × 85 (alpaca, premium tier 3) + 35 × 15 (acrylic) + 25 × 75 (wool) = **58.0**. Red share 35%. Expected at $348 = 87.7 (v1.2 floor). Gap −29.7 → **F**.
+- **P17** · 95 × 75 + 5 × 75 (cashmere token, <10% → standard) = **75.0**. No title penalty: the title doesn't say cashmere, though the description says "a touch of cashmere". Expected at $248 = 84.3 (v1.2 floor). Gap −9.3 → **D**.
 - **P22** · 100 × 95 = 95. Bonus: stated 15.8–16.2 µm ≤ 16.5 → +5 → **100**. "Grade-A" earns nothing. Expected at $119.90 = 67.5. Gap +32.5 → **A**.
-- **P23** · 100 × 100 (vicuña, tier 5) = **100**. Expected at $1,000 = 93 (flat above the $950 anchor). Gap +7 → **B**.
+- **P23** · 100 × 100 (vicuña, tier 5) = **100**. Expected at $1,000 = 95 (v1.2 floor, at its cap; was flat at 93 above the $950 anchor). Gap +5.0 → **B**.
 - **P24** · 65 × 75 + 32 × 15 (viscose, red) + 3 × 75 (cashmere token) = 5,580 / 100 = 55.8. Title "Cashmere" with 3% < 10% → −5 → **50.8**. Expected at $44.90 = 56.0. Gap −5.2 → **D**.
 - **P25** · No composition in the fetched page (J.Crew loads it client-side). Badge **?**. The panel notes "No materials listed for a $158 item".
 - **P26** · 100 × 75 = 75. Bonus: 9.5-oz jersey ≥ 6 oz with ≥80% cotton → +3 → **78.0**. Expected at $65 = 74.7. Gap +3.3 → **C**.
@@ -350,8 +359,8 @@ Notation: `share% × points (rating)`. "Base" is the weighted mean before step 2
 - **P33** · 1% elastane ignored. 99 × 75 / 99 = **75.0**. Expected at $47 = 69.5. Gap +5.5 → **B**. At $79.95: expected 71.3, gap +3.7 → C.
 - **P37** · 31 × 75 + 30 × 50 (polyester, exactly at the 30% cap) + 16 × 75 + 13 × 76.5 (alpaca 13%, partial credit) + 4 × 50 + 4 × 50 (2% other ignored) = 6,419.5 / 98 = 65.5. Lining bonus (viscose) +3 → **68.5**. Expected at $448 = 78.6. Gap −10.1 → **D**.
 - **P38** · 51 × 75 + 30 × 50 + 10 × 15 (polyester over 30%) + 4 × 50 ("other" over its 5% allowance) = 5,675 / 95 = **59.7**. Expected at $240 = 68.4. Gap −8.7 → **D**.
-- **P40** · 48 × 75 + 30 × 95 (camel, tier 4) + 22 × 50 = **75.5**. Polyester lining: no bonus. "Italian Wool" in the title: wool 48% ≥ 10%, so no penalty. Expected at $875 = 84.9. Gap −9.4 → **D**.
-- **P41** · Fill: goose down 700+ → **90**. The waxed cotton shell is shown, not graded. Expected at $798 = 84.1. Gap +5.9 → **B**.
+- **P40** · 48 × 75 + 30 × 95 (camel, tier 4) + 22 × 50 = **75.5**. Polyester lining: no bonus. "Italian Wool" in the title: wool 48% ≥ 10%, so no penalty. Expected at $875 = 86.7 (v1.2 floor). Gap −11.2 → **D**.
+- **P41** · Fill: goose down 700+ → **90**. The waxed cotton shell is shown, not graded. Expected at $798 = 84.8 (v1.2 floor). Gap +5.2 → **B**.
 - **P42** · Fill: 80% duck down, no fill power → **60**. Expected at $298 = 68.1. Gap −8.1 → **D**.
 - **P45** · Category `technical_shell` → **–**.
 - **P47** · Triacetate (rated standard in dresses since v1.1): 83 × 75 + 17 × 50 = 7,075 / 100 = **70.8**. Expected at $82 = 60.6. Gap +10.2 → **B**. (Quince's JSON-LD `material` says "Polyester", which is wrong. The parser must read the page text.)

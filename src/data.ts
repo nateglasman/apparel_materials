@@ -25,6 +25,8 @@ export interface Bonus {
   rule?: string;
   requires?: Record<string, number> | null;
   points: number;
+  /** Only count the keyword in the product title (not menus or related products). */
+  inTitle?: boolean;
 }
 
 export interface Category {

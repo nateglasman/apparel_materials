@@ -1,5 +1,5 @@
 /**
- * Step 4 of the pipeline: the grade. Implements research/rubric.md (v1.1).
+ * Step 4 of the pipeline: the grade. Implements research/rubric.md (v1.2).
  *
  * Pure function: same input, same output, no page or network access. Every
  * number it uses comes from the three JSON files, so the rubric can change
@@ -126,10 +126,9 @@ export function tierOf(pb: PriceBand, price: number): Tier {
 
 /**
  * The material score this price usually buys: linear in log(price) between the
- * tier anchors, sloping down to (mass − 10) at the bottom of the mass band, and
- * flat above the luxury anchor.
+ * tier anchors, sloping down to (mass − 10) at the bottom of the mass band.
  */
-export function expectedScore(pb: PriceBand, price: number): number {
+function marketScore(pb: PriceBand, price: number): number {
   const exp = pb.expected!;
   const pts = TIERS.map((t) => [Math.log(pb.anchors[t]), exp[t]] as const);
   const lp = Math.log(price);
@@ -142,6 +141,34 @@ export function expectedScore(pb: PriceBand, price: number): number {
     if (lp <= pts[i + 1][0]) return pts[i][1] + ((lp - pts[i][0]) / (pts[i + 1][0] - pts[i][0])) * (pts[i + 1][1] - pts[i][1]);
   }
   return pts[3][1];
+}
+
+/**
+ * Rubric v1.2: above the premium anchor, every doubling of the price must buy
+ * at least this many points of material. In jeans, tees, swimwear and leggings
+ * the market's curve is nearly flat at the top ($795 jeans are cotton, like $49
+ * ones), so without this a high price cost nothing and "$795, 98% cotton" got
+ * the same C as "$250, 98% cotton". The question is whether the fabric is worth
+ * the price, so past the point where better fabric exists, the price has to be
+ * explained by something else, and the grade says so.
+ */
+export const MIN_RISE_PER_DOUBLING = 7;
+/** The floor stops at the score of the top fibers (cashmere 95): the best fabric there is can't fall short of a price. */
+export const FLOOR_CAP = 95;
+
+function fabricFloor(pb: PriceBand, price: number): number {
+  const p0 = pb.anchors.premium;
+  return price <= p0 ? -Infinity : Math.min(FLOOR_CAP, marketScore(pb, p0) + MIN_RISE_PER_DOUBLING * Math.log2(price / p0));
+}
+
+/** The material score a price should buy: what the market sells there, or the v1.2 floor, whichever is higher. */
+export function expectedScore(pb: PriceBand, price: number): number {
+  return Math.max(marketScore(pb, price), fabricFloor(pb, price));
+}
+
+/** True when the price is past what any fabric in this category explains (the v1.2 floor is what's setting the bar). */
+export function priceOutrunsFabric(pb: PriceBand, price: number): boolean {
+  return fabricFloor(pb, price) > marketScore(pb, price) + 1;
 }
 
 // ---------- which part, and estimated shares ----------
@@ -189,12 +216,12 @@ const share = (fibers: Record<string, number>, key: string) =>
 
 const hasWord = (text: string, phrase: string) => new RegExp(`(?<![\\p{L}])${phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}])`, 'iu').test(text);
 
-function findBonuses(cat: Category, fibers: Record<string, number>, text: string, parts: GradeInput['parts']): Reason[] {
+function findBonuses(cat: Category, fibers: Record<string, number>, text: string, parts: GradeInput['parts'], title = text): Reason[] {
   const found: Reason[] = [];
   for (const b of cat.bonuses ?? []) {
     if (b.requires && Object.entries(b.requires).some(([f, min]) => share(fibers, f) < min)) continue;
     if (Array.isArray(b.match)) {
-      const k = b.match.find((m) => hasWord(text, m));
+      const k = b.match.find((m) => hasWord(b.inTitle ? title : text, m));
       if (k) found.push({ text: `${k[0].toUpperCase()}${k.slice(1)} (+${b.points})`, impact: b.points });
     } else if (b.match === 'micron') {
       // "15.8–16.2 microns": use the top of the range.
@@ -285,7 +312,7 @@ export function grade(input: GradeInput): GradeResult {
   if (cat.gradeMode === 'fill') {
     // Puffers are graded on what's inside.
     const f = input.fill;
-    if (!f) return notGraded('?', 'The fill isn’t listed, and it’s what counts in a puffer.');
+    if (!f) return notGraded('?', 'The insulation isn’t named, and it’s what you pay for here.');
     let key: string;
     if (f.type === 'down') {
       if (f.downPct != null && f.downPct < 70) key = 'down_share_below_70pct';
@@ -382,7 +409,7 @@ export function grade(input: GradeInput): GradeResult {
 
   // Step 2e/2d: bonuses (capped, withheld if mostly cost-cut fibers) and title-claim penalties.
   if (cat.gradeMode !== 'fill') {
-    const bonuses = findBonuses(cat, fibers, text, input.parts);
+    const bonuses = findBonuses(cat, fibers, text, input.parts, input.title);
     const allowed = redShare < GLOBAL.bonusWithheldAtRedFlagSharePct;
     const total = allowed ? Math.min(10, bonuses.reduce((a, b) => a + b.impact, 0)) : 0;
     for (const b of bonuses) lines.push(`bonus: ${b.text}${allowed ? '' : ' — withheld, too many red-flag fibers'}`);
@@ -419,7 +446,7 @@ export function grade(input: GradeInput): GradeResult {
     summary = `${top[0].toUpperCase()}${top.slice(1)} is right for ${RIGHT_FOR[input.category] ?? NOUN[input.category] ?? 'this'}`;
     lines.push(`right-fiber share ${rfShare}% ≥ ${rf.minPct}% → ✓`);
   } else {
-    summary = summarize(letter, reasons, unitPrice, fibers);
+    summary = summarize(letter, reasons, unitPrice, fibers, priceOutrunsFabric(pb, unitPrice));
   }
 
   let fullPrice: GradeResult['fullPrice'];
@@ -442,7 +469,7 @@ const SYNTHETIC = new Set(['synthetic']);
  * The one line under the grade. Short on purpose: the shopper is already on
  * the product page, so no garment noun. "35% acrylic for $348".
  */
-function summarize(letter: Letter, reasons: Reason[], unitPrice: number, fibers: Record<string, number>): string {
+function summarize(letter: Letter, reasons: Reason[], unitPrice: number, fibers: Record<string, number>, outrun = false): string {
   const price = money(unitPrice);
   const claim = reasons.find((r) => r.text.startsWith('Title says'));
   if (claim && ORDER.indexOf(letter) >= ORDER.indexOf('C')) return claim.text.replace(/ \(−\d+\)$/, '');
@@ -458,6 +485,8 @@ function summarize(letter: Letter, reasons: Reason[], unitPrice: number, fibers:
       return `${what} for ${price}`;
     }
     if (token) return `${token.text.replace(': a token amount', '')} for ${price}`;
+    // Good fabric, but no fabric explains this price: "The fabric doesn't explain $795".
+    if (outrun) return `The fabric doesn’t explain ${price}`;
     return `Cheaper materials than ${price} usually buys`;
   }
   if (letter === 'A' || letter === 'B') {

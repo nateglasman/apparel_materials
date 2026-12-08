@@ -1,0 +1,27 @@
+{
+ "title": "Washable Silk Long Robe",
+ "type": "Robes",
+ "description": "<p>The Washable Silk Long Robe is your best reason to stay in. Cut with an oversized, floor-grazing silhouette, it offers just the right amount of coverage for cooler nights without sacrificing that signature silk softness. Made from 100% Washable Silk, lightweight, naturally thermoregulating, and easy to care for. The piece you'll reach for every single morning.</p>",
+ "price": 29800,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 40683039227947,
+   "title": "Deep Blue / XS S",
+   "price": 29800,
+   "compare_at_price": null
+  },
+  {
+   "id": 40683039260715,
+   "title": "Deep Blue / M",
+   "price": 29800,
+   "compare_at_price": null
+  },
+  {
+   "id": 40683039293483,
+   "title": "Deep Blue / L XL",
+   "price": 29800,
+   "compare_at_price": null
+  }
+ ]
+}

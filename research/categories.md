@@ -14,7 +14,7 @@ This file covers the final category list, the signals that detect each category,
 | `sweatshirt` | Sweatshirts, hoodies, sweatpants | hoodies, crew sweatshirts, sweatpants, joggers, French terry | body (not rib) |
 | `tee` | T-shirts and casual knit tops | tees, tanks, henleys, camisoles, casual cotton polos | body |
 | `shirt` | Woven shirts | dress shirts, casual button-ups, oxfords, flannels, linen shirts, overshirts | body |
-| `dress_skirt` | Dresses, skirts, blouses | all dress lengths, skirts, blouses, jumpsuits | shell (not lining) |
+| `dress_skirt` | Dresses, skirts, blouses | all dress lengths, skirts, blouses, jumpsuits, kimonos, kaftans | shell (not lining) |
 | `jeans` | Jeans and denim | jeans, denim jackets, denim shorts | main fabric (not pocketing) |
 | `trousers` | Casual trousers and shorts | chinos, corduroys, cargos, non-denim 5-pocket, linen trousers, chino shorts | main fabric |
 | `tailoring` | Suits, blazers, dress trousers | suits, blazers, sport coats, suit/dress trousers, waistcoats | shell, with a lining bonus |

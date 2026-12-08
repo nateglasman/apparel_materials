@@ -1,0 +1,39 @@
+{
+ "title": "Maggie Funnel Neck Sweater",
+ "type": "Womens - Outerwear - Dress",
+ "description": null,
+ "price": 11800,
+ "compare_at_price": 14800,
+ "variants": [
+  {
+   "id": 43640368627786,
+   "title": "Extra Small / Chocolate & Coronet",
+   "price": 11800,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 43640368660554,
+   "title": "Small / Chocolate & Coronet",
+   "price": 11800,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 43640368693322,
+   "title": "Medium / Chocolate & Coronet",
+   "price": 11800,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 43640368726090,
+   "title": "Large / Chocolate & Coronet",
+   "price": 11800,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 43640368758858,
+   "title": "Extra Large / Chocolate & Coronet",
+   "price": 11800,
+   "compare_at_price": 14800
+  }
+ ]
+}

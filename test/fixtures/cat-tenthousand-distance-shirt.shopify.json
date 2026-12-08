@@ -1,0 +1,45 @@
+{
+ "title": "Distance Shirt",
+ "type": "Distance Shirt",
+ "description": "<p><meta charset=\"utf-8\"><span data-sheets-root=\"1\">The Distance Shirt is the ultimate running top for athletes who won’t settle for distractions.<br><br>Built with a feather-light knit that practically disappears on the body, it delivers breathable, fast-drying comfort over any distance. Every seam, cut, and finish is designed to move with you — from interval repeats to marathons — so you can stay focused on the effort, not your gear.</span></p>",
+ "price": 8800,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 42030134624343,
+   "title": "Black / XS",
+   "price": 8800,
+   "compare_at_price": null
+  },
+  {
+   "id": 42030134657111,
+   "title": "Black / S",
+   "price": 8800,
+   "compare_at_price": null
+  },
+  {
+   "id": 42030134689879,
+   "title": "Black / M",
+   "price": 8800,
+   "compare_at_price": null
+  },
+  {
+   "id": 42030134722647,
+   "title": "Black / L",
+   "price": 8800,
+   "compare_at_price": null
+  },
+  {
+   "id": 42030134755415,
+   "title": "Black / XL",
+   "price": 8800,
+   "compare_at_price": null
+  },
+  {
+   "id": 42030134788183,
+   "title": "Black / XXL",
+   "price": 8800,
+   "compare_at_price": null
+  }
+ ]
+}

@@ -24,6 +24,24 @@ describe('grade: rubric.md hand-scored products', () => {
 describe('grade: edge cases', () => {
   const base: GradeInput = { category: 'sweater', title: 'Crew Sweater', parts: [{ label: null, fibers: { cotton: 100 } }], price: 100, currency: 'USD' };
 
+  it('v1.2 fabric floor: the same cotton jeans drop as the price outruns the fabric', () => {
+    const jeans = (price: number) => grade({ ...base, category: 'jeans', title: 'Jeans', parts: [{ label: null, fibers: { cotton: 98, elastane: 2 } }], price });
+    expect(jeans(49).grade).toBe('B');
+    expect(jeans(258).grade).toBe('C');
+    expect(jeans(400).grade).toBe('C');
+    expect(jeans(458).grade).toBe('D');
+    expect(jeans(795).grade).toBe('D');
+    expect(jeans(1200).grade).toBe('F');
+    expect(jeans(795).summary).toBe('The fabric doesn’t explain $795');
+  });
+
+  it('selvedge in the title: +3 for cotton jeans; not from the page text', () => {
+    const j = (title: string, text = '') => grade({ ...base, category: 'jeans', title, text, parts: [{ label: null, fibers: { cotton: 100 } }], price: 148 });
+    expect(j('Slim Jean in Selvedge Denim').material).toBe(78);
+    expect(j('Slim Jean in Selvedge Denim').grade).toBe('B');
+    expect(j('Slim Jean', 'Shop all selvedge denim').material).toBe(75);
+  });
+
   it('non-USD prices are not graded', () => {
     expect(grade({ ...base, currency: 'EUR' }).grade).toBe('?');
   });

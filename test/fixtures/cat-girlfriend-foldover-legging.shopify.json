@@ -1,0 +1,141 @@
+{
+ "title": "Kiwi Foldover Legging",
+ "type": "Compressive Foldover Legging",
+ "description": null,
+ "price": 2940,
+ "compare_at_price": 9800,
+ "variants": [
+  {
+   "id": 41860516020287,
+   "title": "23.75\" Inseam / XXS",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516053055,
+   "title": "23.75\" Inseam / S",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516085823,
+   "title": "23.75\" Inseam / XS",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516118591,
+   "title": "23.75\" Inseam / M",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516151359,
+   "title": "23.75\" Inseam / L",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516184127,
+   "title": "23.75\" Inseam / XL",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516216895,
+   "title": "23.75\" Inseam / XXL",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516249663,
+   "title": "23.75\" Inseam / XXXL",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516282431,
+   "title": "23.75\" Inseam / 4XL",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516315199,
+   "title": "23.75\" Inseam / 5XL",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516347967,
+   "title": "23.75\" Inseam / 6XL",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516380735,
+   "title": "28\" Inseam / XXS",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516413503,
+   "title": "28\" Inseam / XS",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516446271,
+   "title": "28\" Inseam / S",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516479039,
+   "title": "28\" Inseam / M",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516511807,
+   "title": "28\" Inseam / L",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516544575,
+   "title": "28\" Inseam / XL",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516577343,
+   "title": "28\" Inseam / XXL",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516610111,
+   "title": "28\" Inseam / XXXL",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516642879,
+   "title": "28\" Inseam / 4XL",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516675647,
+   "title": "28\" Inseam / 5XL",
+   "price": 2940,
+   "compare_at_price": 9800
+  },
+  {
+   "id": 41860516708415,
+   "title": "28\" Inseam / 6XL",
+   "price": 2940,
+   "compare_at_price": 9800
+  }
+ ]
+}

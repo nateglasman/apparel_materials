@@ -83,19 +83,25 @@ function hasAddToCart(doc: Document): boolean {
 /**
  * Counts distinct products. A ProductGroup (all colours and sizes of one item)
  * and its variants are one product: Quince lists the group and the selected
- * variant side by side at the top level.
+ * variant side by side at the top level. A Product counts as the group's
+ * variant if its name starts with the group's name or it has the group's URL.
  */
 function countProducts(top: unknown[]): number {
   const field = (n: unknown, k: string) => (n as Record<string, unknown>)[k];
   const groups = top.filter((n) => types(n).includes('ProductGroup'));
-  const groupNames = groups.map((g) => String(field(g, 'name') ?? '')).filter(Boolean);
+  // Names compared as letters and digits only: Tipsy Elves writes "Men's" in the group and "Men&#39;s" in the variant.
+  const plain = (x: unknown) => String(x ?? '').replace(/&#?\w+;/g, '').toLowerCase().replace(/[^\p{L}\d]+/gu, '');
+  const groupNames = groups.map((g) => plain(field(g, 'name'))).filter(Boolean);
+  // Chubbies: the group's name differs from the variant's, but both point at the page's URL.
+  const groupUrls = groups.map((g) => String(field(g, 'url') ?? '').split(/[?#]/)[0]).filter(Boolean);
   const standalone = top.filter((n) => {
     const t = types(n);
     if (t.includes('ProductGroup') || !t.some((x) => PRODUCT_TYPES.test(x))) return false;
     const isVariant =
       field(n, 'isVariantOf') != null ||
       field(n, 'inProductGroupWithID') != null ||
-      groupNames.some((g) => String(field(n, 'name') ?? '').startsWith(g));
+      groupNames.some((g) => plain(field(n, 'name')).startsWith(g)) ||
+      groupUrls.includes(String(field(n, 'url') ?? '').split(/[?#]/)[0]);
     return !(groups.length && isVariant);
   });
   return groups.length + standalone.length;

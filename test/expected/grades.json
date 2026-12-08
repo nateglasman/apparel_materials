@@ -184,8 +184,8 @@
    "expected": {
     "grade": "B",
     "material": 95,
-    "expected": 87.4,
-    "gap": 7.6,
+    "expected": 89.8,
+    "gap": 5.2,
     "tier": "premium",
     "fullPriceGrade": null
    }
@@ -215,8 +215,8 @@
    "expected": {
     "grade": "C",
     "material": 86.7,
-    "expected": 88.4,
-    "gap": -1.7,
+    "expected": 91.3,
+    "gap": -4.5,
     "tier": "luxury",
     "fullPriceGrade": null
    }
@@ -278,8 +278,8 @@
    "expected": {
     "grade": "F",
     "material": 58,
-    "expected": 86,
-    "gap": -28,
+    "expected": 87.7,
+    "gap": -29.7,
     "tier": "premium",
     "fullPriceGrade": null
    }
@@ -308,8 +308,8 @@
    "expected": {
     "grade": "D",
     "material": 75,
-    "expected": 83.6,
-    "gap": -8.6,
+    "expected": 84.3,
+    "gap": -9.3,
     "tier": "premium",
     "fullPriceGrade": null
    }
@@ -366,8 +366,8 @@
    "expected": {
     "grade": "B",
     "material": 100,
-    "expected": 93,
-    "gap": 7,
+    "expected": 95,
+    "gap": 5,
     "tier": "luxury",
     "fullPriceGrade": null
    }
@@ -693,8 +693,8 @@
    "expected": {
     "grade": "D",
     "material": 75.5,
-    "expected": 84.9,
-    "gap": -9.4,
+    "expected": 86.7,
+    "gap": -11.2,
     "tier": "premium",
     "fullPriceGrade": null
    }
@@ -718,8 +718,8 @@
    "expected": {
     "grade": "B",
     "material": 90,
-    "expected": 84.1,
-    "gap": 5.9,
+    "expected": 84.8,
+    "gap": 5.2,
     "tier": "premium",
     "fullPriceGrade": null
    }

@@ -1,0 +1,93 @@
+{
+ "title": "Seasonal Colors Crew Neck",
+ "type": "Crew",
+ "description": "<p><span style=\"font-weight: 400;\">Feeling stuck in a t-shirt rut? Embrace fresh new colors with our Seasonal Colors Single Tee Subscription. Delivered monthly, you'll receive a brand new, ultra-comfy tee in a unique, seasonal color – guaranteed no repeats!  Stay on-trend, elevate your everyday look, and feel confident all year long. Our Seasonal Rotating Single Tee is the perfect way to discover new favorites and keep your wardrobe feeling fresh.</span></p>\n<ul>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">NEW colors each month</span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Available in regular and tall sizes</span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Free exchanges and no-hassle 100-day returns</span></li>\n</ul>",
+ "price": 2000,
+ "compare_at_price": 2300,
+ "variants": [
+  {
+   "id": 40371399753803,
+   "title": "Small / Regular",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371399786571,
+   "title": "Small / Tall",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371399819339,
+   "title": "Medium / Regular",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371399852107,
+   "title": "Medium / Tall",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371399884875,
+   "title": "Large / Regular",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371399917643,
+   "title": "Large / Tall",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371399950411,
+   "title": "XLarge / Regular",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371399983179,
+   "title": "XLarge / Tall",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371400015947,
+   "title": "2XLarge / Regular",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371400048715,
+   "title": "2XLarge / Tall",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371400081483,
+   "title": "3XLarge / Regular",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371400114251,
+   "title": "3XLarge / Tall",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371400147019,
+   "title": "4XLarge / Regular",
+   "price": 2000,
+   "compare_at_price": 2300
+  },
+  {
+   "id": 40371400179787,
+   "title": "4XLarge / Tall",
+   "price": 2000,
+   "compare_at_price": 2300
+  }
+ ]
+}

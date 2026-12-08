@@ -475,7 +475,10 @@
       "rugby shirt",
       "crop top",
       "tunic",
-      "bodysuit"
+      "bodysuit",
+      "crew",
+      "crew neck",
+      "crewneck"
     ],
     "breadcrumbTerms": [
       "tees",
@@ -671,7 +674,7 @@
   },
   "dress_skirt": {
     "label": "Dresses, skirts and blouses",
-    "includes": "dresses of all lengths, skirts, blouses, jumpsuits",
+    "includes": "dresses of all lengths, skirts, blouses, jumpsuits, kimonos and kaftans (a kimono robe is sleepwear)",
     "keywords": [
       "dress",
       "dresses",
@@ -692,7 +695,12 @@
       "blouse",
       "blouses",
       "jumpsuit",
-      "romper"
+      "romper",
+      "kimono",
+      "kimono jacket",
+      "kimono top",
+      "kaftan",
+      "caftan"
     ],
     "breadcrumbTerms": [
       "dresses",
@@ -831,7 +839,20 @@
         "maxPct": 20
       }
     },
-    "bonuses": [],
+    "bonuses": [
+      {
+        "match": [
+          "selvedge",
+          "selvage"
+        ],
+        "requires": {
+          "cotton": 90
+        },
+        "points": 3,
+        "inTitle": true,
+        "why": "Rubric v1.2: woven on slower, narrower shuttle looms; an honest, checkable construction signal (like 2-ply shirting). Title only: shop menus link to 'Selvedge' collections on every jeans page."
+      }
+    ],
     "notes": "Selvedge and denim weight (oz) get no bonus: loom type and a trade-off, not quality (Heddels). Pocketing is ignored."
   },
   "trousers": {
@@ -1212,7 +1233,14 @@
       "quilted jacket",
       "gilet",
       "primaloft",
-      "synthetic insulated"
+      "synthetic insulated",
+      "snow suit",
+      "snowsuit",
+      "ski suit",
+      "snowboard suit",
+      "ski jacket",
+      "snowboard jacket",
+      "snow jacket"
     ],
     "breadcrumbTerms": [
       "puffers",
@@ -1380,7 +1408,14 @@
       "lounge set",
       "loungewear",
       "sleep pant",
-      "sleep short"
+      "sleep short",
+      "pajama pant",
+      "pajama pants",
+      "pajama short",
+      "pajama shorts",
+      "pajama set",
+      "sleep set",
+      "short set"
     ],
     "breadcrumbTerms": [
       "sleepwear",
@@ -1547,7 +1582,8 @@
       "rashguard",
       "swim brief",
       "swim briefs",
-      "swim skirt"
+      "swim skirt",
+      "one piece"
     ],
     "breadcrumbTerms": [
       "swim",

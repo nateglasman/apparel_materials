@@ -1,0 +1,45 @@
+{
+ "title": "Distance Short | 5-inch",
+ "type": "Distance Short",
+ "description": "<p><meta charset=\"utf-8\"><span data-sheets-root=\"1\">Engineered for endurance, the Distance Short strips away distractions so you can focus on every mile.<br><br>Ultralight, breathable, and refined through miles of athlete testing, it’s built to move effortlessly through long runs, tempo days, and race efforts alike. With streamlined storage, a supportive liner, and details dialed for runners, this short delivers performance you won’t have to think twice about.</span></p>",
+ "price": 12800,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 42030239678551,
+   "title": "Black / XS / Lined",
+   "price": 12800,
+   "compare_at_price": null
+  },
+  {
+   "id": 42030239711319,
+   "title": "Black / S / Lined",
+   "price": 12800,
+   "compare_at_price": null
+  },
+  {
+   "id": 42030239744087,
+   "title": "Black / M / Lined",
+   "price": 12800,
+   "compare_at_price": null
+  },
+  {
+   "id": 42030239776855,
+   "title": "Black / L / Lined",
+   "price": 12800,
+   "compare_at_price": null
+  },
+  {
+   "id": 42030239809623,
+   "title": "Black / XL / Lined",
+   "price": 12800,
+   "compare_at_price": null
+  },
+  {
+   "id": 42030239842391,
+   "title": "Black / XXL / Lined",
+   "price": 12800,
+   "compare_at_price": null
+  }
+ ]
+}

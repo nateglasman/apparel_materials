@@ -371,7 +371,9 @@
       "ptt",
       "pbt",
       "polyester pbt",
-      "sorona"
+      "sorona",
+      "recycled water bottles",
+      "water bottles"
     ],
     "family": "synthetic",
     "baseTier": 1,
@@ -383,7 +385,8 @@
       "elasterell-p",
       "t400",
       "lycra t400",
-      "t-400"
+      "t-400",
+      "eme"
     ],
     "family": "synthetic",
     "baseTier": 1,

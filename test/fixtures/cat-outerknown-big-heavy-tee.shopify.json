@@ -1,0 +1,39 @@
+{
+ "title": "The Big Heavy Tee - FINAL SALE",
+ "type": "Tees",
+ "description": "<p><meta charset=\"utf-8\">We've never made a long sleeve tee like this. Nicknamed the “BHT,\" we purpose-built this closet workhorse to be a little heavier than the others with a slightly easier fit–reminiscent of the \"beefy tees\" of the 90’s.</p>\n<div class=\"ewa-rteLine\">Heavyweight jersey with a ribbed neckline.</div>\n<div class=\"ewa-rteLine\"><br></div>\n<div class=\"ewa-rteLine\">Feels more like a knit than a tee shirt.</div>\n<div class=\"ewa-rteLine\"><br></div>\n<div class=\"ewa-rteLine\">We love this style so much, we adorned it with our Outerknown flag down the side seam.</div>",
+ "price": 4400,
+ "compare_at_price": 8800,
+ "variants": [
+  {
+   "id": 51506526421176,
+   "title": "Meadow Blue / S",
+   "price": 4400,
+   "compare_at_price": 8800
+  },
+  {
+   "id": 51506526453944,
+   "title": "Meadow Blue / M",
+   "price": 4400,
+   "compare_at_price": 8800
+  },
+  {
+   "id": 51506526486712,
+   "title": "Meadow Blue / L",
+   "price": 4400,
+   "compare_at_price": 8800
+  },
+  {
+   "id": 51506526519480,
+   "title": "Meadow Blue / XL",
+   "price": 4400,
+   "compare_at_price": 8800
+  },
+  {
+   "id": 51506526552248,
+   "title": "Meadow Blue / XXL",
+   "price": 4400,
+   "compare_at_price": 8800
+  }
+ ]
+}

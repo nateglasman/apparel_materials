@@ -1,0 +1,45 @@
+{
+ "title": "Brushed Fleece Straight Leg Standard Sweatpant",
+ "type": "MENS",
+ "description": "<p>This seasonal sweatpant is crafted from a loftier, fleeceback fabric chosen for its soft interior feel and insulating properties. Designed in a straight leg standard fit, with a drawcord waistband, welt pockets, a rear patch pocket, and plain hem.</p>",
+ "price": 11800,
+ "compare_at_price": 0,
+ "variants": [
+  {
+   "id": 43527478116534,
+   "title": "Extra Small / Heather Grey / Standard",
+   "price": 11800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 43527478313142,
+   "title": "Small / Heather Grey / Standard",
+   "price": 11800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 43527478509750,
+   "title": "Medium / Heather Grey / Standard",
+   "price": 11800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 43527478608054,
+   "title": "Large / Heather Grey / Standard",
+   "price": 11800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 43527478739126,
+   "title": "Extra Large / Heather Grey / Standard",
+   "price": 11800,
+   "compare_at_price": 0
+  },
+  {
+   "id": 43527478771894,
+   "title": "XX Large / Heather Grey / Standard",
+   "price": 11800,
+   "compare_at_price": 0
+  }
+ ]
+}

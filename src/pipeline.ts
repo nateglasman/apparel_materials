@@ -31,7 +31,7 @@ export function gradePage(
   if (!detection.isProductPage) return { detection };
 
   const p = extractProduct(doc, url, feed);
-  const guess = categorize({ title: p.title, url, breadcrumbs: p.breadcrumbs, storeType: p.storeType });
+  const guess = categorize({ title: p.title, url, breadcrumbs: p.breadcrumbs, storeType: p.storeType, fibers: p.main?.fibers });
   const category: CategoryResult =
     chosen && CATEGORIES[chosen] ? { category: chosen, confidence: 'high', matched: 'chosen by you', guessed: guess.category } : guess;
   const { text, ...product } = p;

@@ -1,0 +1,39 @@
+{
+ "title": "Washable Silk Tee Short Set",
+ "type": "Sets",
+ "description": "<p><meta charset=\"utf-8\">The iconic Washable Silk Short Set reimagined. Featuring an oversized, comfortable tee top, we straightened the hem and introduced side slits for extra breathability and movement. The redesigned shorts feature a flattering, high-waist cut that sit comfily on your bottom half, making your legs the star of the living room show.</p>",
+ "price": 21800,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 43346806079531,
+   "title": "Riviera Dot/Iced Coffee / XS",
+   "price": 21800,
+   "compare_at_price": null
+  },
+  {
+   "id": 43346806112299,
+   "title": "Riviera Dot/Iced Coffee / S",
+   "price": 21800,
+   "compare_at_price": null
+  },
+  {
+   "id": 43346806145067,
+   "title": "Riviera Dot/Iced Coffee / M",
+   "price": 21800,
+   "compare_at_price": null
+  },
+  {
+   "id": 43346806177835,
+   "title": "Riviera Dot/Iced Coffee / L",
+   "price": 21800,
+   "compare_at_price": null
+  },
+  {
+   "id": 43346806210603,
+   "title": "Riviera Dot/Iced Coffee / XL",
+   "price": 21800,
+   "compare_at_price": null
+  }
+ ]
+}

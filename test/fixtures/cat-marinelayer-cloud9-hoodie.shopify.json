@@ -1,0 +1,39 @@
+{
+ "title": "Cloud 9 Fleece Relaxed Hoodie",
+ "type": "Mens - Outerwear - Hoodies",
+ "description": null,
+ "price": 11800,
+ "compare_at_price": 11800,
+ "variants": [
+  {
+   "id": 43640412536906,
+   "title": "Small / Brown Colorblock",
+   "price": 11800,
+   "compare_at_price": 11800
+  },
+  {
+   "id": 43640412569674,
+   "title": "Medium / Brown Colorblock",
+   "price": 11800,
+   "compare_at_price": 11800
+  },
+  {
+   "id": 43640412602442,
+   "title": "Large / Brown Colorblock",
+   "price": 11800,
+   "compare_at_price": 11800
+  },
+  {
+   "id": 43640412635210,
+   "title": "Extra Large / Brown Colorblock",
+   "price": 11800,
+   "compare_at_price": 11800
+  },
+  {
+   "id": 43640412667978,
+   "title": "2XL / Brown Colorblock",
+   "price": 11800,
+   "compare_at_price": 11800
+  }
+ ]
+}

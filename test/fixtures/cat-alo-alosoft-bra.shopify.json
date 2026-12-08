@@ -1,0 +1,39 @@
+{
+ "title": "Alosoft Highlight Bra - Black",
+ "type": "Women:Bras",
+ "description": "<p>Consider the Highlight Bra a wardrobe staple. It’s designed with a slight v-neck and a keyhole cutout right under the bust and adjustable crisscrossed straps. Made from our buttery-soft Alosoft fabric, this silhouette is an easy way to elevate any look.</p>",
+ "price": 7800,
+ "compare_at_price": null,
+ "variants": [
+  {
+   "id": 43591350878388,
+   "title": "Black / XXS",
+   "price": 7800,
+   "compare_at_price": null
+  },
+  {
+   "id": 43591351304372,
+   "title": "Black / XS",
+   "price": 7800,
+   "compare_at_price": null
+  },
+  {
+   "id": 43591351599284,
+   "title": "Black / S",
+   "price": 7800,
+   "compare_at_price": null
+  },
+  {
+   "id": 43591351926964,
+   "title": "Black / M",
+   "price": 7800,
+   "compare_at_price": null
+  },
+  {
+   "id": 43591352352948,
+   "title": "Black / L",
+   "price": 7800,
+   "compare_at_price": null
+  }
+ ]
+}

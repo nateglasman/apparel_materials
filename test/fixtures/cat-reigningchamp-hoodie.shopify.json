@@ -1,0 +1,45 @@
+{
+ "title": "Kyoto Black Midweight Terry Standard Hoodie",
+ "type": "MENS",
+ "description": "<p>This Midweight Terry pullover hoodie is hand-dyed in Kyoto by Japanese artisans who have worked with only one colour since 1915. Their ecological dyeing technique is the result of four generations in pursuit of the world's deepest shade of black. This garment features a standard fit, with signature construction details and tonal woven labels.</p>\n<p> </p>\n<p>Note: Each individually dyed piece is unique and may vary slightly in colour.</p>",
+ "price": 20000,
+ "compare_at_price": 0,
+ "variants": [
+  {
+   "id": 44047455846582,
+   "title": "Extra Small / Black / Standard",
+   "price": 20000,
+   "compare_at_price": 0
+  },
+  {
+   "id": 44047455879350,
+   "title": "Small / Black / Standard",
+   "price": 20000,
+   "compare_at_price": 0
+  },
+  {
+   "id": 44047455912118,
+   "title": "Medium / Black / Standard",
+   "price": 20000,
+   "compare_at_price": 0
+  },
+  {
+   "id": 44047455944886,
+   "title": "Large / Black / Standard",
+   "price": 20000,
+   "compare_at_price": 0
+  },
+  {
+   "id": 44047455977654,
+   "title": "Extra Large / Black / Standard",
+   "price": 20000,
+   "compare_at_price": 0
+  },
+  {
+   "id": 44047456010422,
+   "title": "XX Large / Black / Standard",
+   "price": 20000,
+   "compare_at_price": 0
+  }
+ ]
+}

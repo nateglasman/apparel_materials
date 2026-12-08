@@ -1,0 +1,45 @@
+{
+ "title": "Luna Wrap Dress - FINAL SALE",
+ "type": "WOVEN DRESSES",
+ "description": "<p>The easiest, travel-ready dress you’ll throw on all season. Made from light-as-air organic cotton gauze, it’s breezy and effortless in every way. One of our favorite fabrics in the heat, it’s perfect as a beach cover-up, but just as versatile for whatever comes after.</p>\n<p>Features a deep v-neckline with a self belt at high waist, and side seam slits.<br></p>",
+ "price": 7400,
+ "compare_at_price": 14800,
+ "variants": [
+  {
+   "id": 50900718092472,
+   "title": "Salt / XS",
+   "price": 7400,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 50900718125240,
+   "title": "Salt / S",
+   "price": 7400,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 50900718158008,
+   "title": "Salt / M",
+   "price": 7400,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 50900718190776,
+   "title": "Salt / L",
+   "price": 7400,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 50900718223544,
+   "title": "Salt / XL",
+   "price": 7400,
+   "compare_at_price": 14800
+  },
+  {
+   "id": 50900718256312,
+   "title": "Salt / XXL",
+   "price": 7400,
+   "compare_at_price": 14800
+  }
+ ]
+}
