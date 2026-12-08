@@ -13,7 +13,7 @@
 | 1. Extension skeleton | ✅ Done. Click the icon: "product page" or "not a product page" |
 | 2. Extraction | ✅ Done. Price and composition correct on 30/30 saved pages from 5 retailers |
 | 3. Grading | ✅ Done. Matches all 30 hand-scored products in the rubric. Click the icon on a product page for a grade |
-| 4. Sweaters end to end | In progress: name and popup design chosen ([design/](design/)). Next: change-category menu, more sweater pages |
+| 4. Sweaters end to end | ✅ Done. Name and popup design ([design/](design/)); "Graded as ▾" menu to fix a wrong category, remembered per product. 15 sweater pages in the test set |
 | 5–6. All categories, publish | Planned |
 
 ## Try it

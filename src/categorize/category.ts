@@ -24,6 +24,8 @@ export interface CategoryResult {
   matched: string | null;
   /** Set when the product is out of scope (accessory, kids, ...). */
   excluded?: string;
+  /** Set when the user picked the category: what we had guessed (null: no guess or excluded). */
+  guessed?: string | null;
 }
 
 export interface CategoryInput {

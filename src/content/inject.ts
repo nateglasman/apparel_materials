@@ -22,7 +22,7 @@ import { gradePage, type PageReport } from '../pipeline';
 
 declare global {
   // eslint-disable-next-line no-var
-  var __apparelMaterials: { run: () => Promise<PageReport> } | undefined;
+  var __apparelMaterials: { run: (chosen?: string | null) => Promise<PageReport> } | undefined;
 }
 
 /**
@@ -43,10 +43,11 @@ async function shopifyFeed(): Promise<(ShopifyFeed & { description?: string }) |
 }
 
 globalThis.__apparelMaterials = {
-  async run() {
+  /** `chosen`: a category the user picked in the popup, replacing our guess. */
+  async run(chosen) {
     const detection = detectProductPage(document, location.href);
     const feed = detection.isProductPage && (detection.signals.shopify || /\/products\//.test(location.pathname)) ? await shopifyFeed() : null;
-    const report = gradePage(document, location.href, feed);
+    const report = gradePage(document, location.href, feed, chosen);
     // Visible in the page's console (DevTools), for debugging.
     console.log('[apparel_materials]', report.grade?.grade ?? 'not a product page', report);
     return report;

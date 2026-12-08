@@ -3,6 +3,7 @@
  * Pure, so the tests can run it on saved pages. src/content/inject.ts calls it
  * in the real page after fetching the Shopify feed (if any).
  */
+import { CATEGORIES } from './data';
 import { categorize, type CategoryResult } from './categorize/category';
 import { detectProductPage, type ProductPageResult } from './detect/product-page';
 import { extractProduct, type ProductData } from './extract/product';
@@ -16,12 +17,23 @@ export interface PageReport {
   grade?: GradeResult;
 }
 
-export function gradePage(doc: Document, url: string, feed?: (ShopifyFeed & { description?: string }) | null): PageReport {
+/**
+ * `chosen`: a category the user picked in the popup ("Graded as ▾") because our
+ * guess was wrong. It replaces the guess and is always trusted.
+ */
+export function gradePage(
+  doc: Document,
+  url: string,
+  feed?: (ShopifyFeed & { description?: string }) | null,
+  chosen?: string | null,
+): PageReport {
   const detection = detectProductPage(doc, url);
   if (!detection.isProductPage) return { detection };
 
   const p = extractProduct(doc, url, feed);
-  const category = categorize({ title: p.title, url, breadcrumbs: p.breadcrumbs, storeType: p.storeType });
+  const guess = categorize({ title: p.title, url, breadcrumbs: p.breadcrumbs, storeType: p.storeType });
+  const category: CategoryResult =
+    chosen && CATEGORIES[chosen] ? { category: chosen, confidence: 'high', matched: 'chosen by you', guessed: guess.category } : guess;
   const { text, ...product } = p;
 
   if (!category.category) {

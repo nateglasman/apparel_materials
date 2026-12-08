@@ -29,3 +29,25 @@ describe('gradePage on retailer fixtures', () => {
     expect(gradePage(document, url).grade).toBeUndefined();
   });
 });
+
+describe('a category picked in the popup', () => {
+  it('replaces the guess and remembers what the guess was', () => {
+    const { document, url, feed } = loadFixture('cos-knitted-jacket');
+    const guessed = gradePage(document, url, feed);
+    const picked = gradePage(document, url, feed, 'sweater');
+    expect(guessed.category?.category).toBe('coat');
+    expect(picked.category).toMatchObject({ category: 'sweater', matched: 'chosen by you', guessed: 'coat' });
+    expect(picked.grade?.grade).not.toBe(guessed.grade?.grade); // wool is expected in a $229 coat, not a $229 sweater
+  });
+
+  it('grades a product the guess skipped', () => {
+    const { document, url, feed } = loadFixture('P45-amazon'); // rain shell: not graded
+    expect(gradePage(document, url, feed).grade?.grade).toMatch(/[?–]/);
+    expect(gradePage(document, url, feed, 'coat').grade?.grade).toMatch(/^[ABCDF]$/);
+  });
+
+  it('ignores an unknown category id', () => {
+    const { document, url, feed } = loadFixture('cos-knitted-jacket');
+    expect(gradePage(document, url, feed, 'spacesuit').category?.category).toBe('coat');
+  });
+});

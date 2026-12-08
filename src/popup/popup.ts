@@ -14,6 +14,7 @@
  */
 import type { GradeResult } from '../grade/grade';
 import type { PageReport } from '../pipeline';
+import { SHORT_NAMES, shortName } from '../categorize/names';
 
 const $ = (id: string) => document.getElementById(id)!;
 const el = <K extends keyof HTMLElementTagNameMap>(tag: K, props: Partial<HTMLElementTagNameMap[K]> = {}, ...kids: (Node | string)[]) => {
@@ -97,6 +98,71 @@ function render(r: PageReport) {
   $('note').textContent = part?.estimated ? 'Percentages not listed: estimated from the order.' : '';
 }
 
+// ---------- "Graded as ▾": fixing a wrong category ----------
+//
+// The choice is remembered per product page (origin + path, so colour and size
+// changes keep it) in the extension's own localStorage. No permission needed.
+// Only the last 200 choices are kept.
+
+const STORE = 'blendcheck.chosen';
+const pageKey = (url: string) => { const u = new URL(url); return u.origin + u.pathname; };
+const loadChoices = (): [string, string][] => { try { return JSON.parse(localStorage.getItem(STORE) ?? '[]'); } catch { return []; } };
+const remembered = (url: string) => loadChoices().find(([k]) => k === pageKey(url))?.[1] ?? null;
+function remember(url: string, category: string | null) {
+  const rest = loadChoices().filter(([k]) => k !== pageKey(url));
+  localStorage.setItem(STORE, JSON.stringify((category ? [[pageKey(url), category], ...rest] : rest).slice(0, 200)));
+}
+
+const BACK = '__guess';
+
+/** The menu under the verdict. Shown whenever it's a product page, even when we couldn't tell or skipped it. */
+function kindMenu(r: PageReport, onPick: (category: string | null) => void) {
+  const sel = $('kind') as HTMLSelectElement;
+  const c = r.category;
+  $('kindRow').hidden = !c;
+  if (!c) return;
+  const opts = SHORT_NAMES.map(([id, name]) => el('option', { value: id, textContent: name }));
+  if (!c.category) opts.unshift(el('option', { value: '', textContent: 'Pick one', disabled: true }));
+  if (c.matched === 'chosen by you') {
+    const guess = shortName(c.guessed);
+    opts.push(el('option', { value: BACK, textContent: guess ? `Back to our guess (${guess})` : 'Back to our guess' }));
+  }
+  sel.replaceChildren(...opts);
+  sel.value = c.category ?? '';
+  sel.onchange = () => onPick(sel.value === BACK ? null : sel.value);
+}
+
+// ---------- running the check ----------
+
+async function check(tabId: number, url: string) {
+  // Call the code put into the page (inject.js) and get the result back. `func`
+  // is serialized and run in the page, so it can only use what's already there:
+  // the global inject.js set, and the JSON-able `args`.
+  const [injection] = await chrome.scripting.executeScript({
+    target: { tabId },
+    func: (chosen: string | null) => globalThis.__apparelMaterials?.run(chosen),
+    args: [remembered(url)],
+  });
+  const report = injection?.result as PageReport | undefined;
+  if (!report) throw new Error('No result from the page');
+  if (!report.grade) {
+    await badge(tabId, '–');
+    verdict('', 'Not a product page', 'Open a single product and click again.');
+    return;
+  }
+  await badge(tabId, report.grade.grade);
+  render(report);
+  kindMenu(report, (category) => {
+    remember(url, category);
+    void check(tabId, url).catch(showError);
+  });
+}
+
+function showError(err: unknown) {
+  // Typical causes: a PDF or a browser error page, or a site that blocks script injection.
+  verdict('', "Couldn't read this page", String(err instanceof Error ? err.message : err));
+}
+
 async function main() {
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   if (!tab?.id || !tab.url || !/^https?:/.test(tab.url)) {
@@ -105,26 +171,11 @@ async function main() {
     return;
   }
   try {
-    // 1. Put our code into the page (see src/content/inject.ts).
+    // Put our code into the page (see src/content/inject.ts), then run it.
     await chrome.scripting.executeScript({ target: { tabId: tab.id }, files: ['inject.js'] });
-    // 2. Call it and get the result back. `func` is serialized and run in the
-    //    page, so it can only use what's already there: the global set in step 1.
-    const [injection] = await chrome.scripting.executeScript({
-      target: { tabId: tab.id },
-      func: () => globalThis.__apparelMaterials?.run(),
-    });
-    const report = injection?.result as PageReport | undefined;
-    if (!report) throw new Error('No result from the page');
-    if (!report.grade) {
-      await badge(tab.id, '–');
-      verdict('', 'Not a product page', 'Open a single product and click again.');
-      return;
-    }
-    await badge(tab.id, report.grade.grade);
-    render(report);
+    await check(tab.id, tab.url);
   } catch (err) {
-    // Typical causes: a PDF or a browser error page, or a site that blocks script injection.
-    verdict('', "Couldn't read this page", String(err instanceof Error ? err.message : err));
+    showError(err);
   }
 }
 
